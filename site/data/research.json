@@ -1,1 +1,134 @@
-{}
+{
+ "4124": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Wahlkampf 2023: Zuwendungen von Raiffeisen, suissetec, TCS und Gewerbeverband",
+    "detail": "Offengelegt sind 20 000 Franken von Raiffeisenbank Schweiz, je 15 000 Franken von suissetec und vom TCS (Schweiz und Sektion Waldstätte) sowie Sachleistungen des Schweizerischen Gewerbeverbands für 16 470 Franken.",
+    "date": "2023",
+    "source_name": "Eidgenössische Finanzkontrolle, Selbstdeklaration (Excel)",
+    "source_url": "https://politikfinanzierung.efk.admin.ch/api/frontend/latest/de/downloads/campaigns/252/forms/6"
+   },
+   {
+    "kind": "mandate",
+    "title": "Wahlkampf 2023: 134 363 Franken Einnahmen",
+    "detail": "Laut Schlussrechnung stammen 110 519 Franken aus Geldspenden, 18 120 Franken aus Sachleistungen und 5724 Franken aus eigenen Mitteln.",
+    "date": "2023",
+    "source_name": "Eidgenössische Finanzkontrolle, Selbstdeklaration (Excel)",
+    "source_url": "https://politikfinanzierung.efk.admin.ch/api/frontend/latest/de/downloads/campaigns/252/forms/5"
+   },
+   {
+    "kind": "result",
+    "title": "Motion zu Tempo 50 auf wichtigen Strassen innerorts überwiesen",
+    "detail": "Der Ständerat stimmte mit 25 zu 15 Stimmen bei 3 Enthaltungen zu. Die Motion nennt Tempo 50 auf verkehrsorientierten Strassen innerorts und die Möglichkeit von Tempo 30 auf Siedlungsstrassen.",
+    "date": "2024-03-06",
+    "source_name": "Parlament, News",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2024/20240306092136166194158159026_bsd079.aspx"
+   }
+  ]
+ },
+ "10834": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Wahlkampf 2023: 87 994 Franken Einnahmen",
+    "detail": "Laut Schlussrechnung stammen 64 834 Franken aus Geldspenden und 23 160 Franken aus eigenen Mitteln.",
+    "date": "2023",
+    "source_name": "Eidgenössische Finanzkontrolle, Selbstdeklaration (Excel)",
+    "source_url": "https://politikfinanzierung.efk.admin.ch/api/frontend/latest/de/downloads/campaigns/282/forms/5"
+   },
+   {
+    "kind": "promise",
+    "title": "Will gestrichene Gelder für die Anpassung der Wälder zurückholen",
+    "detail": "Bundesrat Albert Rösti hatte Gelder für die Anpassung der Wälder an den Klimawandel gestrichen. Wandfluh sagte im Interview, er wolle schauen, dass das Parlament dies wieder ändert.",
+    "date": "2026-08-11",
+    "source_name": "SRF News",
+    "source_url": "https://www.srf.ch/news/schweiz/svp-nationalrat-zu-hitzesommer-ernst-wandfluh-da-bin-ich-mit-albert-roesti-nicht-einverstanden"
+   }
+  ]
+ },
+ "10822": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesrat will unbezahlte Bussen ausländischer Gäste prüfen",
+    "detail": "Der Bundesrat erklärte sich mit dem Postulat von Zybach einverstanden. Es verlangt Handlungsoptionen, damit Tourismusgemeinden das ihnen zustehende Bussengeld erhalten.",
+    "date": "2025-02-13",
+    "source_name": "Swissinfo, Keystone-SDA",
+    "source_url": "https://www.swissinfo.ch/ger/bundesrat-will-durchsetzung-von-parkbussen-bei-ausl%C3%A4ndischen-g%C3%A4sten/88870233"
+   }
+  ]
+ },
+ "4153": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Ständerat für besseren Schutz von Vorsorgegeldern bei Bankkonkursen",
+    "detail": "Der Ständerat nahm die Motion von Hegglin mit 37 zu 0 Stimmen bei 6 Enthaltungen an. Auch Freizügigkeits- und Säule-3a-Guthaben über 100 000 Franken sollen im Konkurs privilegiert behandelt werden.",
+    "date": "2023-09-11",
+    "source_name": "Blick, SDA",
+    "source_url": "https://www.blick.ch/politik/staenderat-will-vorsorgegelder-besser-absichern/xghs51k"
+   }
+  ]
+ },
+ "4244": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Kündigte Motion für 5 Milliarden Franken Ukraine-Hilfe an",
+    "detail": "Das Geld sollte über fünf bis zehn Jahre verteilt in zivile Projekte fliessen, etwa in den Schutz der Zivilbevölkerung und die Minenräumung.",
+    "date": "2023-03-07",
+    "source_name": "Südostschweiz",
+    "source_url": "https://www.suedostschweiz.ch/schweiz-und-welt/mathias-zopfi-will-5-milliarden-franken-fuer-die-ukraine-wir-sollten-unsere-neutralitaet-850290"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für 5 Milliarden Franken Ukraine-Hilfe zurückgezogen",
+    "detail": "Die Motion 23.3056 wurde eingereicht und der Kommission zugewiesen, dort sistiert und am 5. Dezember 2024 zurückgezogen.",
+    "date": "2024-12-05",
+    "source_name": "Parlament, Geschäftsdatenbank Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233056"
+   },
+   {
+    "kind": "result",
+    "title": "Direkte Bahnverbindungen ab Glarus: beide Räte stimmen zu",
+    "detail": "Der Bundesrat muss dafür sorgen, dass umsteigefreie Verbindungen aus dem Kanton Glarus nach Rapperswil und Zürich im Ausbauschritt 2035 erhalten bleiben.",
+    "date": "2024-06-11",
+    "source_name": "Parlament, Geschäftsdatenbank Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234209"
+   }
+  ]
+ },
+ "4287": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Will Stauseen als Ersatz für schwindende Gletscher prüfen lassen",
+    "detail": "Schaffner will abklären lassen, inwieweit Stauseen die Funktion von Gletschern übernehmen und auch dem Hochwasserschutz und in Trockenzeiten dienen könnten.",
+    "date": "2026-09-20",
+    "source_name": "Blick",
+    "source_url": "https://www.blick.ch/politik/nach-rekordsommer-jetzt-sollen-mehr-staumauern-in-die-alpen/e6k1p0f"
+   },
+   {
+    "kind": "result",
+    "title": "Brenn- und Treibstoffe sollen nach Energiegehalt besteuert werden",
+    "detail": "Beide Räte stimmten der Motion zu, der Nationalrat am 17. März 2026 in der vom Ständerat geänderten Fassung. Bisher gilt für flüssige Brenn- und Treibstoffe Volumen oder Gewicht.",
+    "date": "2026-03-17",
+    "source_name": "Parlament, Geschäftsdatenbank Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233783"
+   }
+  ]
+ }
+}

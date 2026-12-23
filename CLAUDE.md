@@ -22,6 +22,8 @@ Do the research yourself with web search and add entries to `site/data/research.
 
 Follow the rules in the `SYSTEM` prompt of `scripts/research.mjs`. They matter because these are claims about real people: one source you actually opened per finding, only what that source says, the same standard for every party, no private life, no unproven allegations. Show the findings to the user before publishing.
 
+Campaign money: `https://politikfinanzierung.efk.admin.ch/api/frontend/v1/de/campaign_candidates?group_by=alphabetical` lists declared campaigns by candidate, each with Excel download paths. Form 5 is the final account, form 6 the donations above 15 000 francs.
+
 ## Data traps
 
 - `/$count` requests fail when sent with `Accept: application/json`.
@@ -29,3 +31,4 @@ Follow the rules in the `SYSTEM` prompt of `scripts/research.mjs`. They matter b
 - Roll-call votes exist for the National Council only.
 - Vote decision 6 is an official excuse, 5 an unexplained absence, 7 the presiding member.
 - The source opens a new membership record every term, so `DateJoining` is not the start of someone's time in office.
+- Motions filed before the term can pass during it. The crawler adds them, so "passed" can exceed what was filed this term.
