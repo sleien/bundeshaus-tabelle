@@ -1,0 +1,17 @@
+{
+  "name": "bundeshaus-tabelle",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "crawl": "node scripts/crawl.mjs",
+    "research": "node scripts/research.mjs",
+    "check": "node scripts/check.mjs",
+    "serve": "python3 -m http.server 4173 --directory site"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

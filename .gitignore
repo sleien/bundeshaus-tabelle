@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+.env
+# Source video, not ours to publish
+/idea

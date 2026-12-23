@@ -1,0 +1,26 @@
+// Fails if the published data is broken. Runs before every deploy.
+import { readFile } from "node:fs/promises";
+import { problemsWith } from "./schema.mjs";
+
+const load = async (f) => JSON.parse(await readFile(new URL(`../site/data/${f}`, import.meta.url), "utf8"));
+const data = await load("politicians.json");
+const research = await load("research.json");
+const errors = [];
+
+if (data.people.length < 200 || data.people.length > 246) errors.push(`${data.people.length} members`);
+const ids = new Set(data.people.map((p) => p.id));
+if (ids.size !== data.people.length) errors.push("duplicate members");
+for (const p of data.people) {
+  if (!p.last || !p.party || !p.canton) errors.push(`${p.id}: name, party or canton missing`);
+  for (const [month, m] of Object.entries(p.months)) {
+    if (!/^\d{4}-\d{2}$/.test(month)) errors.push(`${p.id}: bad month ${month}`);
+    if (Object.values(m).some((n) => !Number.isInteger(n) || n < 0)) errors.push(`${p.id}: bad number in ${month}`);
+  }
+}
+for (const [id, r] of Object.entries(research)) {
+  // Former members keep their entry; the page simply does not show it.
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(r.updated ?? "")) errors.push(`research ${id}: updated missing`);
+  for (const f of r.findings ?? [null]) for (const e of problemsWith(f)) errors.push(`research ${id}: ${e}`);
+}
+if (errors.length) { console.error(errors.slice(0, 30).join("\n")); process.exit(1); }
+console.log(`OK: ${data.people.length} members, ${Object.keys(research).length} researched, data from ${data.generated}`);

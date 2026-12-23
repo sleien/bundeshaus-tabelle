@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bundeshaus-Tabelle</title>
+<meta name="description" content="Wer bezahlt die Mitglieder von National- und Ständerat, und was haben sie erreicht?">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1>Bundeshaus-Tabelle</h1>
+  <p>Wer bezahlt die Mitglieder von National- und Ständerat, und was haben sie erreicht?</p>
+</header>
+<main>
+  <form class="filters" id="filters">
+    <label class="grow">Suche <input type="search" id="q" placeholder="Name oder Organisation" autocomplete="off"></label>
+    <label>Zeitraum <select id="period"></select></label>
+    <label>Rat <select id="council"><option value="">Beide Räte</option><option value="NR">Nationalrat</option><option value="SR">Ständerat</option></select></label>
+    <label>Partei <select id="party"><option value="">Alle</option></select></label>
+    <label>Kanton <select id="canton"><option value="">Alle</option></select></label>
+  </form>
+  <div class="bar"><p id="count" role="status">Daten werden geladen …</p><button type="button" id="csv">Als CSV speichern</button></div>
+  <div class="scroll" tabindex="0" role="region" aria-label="Tabelle der Ratsmitglieder">
+    <table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table>
+  </div>
+  <section class="method">
+    <h2>So sind die Zahlen zu lesen</h2>
+    <dl>
+      <div><dt>Bezahlte Mandate</dt><dd>Interessenbindungen, die das Ratsmitglied selbst als bezahlt deklariert hat. Beträge muss niemand offenlegen. Ein bezahltes Mandat ist kein Beweis für Einflussnahme.</dd></div>
+      <div><dt>Eingereicht</dt><dd>Motionen, Postulate und parlamentarische Initiativen seit Beginn der Legislatur. Interpellationen und Fragen zählen nicht dazu.</dd></div>
+      <div><dt>Angenommen</dt><dd>Eigene Motionen und Postulate, die an den Bundesrat überwiesen wurden, gezählt im Monat der Überweisung. Eine Motion braucht beide Räte, ein Postulat nur einen. Für parlamentarische Initiativen gibt es keinen vergleichbaren Status.</dd></div>
+      <div><dt>Teilnahme</dt><dd>Anteil der Abstimmungen mit Ja, Nein oder Enthaltung. Offiziell entschuldigte Abwesenheiten sind ausgenommen, und wer bei mehr als der Hälfte entschuldigt war, erhält keinen Wert. Weshalb jemand sonst fehlte, zum Beispiel wegen Krankheit, steht nicht in den Daten. Für den Ständerat liefert die Datenquelle keine Namensabstimmungen.</dd></div>
+      <div><dt>Reden</dt><dd>Wortmeldungen im Ratssaal ohne Sitzungsleitung. Im kleineren Ständerat kommt jedes Mitglied viel häufiger zu Wort.</dd></div>
+    </dl>
+    <p>Ein guter Rang sagt nichts über die Qualität der Politik. Kommissionsarbeit und Kompromisse hinter den Kulissen fehlen, und wer nachgerückt ist, hatte weniger Zeit. National- und Ständerat vergleicht man am besten getrennt.</p>
+    <p>Quelle: <a href="https://ws.parlament.ch/odata.svc">Offene Daten der Parlamentsdienste</a>. <span id="stand"></span></p>
+  </section>
+</main>
+<dialog id="detail" aria-labelledby="d-name"></dialog>
+</body>
+</html>
