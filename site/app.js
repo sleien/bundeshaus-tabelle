@@ -105,19 +105,14 @@ function sortBy(c) {
 }
 
 // ---------- detail ----------
-const NS = "http://www.w3.org/2000/svg";
-function suit(ties) {
-  const svg = document.createElementNS(NS, "svg");
-  svg.setAttribute("viewBox", "0 0 380 340"); svg.setAttribute("aria-hidden", "true");
-  for (const [cls, d, fill] of [
-    ["", "M145 14 190 120 235 14Z", "#f4f6fa"], ["", "M181 22h18l5 14-7 9 9 62-16 20-16-20 9-62-7-9Z", "#9c3018"],
-    ["cloth", "M138 12 60 42Q34 52 27 82L4 340H376L353 82Q346 52 320 42L242 12 190 128Z"],
-    ["lapel", "M138 12 116 24 108 66 128 72 120 84 190 170 190 128Z"], ["lapel", "M242 12 264 24 272 66 252 72 260 84 190 170 190 128Z"],
-    ["lapel", "M188 170h4v170h-4ZM62 130h3l-8 210h-4ZM315 130h3l9 210h-4Z"],
-  ]) { const e = document.createElementNS(NS, "path"); if (cls) e.setAttribute("class", cls); if (fill) e.setAttribute("fill", fill); e.setAttribute("d", d); svg.append(e); }
+// Patches keep the full name in the list below, so the drawing is decorative.
+function suit(p, ties) {
   const shown = ties.length > 10 ? ties.slice(0, 9) : ties;
-  return el("div", { class: "suit", "aria-hidden": "true" }, svg, el("div", { class: "patches" },
-    shown.map((t) => el("span", {}, el("i", {}, t.name.replace(/,[^,]*$/, "")))), ties.length > 10 && el("span", {}, el("i", {}, `+ ${ties.length - 9} weitere`))));
+  return el("div", { class: "suit", "aria-hidden": "true", style: { "--party": PARTY_COLOR[p.party] ?? "#5f6b7c" } },
+    $("suit").content.cloneNode(true),
+    el("div", { class: "patches" },
+      shown.map((t) => el("span", {}, el("i", {}, t.name.replace(/,[^,]*$/, "")))),
+      ties.length > 10 && el("span", { class: "more" }, el("i", {}, `+ ${ties.length - 9} weitere`))));
 }
 
 function long(items, build, n, label) {
@@ -140,7 +135,7 @@ function detail(p) {
       el("button", { type: "button", onclick: () => $("detail").close() }, "Schliessen")),
     el("div", { class: "d-body" },
       el("section", {}, el("h3", {}, paid.length === 1 ? "1 bezahltes Mandat" : `${paid.length} bezahlte Mandate`),
-        paid.length ? [suit(paid), ...long(paid, tie, 5, "bezahlte Mandate")] : el("p", {}, "Keine bezahlten Mandate deklariert."),
+        paid.length ? [suit(p, paid), ...long(paid, tie, 5, "bezahlte Mandate")] : el("p", {}, "Keine bezahlten Mandate deklariert."),
         unpaid.length > 0 && el("details", {}, el("summary", {}, `${unpaid.length} unbezahlte Mandate`), el("ul", { class: "list" }, unpaid.map(tie)))),
       el("section", {}, el("h3", {}, "Vorstösse in dieser Legislatur"),
         p.motions.length ? [el("p", {}, `${p.motions.length} eingereicht: ${count("passed", "fulfilled")} angenommen, ${count("failed")} nicht durchgekommen, ${count("open")} hängig${count("closed") ? `, ${count("closed")} parlamentarische Initiativen erledigt` : ""}.`),

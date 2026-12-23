@@ -41,5 +41,41 @@
   </section>
 </main>
 <dialog id="detail" aria-labelledby="d-name"></dialog>
+<template id="suit">
+<svg viewBox="0 0 400 490" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-body" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".38"/><stop offset=".22" stop-color="#fff" stop-opacity=".07"/><stop offset=".5" stop-color="#000" stop-opacity=".14"/><stop offset=".78" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></linearGradient>
+    <linearGradient id="g-sleeve" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".3"/><stop offset=".45" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></linearGradient>
+    <linearGradient id="g-tie" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".25"/><stop offset=".4" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#000" stop-opacity=".32"/></linearGradient>
+    <pattern id="p-pin" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M.5 0v9" stroke="#fff" stroke-opacity=".075"/></pattern>
+    <pattern id="p-tie" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><path d="M0 2h12" stroke="#fff" stroke-opacity=".38" stroke-width="2"/></pattern>
+    <path id="s-sleeve" d="M88 66C52 76 34 100 28 146L4 490H76L98 190Z"/>
+    <path id="s-body" d="M150 32C132 50 108 58 86 66 78 96 82 140 87 182 92 250 84 350 76 490H324C316 350 308 250 313 182 318 140 322 96 314 66 292 58 268 50 250 32L203 222Z"/>
+    <path id="s-lapel" d="M150 32C141 43 131 51 121 57L104 118 137 127 119 145C138 182 168 220 201 250L203 222C184 160 164 92 150 32Z"/>
+    <path id="s-tie" d="M192 82H208L220 196 200 236 180 196Z"/>
+    <path id="s-knot" d="M185 56H215L209 84H191Z"/>
+  </defs>
+  <path d="M152 30Q200 8 248 30L240 58H160Z" fill="#aab4c4"/>
+  <path d="M156 40H244L203 236Z" fill="#f5f7fa"/>
+  <path d="M176 84 196 214 184 178 160 70ZM224 84 210 200 222 166 240 70Z" fill="#c9d1dd" opacity=".6"/>
+  <g class="tie"><use href="#s-tie"/><use href="#s-knot"/></g>
+  <use href="#s-tie" fill="url(#p-tie)"/><use href="#s-tie" fill="url(#g-tie)"/><use href="#s-knot" fill="url(#g-tie)"/>
+  <path d="M191 84H209L210 91Q200 96 190 91Z" opacity=".28"/>
+  <path d="M158 22C154 30 150 38 151 44L178 92 199 57C182 50 166 38 158 22Z" fill="#fff" stroke="#c3ccd9"/>
+  <path d="M242 22C246 30 250 38 249 44L222 92 201 57C218 50 234 38 242 22Z" fill="#fff" stroke="#c3ccd9"/>
+  <g class="cloth"><use href="#s-sleeve"/><use href="#s-sleeve" transform="matrix(-1 0 0 1 400 0)"/></g>
+  <use href="#s-sleeve" fill="url(#p-pin)"/><use href="#s-sleeve" fill="url(#g-sleeve)"/>
+  <g transform="matrix(-1 0 0 1 400 0)"><use href="#s-sleeve" fill="url(#p-pin)"/><use href="#s-sleeve" fill="url(#g-sleeve)"/></g>
+  <use href="#s-body" class="cloth"/><use href="#s-body" fill="url(#p-pin)"/><use href="#s-body" fill="url(#g-body)"/>
+  <path d="M86 66C78 96 82 140 87 182 92 250 84 350 76 490M314 66C322 96 318 140 313 182 308 250 316 350 324 490" fill="none" stroke="#000" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M201 250C207 300 208 400 208 490" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="2"/>
+  <g class="lapel"><use href="#s-lapel"/><use href="#s-lapel" transform="matrix(-1 0 0 1 402 0)"/></g>
+  <g fill="none" stroke="#fff" stroke-opacity=".16"><path d="M125 60 109 114 144 124 126 146C144 180 170 214 198 241M276 60 293 114 258 124 276 146C258 180 232 214 204 241"/></g>
+  <path d="M268 172 275 153 283 165 290 150 298 168 301 171Z" fill="#f5f7fa" stroke="#c3ccd9"/>
+  <path d="M264 172 304 169 305 180 265 183Z" class="lapel" stroke="#fff" stroke-opacity=".18"/>
+  <g class="button"><circle cx="201" cy="272" r="6"/><circle cx="203" cy="342" r="6"/><circle cx="204" cy="412" r="6"/></g>
+  <g fill="#fff" fill-opacity=".45"><path d="M199 270h1.5v1.5h-1.5zM202 270h1.5v1.5h-1.5zM199 273h1.5v1.5h-1.5zM202 273h1.5v1.5h-1.5zM201 340h1.5v1.5h-1.5zM204 340h1.5v1.5h-1.5zM201 343h1.5v1.5h-1.5zM204 343h1.5v1.5h-1.5zM202 410h1.5v1.5h-1.5zM205 410h1.5v1.5h-1.5zM202 413h1.5v1.5h-1.5zM205 413h1.5v1.5h-1.5z"/></g>
+</svg>
+</template>
 </body>
 </html>
