@@ -1,6 +1,6 @@
 # Bundeshaus-Tabelle
 
-A web table of all members of the Swiss National Council and Council of States: declared paid mandates, motions filed and passed, vote attendance and speeches, for the whole term or any single month.
+A web table of all members of the Swiss National Council and Council of States: declared paid mandates, campaign money, motions filed and passed, vote attendance and speeches, for the whole term or any single month.
 
 ## Run it
 

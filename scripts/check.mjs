@@ -5,6 +5,7 @@ import { problemsWith } from "./schema.mjs";
 const load = async (f) => JSON.parse(await readFile(new URL(`../site/data/${f}`, import.meta.url), "utf8"));
 const data = await load("politicians.json");
 const research = await load("research.json");
+const campaigns = await load("campaigns.json");
 const errors = [];
 
 if (data.people.length < 200 || data.people.length > 246) errors.push(`${data.people.length} members`);
@@ -22,5 +23,12 @@ for (const [id, r] of Object.entries(research)) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(r.updated ?? "")) errors.push(`research ${id}: updated missing`);
   for (const f of r.findings ?? [null]) for (const e of problemsWith(f)) errors.push(`research ${id}: ${e}`);
 }
+for (const [id, list] of Object.entries(campaigns)) for (const c of list) {
+  if (!c.actor || !c.election || !(c.candidates >= 1)) errors.push(`campaign ${id}: incomplete`);
+  if ([c.total, c.money, c.inKind, c.events, c.sales, c.own, ...c.gifts.map((g) => g.amount)].some((n) => !Number.isInteger(n) || n < 0)) errors.push(`campaign ${id}: bad amount`);
+  if (c.gifts.some((g) => !g.from)) errors.push(`campaign ${id}: donor missing`);
+  for (const u of [c.account, c.giftsFile]) if (u && !u.startsWith("https://politikfinanzierung.efk.admin.ch/")) errors.push(`campaign ${id}: bad link`);
+}
+if (Object.keys(campaigns).length < 150) errors.push("too few members with campaign data");
 if (errors.length) { console.error(errors.slice(0, 30).join("\n")); process.exit(1); }
-console.log(`OK: ${data.people.length} members, ${Object.keys(research).length} researched, data from ${data.generated}`);
+console.log(`OK: ${data.people.length} members, ${Object.keys(research).length} researched, ${Object.keys(campaigns).length} with campaign data, data from ${data.generated}`);

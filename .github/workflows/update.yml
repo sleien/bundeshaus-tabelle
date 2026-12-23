@@ -17,13 +17,17 @@ jobs:
       - name: Crawl parliament data
         if: github.event_name != 'push'
         run: node scripts/crawl.mjs
+      - name: Crawl campaign accounts
+        if: github.event_name != 'push'
+        continue-on-error: true # keeps last week's file if the register is down
+        run: node scripts/campaigns.mjs
       - run: node scripts/check.mjs
       - name: Commit new data
         if: github.event_name != 'push'
         run: |
           git config user.name "Noah Schneider"
           git config user.email "6773732+sleien@users.noreply.github.com"
-          git add site/data/politicians.json
+          git add site/data/politicians.json site/data/campaigns.json
           git diff --cached --quiet || { git commit -m "Update parliament data"; git push; }
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

@@ -16,7 +16,7 @@ const arg = (n) => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? pr
 const SYSTEM = `You research members of the Swiss Federal Assembly for a public, non-partisan table. Voters use it to see who pays a politician and what the politician delivered.
 
 Find facts of three kinds:
-- mandate: paid roles, donors, campaign funding or lobby ties that are missing from the official register entries you are given
+- mandate: paid roles, donors or lobby ties (not campaign accounts, the site already shows those) that are missing from the official register entries you are given
 - promise: a concrete, checkable commitment the person made in public
 - result: something concrete the person demonstrably achieved or failed to achieve in federal office
 

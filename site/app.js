@@ -25,6 +25,7 @@ const minutes = (s) => (s < 3600 ? `${Math.round(s / 60)} min` : `${Math.floor(s
 const COLUMNS = [
   { key: "name", label: "Name", text: true },
   { key: "paid", label: "Bezahlte Mandate" },
+  { key: "campaign", label: "Wahlkampfgeld", none: "kein Eintrag" },
   { key: "filed", label: "Eingereicht" },
   { key: "passed", label: "Angenommen" },
   { key: "presence", label: "Teilnahme", format: (v) => `${(v * 100).toFixed(1)} %`, max: 1 },
@@ -32,7 +33,7 @@ const COLUMNS = [
   { key: "seconds", label: "Redezeit", format: minutes },
 ];
 
-let data, research, view = [];
+let data, research, campaigns, view = [];
 const state = { q: "", period: "all", council: "", party: "", canton: "", sort: "passed", dir: "desc", person: "" };
 
 function inPeriod() {
@@ -45,6 +46,9 @@ function inPeriod() {
   return (m) => m === state.period;
 }
 
+// Joint campaigns are left out of the column: nobody declares how they split.
+const ownCampaigns = (p) => (campaigns[p.id] ?? []).filter((c) => c.candidates === 1);
+
 function totals(p, keep) {
   const t = { voted: 0, missed: 0, excused: 0, filed: 0, passed: 0, questions: 0, speeches: 0, seconds: 0 };
   for (const [m, v] of Object.entries(p.months)) if (keep(m)) for (const k in t) t[k] += v[k];
@@ -52,6 +56,8 @@ function totals(p, keep) {
   const due = t.voted + t.missed;
   t.presence = due && due >= t.excused ? t.voted / due : null;
   t.paid = p.ties.filter((x) => x.paid).length;
+  const own = ownCampaigns(p);
+  t.campaign = own.length ? own.reduce((n, c) => n + c.total, 0) : null;
   t.name = `${p.last} ${p.first}`;
   return t;
 }
@@ -89,7 +95,7 @@ function render() {
       el("button", { type: "button", "aria-haspopup": "dialog" }, `${p.first} ${p.last}`),
       el("span", { class: "meta" }, el("span", { class: "dot", style: { "--party": PARTY_COLOR[p.party] ?? "#8a94a3" } }), `${p.party}, ${p.canton}, ${COUNCIL[p.council]}`)),
     columns.slice(1).map((c) => t[c.key] === null
-      ? el("td", { class: "none" }, p.council === "SR" ? "nicht erfasst" : t.excused ? "entschuldigt" : "–")
+      ? el("td", { class: "none" }, c.none ?? (p.council === "SR" ? "nicht erfasst" : t.excused ? "entschuldigt" : "–"))
       : el("td", {}, c.format ? c.format(t[c.key]) : num.format(t[c.key]),
           el("span", { class: "meter", style: { "--w": `${100 * t[c.key] / max[c.key]}%` } }))))));
   if (!view.length) $("rows").append(el("tr", { class: "empty" }, el("td", { colspan: COLUMNS.length + 1 }, "Niemand entspricht diesen Filtern. Suche kürzen oder einen Filter zurücksetzen.")));
@@ -120,6 +126,24 @@ function long(items, build, n, label) {
   return items.length <= n + 3 ? [list(items)] : [list(items.slice(0, n)), el("details", {}, el("summary", {}, `${items.length - n} weitere ${label}`), list(items.slice(n)))];
 }
 
+const chf = (n) => `${num.format(n)} Franken`;
+const file = (url, text) => el("a", { href: url, rel: "noopener" }, text);
+function money(p) {
+  const all = campaigns[p.id] ?? [], own = ownCampaigns(p), joint = all.filter((c) => c.candidates > 1);
+  const parts = (c) => [["Geldspenden", c.money], ["Sachleistungen", c.inKind], ["Veranstaltungen", c.events], ["Verkäufe", c.sales], ["eigene Mittel", c.own]]
+    .filter(([, n]) => n).map(([k, n]) => `${k} ${num.format(n)}`).join(", ");
+  return el("section", {}, el("h3", {}, "Geld für den Wahlkampf"),
+    own.map((c) => [el("p", {}, el("b", {}, chf(c.total)), ` für die ${c.election}. ${parts(c)}. `, file(c.account, "Schlussrechnung (Excel)")),
+      c.gifts.length > 0 && el("ul", { class: "list" }, c.gifts.map((g) => el("li", {}, el("b", {}, g.self ? "Ratsmitglied selbst" : g.from),
+        el("small", {}, [chf(g.amount), g.what, g.place].filter(Boolean).join(", "))))),
+      c.gifts.length > 0 && el("p", { class: "note" }, "Einzeln gemeldete Zuwendungen. ", file(c.giftsFile, "Meldung (Excel)"))]).flat(),
+    !own.length && el("p", {}, "Keine eigene Kampagne im Register."),
+    joint.length > 0 && el("details", {}, el("summary", {}, joint.length === 1 ? "1 gemeinsame Kampagne" : `${joint.length} gemeinsame Kampagnen`),
+      el("p", { class: "note" }, "Der Betrag gilt für alle Kandidierenden zusammen. Wie viel auf die einzelne Person entfiel, steht nicht im Register."),
+      el("ul", { class: "list" }, joint.map((c) => el("li", {}, el("b", {}, c.actor),
+        el("small", {}, `${chf(c.total)} für ${c.candidates} Kandidierende, ${c.election}, `, file(c.account, "Excel")))))));
+}
+
 function detail(p) {
   const paid = p.ties.filter((t) => t.paid), unpaid = p.ties.filter((t) => !t.paid);
   const tie = (t) => el("li", {}, el("b", {}, t.name), el("small", {}, [t.role, t.type].filter((x) => x && x !== "Keine Angaben").join(", ")));
@@ -138,6 +162,7 @@ function detail(p) {
       el("section", {}, el("h3", {}, paid.length === 1 ? "1 bezahltes Mandat" : `${paid.length} bezahlte Mandate`),
         paid.length ? [suit(p, paid), ...long(paid, tie, 5, "bezahlte Mandate")] : el("p", {}, "Keine bezahlten Mandate deklariert."),
         unpaid.length > 0 && el("details", {}, el("summary", {}, `${unpaid.length} unbezahlte Mandate`), el("ul", { class: "list" }, unpaid.map(tie)))),
+      money(p),
       el("section", {}, el("h3", {}, "Vorstösse in dieser Legislatur"),
         p.motions.length ? [el("p", {}, `${filed.length} eingereicht: ${count("passed", "fulfilled")} angenommen, ${count("failed")} nicht durchgekommen, ${count("open")} hängig${count("closed") ? `, ${count("closed")} parlamentarische Initiativen erledigt` : ""}.${earlier ? ` Dazu ${earlier} früher eingereicht und in dieser Legislatur angenommen.` : ""}`),
           el("p", { class: "note" }, "Nicht durchgekommen heisst abgelehnt, zurückgezogen oder nach zwei Jahren unbehandelt abgeschrieben."),
@@ -184,8 +209,8 @@ function restore() {
 
 function csv() {
   const cell = (v) => `"${String(v ?? "").replaceAll('"', '""')}"`;
-  const lines = [["Rang", "Vorname", "Name", "Partei", "Kanton", "Rat", "Bezahlte Mandate", "Eingereicht", "Angenommen", "Teilnahme %", "Verpasste Abstimmungen", "Entschuldigte Abstimmungen", "Reden", "Redezeit (min)"],
-    ...view.map(({ p, t, rank }) => [rank, p.first, p.last, p.party, p.canton, COUNCIL[p.council], t.paid, t.filed, t.passed,
+  const lines = [["Rang", "Vorname", "Name", "Partei", "Kanton", "Rat", "Bezahlte Mandate", "Wahlkampfgeld (CHF)", "Eingereicht", "Angenommen", "Teilnahme %", "Verpasste Abstimmungen", "Entschuldigte Abstimmungen", "Reden", "Redezeit (min)"],
+    ...view.map(({ p, t, rank }) => [rank, p.first, p.last, p.party, p.canton, COUNCIL[p.council], t.paid, t.campaign ?? "", t.filed, t.passed,
       t.presence === null ? "" : (t.presence * 100).toFixed(1), p.council === "SR" ? "" : t.missed, p.council === "SR" ? "" : t.excused, t.speeches, Math.round(t.seconds / 60)])];
   const url = URL.createObjectURL(new Blob(["\uFEFF" + lines.map((l) => l.map(cell).join(";")).join("\r\n")], { type: "text/csv" }));
   el("a", { href: url, download: `bundeshaus-tabelle-${data.generated.slice(0, 10)}.csv` }).click();
@@ -194,8 +219,8 @@ function csv() {
 
 async function start() {
   const load = async (f) => { const r = await fetch(`data/${f}`, { cache: "no-cache" }); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); };
-  [data, research] = await Promise.all([load("politicians.json"), load("research.json").catch(() => ({}))]);
-  for (const p of data.people) p.search = plain([p.first, p.last, p.first, p.party, p.cantonName, ...p.ties.map((t) => t.name)].join(" "));
+  [data, research, campaigns] = await Promise.all([load("politicians.json"), load("research.json").catch(() => ({})), load("campaigns.json")]);
+  for (const p of data.people) p.search = plain([p.first, p.last, p.first, p.party, p.cantonName, ...p.ties.map((t) => t.name), ...(campaigns[p.id] ?? []).flatMap((c) => [c.actor, ...c.gifts.map((g) => g.from)])].join(" "));
   const active = [...new Set(data.people.flatMap((p) => Object.entries(p.months).filter(([, m]) => m.voted || m.speeches).map(([k]) => k)))].sort().reverse();
   $("period").append(el("option", { value: "all" }, `Legislatur seit ${monthName(data.legislature.start.slice(0, 7))}`), el("option", { value: "year" }, "Letzte 12 Monate"),
     el("optgroup", { label: "Monate mit Ratsbetrieb" }, active.map((m) => el("option", { value: m }, monthName(m)))));

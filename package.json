@@ -6,7 +6,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "crawl": "node scripts/crawl.mjs",
+    "crawl": "node scripts/crawl.mjs && node scripts/campaigns.mjs",
     "research": "node scripts/research.mjs",
     "check": "node scripts/check.mjs",
     "serve": "python3 -m http.server 4173 --directory site"
