@@ -34,3 +34,4 @@ Follow the rules in the `SYSTEM` prompt of `scripts/research.mjs`. They matter b
 - Campaign register: names are spelled differently from parliament's (middle names, "Appenzell Ausserrhoden"), and party labels contain typos. Match on surname, first given name and canton.
 - Campaign totals do not always equal the sum of their parts. That is how they were declared, so show the declared total.
 - Private donors are public in the register, but the site shows them only as "Privatperson".
+- In roll-call votes, Yes often means following a committee that wants to reject the item, and a few records label both options the same. `direction()` in the crawler handles this. Counts need the ballots of members who have since left.

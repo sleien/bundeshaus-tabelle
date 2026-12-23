@@ -168,7 +168,7 @@ function detail(p) {
           el("p", { class: "note" }, "Nicht durchgekommen heisst abgelehnt, zurückgezogen oder nach zwei Jahren unbehandelt abgeschrieben."),
           ...long([...p.motions].sort((a, b) => !!b.passedOn - !!a.passedOn), (m) => el("li", {},
             el("a", { href: `https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=${m.id}`, target: "_blank", rel: "noopener" }, m.title),
-            el("small", {}, el("b", { class: m.result }, RESULT[m.result]), ` · ${m.type} ${m.nr}, ${date(m.filedOn)}${m.result === "open" ? `, ${m.status}` : ""}`)), 6, "Vorstösse")]
+            el("small", {}, el("b", { class: m.result }, RESULT[m.result]), ` · ${m.type} ${m.nr}, ${date(m.filedOn)}${m.result === "open" ? `, ${m.status}` : ""}${m.vote ? `. Nationalrat am ${date(m.vote.date)}: ${m.vote.yes} dafür, ${m.vote.no} dagegen, ${m.vote.abstained} enthalten` : ""}`)), 6, "Vorstösse")]
           : el("p", {}, "Keine Motion, kein Postulat und keine parlamentarische Initiative eingereicht.")),
       el("section", {}, el("h3", {}, "Session für Session"), sessions.length ? el("div", { class: "narrow" }, el("table", { class: "sessions" },
         el("thead", {}, el("tr", {}, ["Session", "Teilnahme", "Verpasst", "Entschuldigt", "Reden", "Angenommen"].map((h) => el("th", { scope: "col" }, h)))),

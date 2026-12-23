@@ -103,6 +103,16 @@ function memberSince(m, records) {
   return new Date(since).toISOString().slice(0, 10);
 }
 
+// Whether Yes meant supporting the item (1) or following a proposal to reject it
+// (-1). Wordings come in German and French. Votes on single points, procedure or
+// anything unclear return 0 and are not shown.
+function direction(yes) {
+  const s = (yes ?? "").toLowerCase();
+  if (/ordre|ordnungsantrag|point|punkt|ziffer|renvo|rückweis|class|abschreib|suspen|sisti/.test(s)) return 0;
+  if (/rejet|ablehn|ne pas donner suite|keine folge/.test(s)) return -1;
+  return /annahme|annehm|ado(p|t)|adp|donner suite|folge geben/.test(s) ? 1 : 0;
+}
+
 // ---------- crawl ----------
 async function main() {
   const t0 = Date.now();
@@ -159,9 +169,13 @@ async function main() {
 
   // The service only publishes roll-call votes for the National Council.
   const national = members.filter((m) => m.CouncilAbbreviation === "NR");
-  const votes = new Map(await pool(national, async (m) => [m.PersonNumber,
-    await all("Voting", `PersonNumber eq ${m.PersonNumber} and IdLegislativePeriod eq ${period.LegislativePeriodNumber}`,
-      "Decision,VoteEnd")]));
+  // Members who left during the term are needed for correct vote counts.
+  const gone = new Set(tenures.filter((r) => r.CouncilAbbreviation === "NR" && ms(r.DateLeaving) >= Date.parse(start)).map((r) => r.PersonNumber));
+  const voters = [...new Set([...national.map((m) => m.PersonNumber), ...gone])];
+  const ballots = await all("Vote", `IdLegislativePeriod eq ${period.LegislativePeriodNumber}`, "ID,BusinessNumber,MeaningYes,MeaningNo,VoteEnd");
+  const votes = new Map(await pool(voters, async (id) => [id,
+    await all("Voting", `PersonNumber eq ${id} and IdLegislativePeriod eq ${period.LegislativePeriodNumber}`,
+      "IdVote,Decision,VoteEnd")]));
   log(`${[...votes.values()].reduce((n, v) => n + v.length, 0)} individual votes`);
 
   // ---------- assemble ----------
@@ -182,6 +196,23 @@ async function main() {
     speeches: groupBy(speeches, "PersonNumber"),
   };
   const unknownDecisions = new Set();
+
+  const tally = new Map();
+  for (const rows of votes.values()) for (const v of rows) {
+    const t = tally.get(v.IdVote) ?? tally.set(v.IdVote, [0, 0, 0, 0]).get(v.IdVote);
+    t[v.Decision <= 3 ? v.Decision - 1 : 3]++; // yes, no, abstained, everything else
+  }
+  // An item gets a count only if the council took exactly one clear vote on it.
+  const councilVote = new Map();
+  for (const [number, list] of groupBy(ballots, "BusinessNumber")) {
+    const sign = direction(list[0].MeaningYes), t = tally.get(list[0].ID);
+    if (list.length !== 1 || !sign || !t) continue;
+    // Some records label both options the same, or both options adopt a version.
+    if (direction(list[0].MeaningNo) === sign) continue;
+    if (t[0] + t[1] + t[2] + t[3] < 190 || t[0] + t[1] + t[2] + t[3] > 200) throw new Error(`Vote ${list[0].ID} has ${t} ballots`);
+    councilVote.set(number, { yes: sign > 0 ? t[0] : t[1], no: sign > 0 ? t[1] : t[0], abstained: t[2], date: day(list[0].VoteEnd) });
+  }
+  log(`${ballots.length} votes, ${councilVote.size} with a clear single count`);
 
   const people = members.map((m) => {
     const id = m.PersonNumber;
@@ -226,7 +257,7 @@ async function main() {
       }
       if (o.passedOn) bucket(o.passedOn).passed++;
       motions.push({ id: number, nr: b.BusinessShortNumber, type: b.BusinessTypeName,
-        title: b.Title, filedOn, status: b.BusinessStatusText, ...o });
+        title: b.Title, filedOn, status: b.BusinessStatusText, ...o, vote: councilVote.get(number) });
     }
     motions.sort((a, b) => b.filedOn.localeCompare(a.filedOn) || b.id - a.id);
 
