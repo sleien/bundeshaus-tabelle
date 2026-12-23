@@ -20,7 +20,7 @@
    {
     "kind": "promise",
     "title": "Will gestrichene Gelder für die Anpassung der Wälder zurückholen",
-    "detail": "Bundesrat Albert Rösti hatte Gelder für die Anpassung der Wälder an den Klimawandel gestrichen. Wandfluh sagte im Interview, er wolle schauen, dass das Parlament dies wieder ändert.",
+    "detail": "Bundesrat Albert Rösti hatte Gelder für die Anpassung der Wälder an den Klimawandel gestrichen. Wandfluh will laut Interview darauf hinwirken, dass das Parlament dies wieder ändert.",
     "date": "2026-08-11",
     "source_name": "SRF News",
     "source_url": "https://www.srf.ch/news/schweiz/svp-nationalrat-zu-hitzesommer-ernst-wandfluh-da-bin-ich-mit-albert-roesti-nicht-einverstanden"
@@ -104,6 +104,678 @@
     "date": "2026-03-17",
     "source_name": "Parlament, Geschäftsdatenbank Curia Vista",
     "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233783"
+   }
+  ]
+ },
+ "4163": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Abbau von 15 Prozent der Bundesstellen im Nationalrat gescheitert",
+    "detail": "Der Nationalrat lehnte die Motion von Erich Hess mit 99 zu 87 Stimmen bei 3 Enthaltungen ab. Sie verlangte, innert zehn Jahren 15 Prozent der Bundesstellen durch natürliche Fluktuation einzusparen.",
+    "date": "2026-10-01",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253695"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für sechs Spuren auf der A1 überwiesen, aber Ende 2025 noch hängig",
+    "detail": "Laut Bundesrat lehnte das Stimmvolk im November 2024 den Ausbauschritt 2023 ab, der unter anderem Spurerweiterungen auf der A1 vorsah. 2026 will der Bundesrat darlegen, welche Spurerweiterungen auf der A1 langfristig vorgesehen sind.",
+    "date": "2026-04-01",
+    "source_name": "Bericht des Bundesrates über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Steuerbefreiung der AHV-Renten im Nationalrat gescheitert",
+    "detail": "Der Nationalrat gab der parlamentarischen Initiative von Erich Hess mit 127 zu 62 Stimmen keine Folge. Sie wollte AHV-Renten im Steuerharmonisierungsgesetz für steuerfrei erklären.",
+    "date": "2024-05-30",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230442"
+   }
+  ]
+ },
+ "4121": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Regeln für Versicherungsvermittler und Kaltakquise-Verbot im Nationalrat gescheitert",
+    "detail": "Der Nationalrat lehnte die Motion von Barbara Gysi zur Regelung der Vermittlertätigkeit bei Versicherungen mit 103 zu 77 Stimmen ab. Der Bundesrat hatte die Annahme beantragt.",
+    "date": "2024-03-14",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234185"
+   },
+   {
+    "kind": "result",
+    "title": "Aktive Abklärung von Ergänzungsleistungen im Nationalrat gescheitert",
+    "detail": "Der Nationalrat lehnte die Motion von Barbara Gysi mit 111 zu 71 Stimmen bei 6 Enthaltungen ab. Sie wollte die Kantone verpflichten, mögliche Bezügerinnen und Bezüger von Ergänzungsleistungen aktiv anzugehen.",
+    "date": "2024-09-19",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233571"
+   },
+   {
+    "kind": "result",
+    "title": "Stichentscheid in der Gesundheitskommission zur Betreuungsentschädigung",
+    "detail": "Unter der Leitung von Barbara Gysi beantragte die Nationalratskommission mit 12 zu 12 Stimmen und Stichentscheid der Präsidentin, eine Grenze zu streichen. Diese sah vor, dass höchstens 21 der 98 Taggelder für die Genesung bezogen werden können.",
+    "date": "2025-10-10",
+    "source_name": "Medienmitteilung SGK-N, Parlament",
+    "source_url": "https://www.parlament.ch/press-releases/Pages/mm-sgk-n-2025-10-10.aspx"
+   }
+  ]
+ },
+ "1109": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Feste Amtszeiten für den Bundesrat im Ständerat gescheitert",
+    "detail": "Der Nationalrat gab der parlamentarischen Initiative von Gerhard Pfister im Dezember 2025 mit 98 zu 90 Stimmen bei 1 Enthaltung Folge. Der Ständerat gab ihr am 2. Dezember 2026 keine Folge, damit ist sie erledigt.",
+    "date": "2026-12-02",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240435"
+   },
+   {
+    "kind": "result",
+    "title": "Neues CO2-Gesetz mit Abgabe auf alle Emissionen im Ständerat gescheitert",
+    "detail": "Der Nationalrat gab der parlamentarischen Initiative von Gerhard Pfister im Dezember 2024 mit 98 zu 91 Stimmen bei 7 Enthaltungen Folge. Der Ständerat gab ihr am 25. September 2025 keine Folge.",
+    "date": "2025-09-25",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220451"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für Kostentransparenz beim Autoleasing von beiden Räten angenommen",
+    "detail": "Der Nationalrat nahm die Motion von Gerhard Pfister mit 103 zu 87 Stimmen bei 1 Enthaltung an, der Ständerat stimmte im März 2025 zu. Der Bundesrat hatte die Ablehnung beantragt.",
+    "date": "2025-03-19",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224544"
+   }
+  ]
+ },
+ "4194": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Selbständig mit der Firma WEYA Sàrl",
+    "detail": "Das Ratsmitgliederverzeichnis des Parlaments führt Laurent Wehrli beruflich als selbständig und als Direktor der WEYA Sàrl.",
+    "date": "2026-12-23",
+    "source_name": "Verzeichnis der Ratsmitglieder, Parlament",
+    "source_url": "https://www.parlament.ch/Poly/Adressen_RM/raete.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Zwei Jahre Präsident der Zwölf-Plus-Gruppe der Interparlamentarischen Union",
+    "detail": "Laurent Wehrli leitete von Oktober 2024 bis Oktober 2026 die geopolitische Gruppe, der 47 Mitgliedsparlamente angehören. Das Amt ging an die polnische Senatorin Gabriela Morawska-Stanecka über.",
+    "date": "2026-10-09",
+    "source_name": "Medienmitteilung IPU-Delegation, Parlament",
+    "source_url": "https://www.parlament.ch/press-releases/Pages/mm-ipu-2026-10-09.aspx"
+   }
+  ]
+ },
+ "4246": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Höherer Zoll auf Brotgetreide im Ständerat gescheitert",
+    "detail": "Der Nationalrat nahm die Motion von Christine Badertscher im Dezember 2024 mit 136 zu 47 Stimmen bei 2 Enthaltungen an. Der Ständerat lehnte sie am 14. September 2026 ab.",
+    "date": "2026-09-14",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243385"
+   },
+   {
+    "kind": "result",
+    "title": "Motion gegen Pestizidrückstände in Importen laut Bundesrat erfüllt",
+    "detail": "Der Bund passte in Revisionen von 2023 bis 2025 mehrere Tausend Höchstgehalte für in der Schweiz nicht zugelassene Wirkstoffe im Sinne der Motion von Christine Badertscher an. Der Bundesrat beantragte deshalb, die Motion als erfüllt abzuschreiben.",
+    "date": "2026-04-01",
+    "source_name": "Bericht des Bundesrates über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Deklaration von Flugtransporten bei Lebensmitteln gescheitert",
+    "detail": "Der Nationalrat schrieb die parlamentarische Initiative von Christine Badertscher mit 123 zu 70 Stimmen bei 2 Enthaltungen ab. Zuvor hatten ihr die zuständigen Kommissionen beider Räte zugestimmt.",
+    "date": "2024-09-27",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220424"
+   }
+  ]
+ },
+ "1138": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Finanzreferendum auf Bundesebene nimmt erste Hürde in der Kommission",
+    "detail": "Die Staatspolitische Kommission des Nationalrats gab der parlamentarischen Initiative von Martin Bäumle mit 13 zu 10 Stimmen Folge. Bestimmte Finanzbeschlüsse des Parlaments sollen damit dem fakultativen Referendum unterstehen.",
+    "date": "2026-09-04",
+    "source_name": "Medienmitteilung SPK-N, Parlament",
+    "source_url": "https://www.parlament.ch/press-releases/Pages/mm-spk-n-2026-09-04.aspx"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für Power-to-X-Anlagen in Mühleberg und Beznau verfallen",
+    "detail": "Die Motion von Martin Bäumle wurde abgeschrieben, weil der Rat sie nicht innert zwei Jahren abschliessend behandelte. Sie verlangte eine gesetzliche Grundlage für solche Anlagen an den beiden Kernkraftwerk-Standorten.",
+    "date": "2025-09-26",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234285"
+   }
+  ]
+ },
+ "4335": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Gemeindepräsident von Tübach mit einem Pensum von 50 Prozent",
+    "detail": "Michael Götte ist Gemeindepräsident von Tübach und führt dort das Ressort Präsidiales, Finanzen, Verwaltung. Die Gemeinde gibt das Pensum des Gemeindepräsidenten mit 50 Prozent an.",
+    "date": null,
+    "source_name": "Gemeinde Tübach",
+    "source_url": "https://www.tuebach.ch/gemeinderat"
+   },
+   {
+    "kind": "result",
+    "title": "Zum Präsidenten der Finanzdelegation für 2027 gewählt",
+    "detail": "Die Finanzdelegation der eidgenössischen Räte wählte Michael Götte zum Präsidenten. Die Amtszeit dauert vom 1. Januar bis am 5. Dezember 2027.",
+    "date": "2026-11-27",
+    "source_name": "Parlamentsdienste, Medienmitteilung",
+    "source_url": "https://www.parlament.ch/press-releases/Pages/mm-finDel-2026-11-27.aspx"
+   },
+   {
+    "kind": "result",
+    "title": "Motion zu Rüstungsgeschäften von Staat zu Staat von beiden Räten angenommen",
+    "detail": "Der Nationalrat nahm die Motion von Michael Götte mit 125 zu 61 Stimmen bei einer Enthaltung an, danach stimmte auch der Ständerat zu. Der Bundesrat muss solche Geschäfte ausländischer Staaten mit Schweizer Rüstungsfirmen ermöglichen.",
+    "date": "2026-09-21",
+    "source_name": "Curia Vista, Geschäft 24.3710",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243710"
+   }
+  ]
+ },
+ "10826": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Unterschriftensammlungen liegt vor, Bundesrat sieht keinen Handlungsbedarf",
+    "detail": "Der Bundesrat verabschiedete den Bericht, den Nina Schläfli mit einem Postulat verlangt hatte. Er skizziert weitere Massnahmen gegen gefälschte Unterschriften, sieht aber aktuell keinen rechtlichen Handlungsbedarf.",
+    "date": "2026-11-18",
+    "source_name": "Bericht des Bundesrates zum Postulat 24.3853",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20243853/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Nationalrat überwies Postulat zu Staatsverweigerern mit 94 zu 91 Stimmen",
+    "detail": "Der Nationalrat nahm das Postulat von Nina Schläfli mit 94 zu 91 Stimmen bei einer Enthaltung an. Der Bundesrat muss berichten, wie Staatsverweigerer in der Schweiz tätig sind und ob es neue Gesetze braucht.",
+    "date": "2025-03-10",
+    "source_name": "Curia Vista, Geschäft 24.3692",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243692"
+   }
+  ]
+ },
+ "4072": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Motion für strengere Kontrollen von Kleinsendungen aus Asien angenommen",
+    "detail": "Der Nationalrat stimmte der Motion von Fabio Regazzi mit 130 zu 51 Stimmen bei 14 Enthaltungen zu, nachdem der Ständerat sie bereits gutgeheissen hatte. Der Bundesrat muss gegen seinen Willen Vorschläge zur Umsetzung ausarbeiten.",
+    "date": "2026-06-01",
+    "source_name": "Netzwoche",
+    "source_url": "https://www.netzwoche.ch/news/2026-03-09/staenderat-fordert-schaerfere-regeln-fuer-temu-shein-und-co"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für einheitliche Portokosten scheiterte im Nationalrat",
+    "detail": "Fabio Regazzi wollte die Portokosten für Paketsendungen im Inland und aus dem Ausland vereinheitlichen. Der Ständerat hatte die Motion angenommen, der Nationalrat lehnte sie ab.",
+    "date": "2026-09-23",
+    "source_name": "Keystone-SDA / parlament.ch",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2026/20260923125434970194158159026_bsd088.aspx"
+   },
+   {
+    "kind": "result",
+    "title": "Parlament verlangt Schwellenwert für den Abschuss von Wölfen",
+    "detail": "Der Nationalrat nahm die Motion von Fabio Regazzi mit 116 zu 73 Stimmen bei 6 Enthaltungen an, der Ständerat hatte schon zugestimmt. Der Bundesrat muss einen Umsetzungsvorschlag machen.",
+    "date": "2026-09-23",
+    "source_name": "Keystone-SDA / parlament.ch",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2026/20260923124656866194158159026_bsd085.aspx"
+   }
+  ]
+ },
+ "4078": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Partner der Anwaltskanzlei Kunz Schmid in Chur",
+    "detail": "Martin Schmid ist Mitbegründer und Partner der Kanzlei Kunz Schmid Rechtsanwälte und Notare AG in Chur.",
+    "date": null,
+    "source_name": "Swiss Life, Lebenslauf Verwaltungsrat",
+    "source_url": "https://www.swisslife.com/content/dam/com_rel/dokumente/cvs_deutsch/bod/CV_Martin_Schmid_DE.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Ständerat lehnte frühere Abstimmung über die Kompass-Initiative mit 23 zu 22 ab",
+    "detail": "Martin Schmid wollte die Kompass-Initiative vor einer allfälligen Abstimmung über die neuen EU-Verträge vors Volk bringen. Der Ständerat lehnte die Motion mit 22 gegen 23 Stimmen ab.",
+    "date": "2026-03-04",
+    "source_name": "Keystone-SDA / parlament.ch",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2026/20260304132039002194158159026_bsd104.aspx"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für Grenzgängerbewilligung über die ganze Lehrzeit angenommen",
+    "detail": "Der Nationalrat nahm die Motion von Martin Schmid mit 132 zu 59 Stimmen an, der Ständerat hatte ihr 2025 zugestimmt. Lernende sollen die Bewilligung G für die gesamte Lehrzeit erhalten.",
+    "date": "2026-03-11",
+    "source_name": "Curia Vista, Geschäft 25.3624",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253624"
+   }
+  ]
+ },
+ "4221": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Mieterverband kündigte Referendum gegen Verschärfungen im Mietrecht an",
+    "detail": "Der Mieterinnen- und Mieterverband, dessen Vizepräsident Michael Töngi ist, wollte das Referendum ergreifen, falls die Vorlagen auch im Ständerat durchkommen. Michael Töngi nannte die Aushöhlung des Mietrechts inakzeptabel.",
+    "date": "2023-03-07",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/verschaerfung-im-mietrecht-nationalrat-will-mietrecht-zugunsten-der-eigentuemer-anpassen"
+   },
+   {
+    "kind": "result",
+    "title": "Referenden gegen zwei Mietrechtsvorlagen mit je rund 76'000 Unterschriften eingereicht",
+    "detail": "Eine Allianz um den Mieterinnen- und Mieterverband reichte die Unterschriften gegen beide Vorlagen ein. Vizepräsident des Verbands ist Michael Töngi.",
+    "date": "2024-01-16",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/eigenbedarf-und-untermiete-allianz-reicht-76-000-unterschriften-gegen-zwei-mietreformen-ein"
+   },
+   {
+    "kind": "result",
+    "title": "Volk lehnte beide von Michael Töngi bekämpften Mietrechtsvorlagen ab",
+    "detail": "Das Stimmvolk sagte am 24. November 2024 knapp Nein zu beiden Mietrechtsvorlagen. Michael Töngi äusserte sich dazu als Vizepräsident des Mieterverbands auf der Seite der Gegner.",
+    "date": "2024-11-24",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/abstimmungen-24-november-2024/eidgenoessische-abstimmungen-linke-gewinnen-seilziehen-um-mietrechtsvorlagen"
+   },
+   {
+    "kind": "result",
+    "title": "Mietpreis-Initiative mit 140'048 Unterschriften eingereicht",
+    "detail": "Der Mieterinnen- und Mieterverband reichte die Initiative mit einer Allianz bei der Bundeskanzlei ein, Michael Töngi ist Vizepräsident des Verbands. Sie verlangt, dass Mieten automatisch und regelmässig überprüft werden.",
+    "date": "2026-06-23",
+    "source_name": "Mieterinnen- und Mieterverband Schweiz, Medienmitteilung",
+    "source_url": "https://www.mieterverband.ch/upd_fm_media/mvs/26_06_23_mm_einreichung-mietpreis-initiative_de.pdf/"
+   }
+  ]
+ },
+ "3897": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Motion zu straffälligen Mehrfachtätern im Asylbereich mit 135 zu 60 angenommen",
+    "detail": "Der Nationalrat nahm die Motion von Tiana Angelina Moser mit 135 zu 60 Stimmen an, der Ständerat hatte ihr im Juni 2025 zugestimmt. Der Bundesrat muss Anpassungen für einen wirkungsvollen Haft- und Wegweisungsvollzug vorschlagen.",
+    "date": "2025-12-16",
+    "source_name": "Curia Vista, Geschäft 25.3105",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253105"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat will Aktionsplan zu langlebigen Chemikalien wie PFAS",
+    "detail": "Der Bundesrat hiess den Bericht zum Postulat von Tiana Angelina Moser gut und will einen Aktionsplan lancieren. Dieser soll die Belastung von Mensch und Umwelt durch langlebige Chemikalien senken.",
+    "date": "2025-12-19",
+    "source_name": "Bundesamt für Umwelt",
+    "source_url": "https://www.bafu.admin.ch/de/pfas"
+   },
+   {
+    "kind": "result",
+    "title": "Ständerat lehnte Motion für PFAS-Absenkpfade ab",
+    "detail": "Tiana Angelina Moser verlangte mit einer Motion, dass der Bundesrat für verschiedene Sektoren Absenkpfade für den Einsatz von PFAS festlegt. Der Ständerat lehnte die Motion ab.",
+    "date": "2026-10-01",
+    "source_name": "Curia Vista, Geschäft 25.3865",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253865"
+   }
+  ]
+ },
+ "4051": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Kommission unterstützt längere Mindestbeitragszeiten für AHV und IV",
+    "detail": "Die Sozialkommission des Nationalrats gab der parlamentarischen Initiative von Thomas de Courten (25.428) mit 12 zu 12 Stimmen bei einer Enthaltung und Stichentscheid der Präsidentin Folge. Eine ordentliche AHV-Rente soll neu drei statt ein Beitragsjahr voraussetzen, eine IV-Rente fünf statt drei; als Nächstes ist die Ständeratskommission am Zug.",
+    "date": "2026-05-08",
+    "source_name": "Nau.ch",
+    "source_url": "https://www.nau.ch/politik/international/kommission-will-minimale-beitragszeiten-fur-ahv-und-iv-verlangern-67126733"
+   },
+   {
+    "kind": "result",
+    "title": "Nationalrat lehnt Meldepflicht für Beziehende von Ergänzungsleistungen ab",
+    "detail": "Die parlamentarische Initiative von Thomas de Courten (25.429) verlangte, dass Beziehende von Ergänzungsleistungen mindestens alle zwei Monate persönlich bei der Wohngemeinde vorsprechen. Der Nationalrat gab ihr mit 125 zu 64 Stimmen bei 3 Enthaltungen keine Folge.",
+    "date": "2026-09-29",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250429"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat muss Bericht zur Personalausstattung an der Grenze vorlegen",
+    "detail": "Der Nationalrat nahm das Postulat von Thomas de Courten (24.4098) mit 127 zu 62 Stimmen bei 5 Enthaltungen an; der Bundesrat hatte die Ablehnung beantragt. Der Bundesrat muss prüfen, wie das Bundesamt für Zoll und Grenzsicherheit personell ausgestattet werden kann.",
+    "date": "2025-09-08",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244098"
+   }
+  ]
+ },
+ "4224": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Ständerat lehnt sechs Wochen Ferien für Lernende mit 21 zu 20 Stimmen ab",
+    "detail": "Die Motion von Flavia Wasserfallen für eine zusätzliche Ferienwoche in der Berufslehre scheiterte im Ständerat mit 21 zu 20 Stimmen bei einer Enthaltung. Im Nationalrat sind noch vier Vorstösse mit gleichem Wortlaut hängig.",
+    "date": "2026-12-15",
+    "source_name": "Plattform J",
+    "source_url": "https://www.plattformj.ch/artikel/249535/"
+   },
+   {
+    "kind": "result",
+    "title": "Parlament verlangt besseren Schutz für schwangere Arbeitslose",
+    "detail": "Der Nationalrat nahm die Motion von Flavia Wasserfallen (24.3653) mit 103 zu 87 Stimmen an, der Ständerat hatte im September 2025 zugestimmt. Der Bundesrat muss das Gesetz so anpassen, dass während der Schwangerschaft keine Aussteuerung aus der Arbeitslosenversicherung erfolgt; den Punkt zur Lohnfortzahlung bei Beschäftigungsverboten zog Wasserfallen zurück.",
+    "date": "2026-03-10",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243653"
+   }
+  ]
+ },
+ "11505": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Gewerkschaftssekretär bei der OCST",
+    "detail": "Das Mitgliederverzeichnis der eidgenössischen Räte führt als berufliche Tätigkeit von Giorgio Fonio Gewerkschaftssekretär bei der Tessiner Gewerkschaft OCST (Organizzazione Cristiano Sociale) auf.",
+    "date": "2026-11-02",
+    "source_name": "Parlamentsdienste, Mitgliederverzeichnis",
+    "source_url": "https://www.parlament.ch/centers/documents/de/Mitgliederverzeichnis%20per%2002.11.2026.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Verwaltungsräte sollen für nicht bezahlte Quellensteuern haften",
+    "detail": "Beide Räte haben die Motion von Giorgio Fonio (24.3499) angenommen, der Nationalrat am 21. März 2025 und der Ständerat am 10. Dezember 2026. Der Bundesrat muss eine Regelung vorlegen, nach der Mitglieder der Verwaltung solidarisch haften, wenn ihr Unternehmen die Steuer als Steuersubstitut nicht entrichtet.",
+    "date": "2026-12-10",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243499"
+   }
+  ]
+ },
+ "4306": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesrat muss Verordnungen zur Fernmeldeüberwachung überarbeiten",
+    "detail": "Beide Räte haben die Motion von Johanna Gapany (25.4273) angenommen, der Ständerat am 10. Dezember 2025 und der Nationalrat am 11. März 2026. Der Bundesrat muss den Entwurf der Ausführungsverordnungen zum Überwachungsgesetz BÜPF grundlegend überarbeiten und nochmals in die Vernehmlassung geben.",
+    "date": "2026-03-11",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254273"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für einfachere Entschädigung bei Hitze scheitert mit 92 zu 94 Stimmen",
+    "detail": "Johanna Gapany verlangte, dass die Schlechtwetterentschädigung bei grosser Hitze einfacher ausbezahlt wird (24.3581). Der Ständerat nahm die Motion im September 2024 an, der Nationalrat lehnte sie mit 94 zu 92 Stimmen bei 4 Enthaltungen ab.",
+    "date": "2025-03-20",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243581"
+   }
+  ]
+ },
+ "4184": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Nationalrat verlangt Machbarkeitsstudie zur Statistik über Femizide",
+    "detail": "Der Nationalrat überwies das Postulat von Sibel Arslan mit 120 zu 67 Stimmen. Der Bundesrat, der das Postulat unterstützte, muss die Machbarkeit einer statistischen Erfassung von Femiziden prüfen.",
+    "date": "2025-03-19",
+    "source_name": "Parlament, SDA-Meldung",
+    "source_url": "https://www.parlament.ch/fr/services/news/Pages/2025/20250319174349356194158159026_bsf173.aspx"
+   },
+   {
+    "kind": "result",
+    "title": "Kommissionen beider Räte für neues Verfahren bei der Auswahl von Bundesrichtern",
+    "detail": "Die Rechtskommissionen des Nationalrats (Februar 2025) und des Ständerats (Januar 2026) unterstützen die parlamentarische Initiative von Sibel Arslan (23.485). Die Gerichtskommission soll für ihre Auswahlverfahren einen Fachbeirat beiziehen können; das Geschäft liegt bei der Nationalratskommission.",
+    "date": "2026-01-26",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230485"
+   },
+   {
+    "kind": "result",
+    "title": "Nationalrat lehnt von Sibel Arslan mitlancierte Demokratie-Initiative ab",
+    "detail": "Sibel Arslan ist Co-Initiantin der Demokratie-Initiative, die einen Anspruch auf Einbürgerung nach fünf Jahren Aufenthalt und einheitliche Verfahren verlangt. Der Nationalrat lehnte die Volksinitiative ab, wie zuvor der Bundesrat.",
+    "date": "2026-04-30",
+    "source_name": "Swissinfo",
+    "source_url": "https://www.swissinfo.ch/ger/schweizer-politik/erleichterte-einb%C3%BCrgerung-f%C3%BCr-ausl%C3%A4nder-das-betrifft-auch-auslandschweizer/91341381"
+   }
+  ]
+ },
+ "4083": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zugang zu Ladestationen in Mietshäusern: Parlament überweist Motion Grossen",
+    "detail": "Der Ständerat hiess die Motion von Jürg Grossen mit 24 zu 18 Stimmen gut, der Nationalrat hatte bereits zugestimmt. Der Bundesrat, der dagegen war, muss dafür sorgen, dass Mietende und Stockwerkeigentümer Zugang zu einer Ladestation für Elektroautos haben.",
+    "date": "2025-06-11",
+    "source_name": "Parlament, SDA-Meldung",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2025/20250611120346176194158159026_bsd084.aspx"
+   },
+   {
+    "kind": "result",
+    "title": "Ständerat lehnt gelockerte Arbeitszeitregeln für hohe Einkommen ab",
+    "detail": "Jürg Grossen verlangte, die Arbeits- und Ruhezeitbestimmungen ab einem Jahreslohn von 120'000 Franken weitgehend zu liberalisieren (24.3779). Der Nationalrat nahm die Motion mit 129 zu 59 Stimmen an, der Ständerat lehnte sie am 15. Dezember 2026 ab.",
+    "date": "2026-12-15",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243779"
+   },
+   {
+    "kind": "result",
+    "title": "Löhne beim Bund sollen nicht stärker steigen als in der Privatwirtschaft",
+    "detail": "Beide Räte haben die Motion von Jürg Grossen (24.3780) angenommen, der Nationalrat im Mai 2025 mit 123 zu 62 Stimmen und der Ständerat am 12. März 2026. Der Bundesrat hatte die Annahme beantragt.",
+    "date": "2026-03-12",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243780"
+   }
+  ]
+ },
+ "4158": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Motion für Gefechtsübungen der Armee in der Schweiz überwiesen",
+    "detail": "Der Nationalrat nahm die Motion von Thomas Burgherr am 4. Juni 2026 mit 127 zu 61 Stimmen an, der Ständerat stimmte am 2. Dezember 2026 zu. Der Bundesrat muss nun Vorgaben abbauen, die realitätsnahe Übungen im Inland verhindern.",
+    "date": "2026-12-02",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253790"
+   },
+   {
+    "kind": "result",
+    "title": "Motion zum Umbau stillgelegter Bauernhöfe überwiesen",
+    "detail": "Der Nationalrat nahm die Motion von Thomas Burgherr am 26. Februar 2024 mit 95 zu 93 Stimmen bei 4 Enthaltungen an, der Ständerat stimmte am 17. Dezember 2026 zu. Sie verlangt, dass das Volumen voll erschlossener, stillgelegter Höfe besser genutzt werden kann.",
+    "date": "2026-12-17",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233717"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für weniger ausserparlamentarische Kommissionen im Ständerat gescheitert",
+    "detail": "Der Nationalrat nahm die Motion von Thomas Burgherr am 15. April 2024 mit 114 zu 71 Stimmen an. Der Ständerat lehnte sie am 11. Dezember 2024 ab, damit ist sie erledigt.",
+    "date": "2024-12-11",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224482"
+   }
+  ]
+ },
+ "4213": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur Besteuerung in der Landwirtschaft liegt vor",
+    "detail": "Der Bundesrat veröffentlichte am 19. Juni 2026 den Bericht, den Samuel Bendahan und drei weitere Ratsmitglieder mit Postulaten verlangt hatten. Er sieht darin keinen Handlungsbedarf.",
+    "date": "2026-06-19",
+    "source_name": "Eidgenössisches Finanzdepartement, Bericht des Bundesrates",
+    "source_url": "https://www.efd.admin.ch/dam/de/sd-web/5lPUYtFwO3Hw/bericht-de.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für ein KI-Kompetenzzentrum abgelehnt",
+    "detail": "Der Nationalrat lehnte die Motion von Samuel Bendahan am 19. Juni 2025 mit 111 zu 75 Stimmen bei 2 Enthaltungen ab. Sie verlangte Massnahmen für ein Kompetenzzentrum für neue Technologien, insbesondere für künstliche Intelligenz.",
+    "date": "2025-06-19",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233849"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für einen «Bundesscheck» bei Kaufkraftverlust abgelehnt",
+    "detail": "Der Nationalrat lehnte die Motion von Samuel Bendahan am 28. Februar 2024 mit 131 zu 61 Stimmen ab. Haushalte mit mittlerem oder tiefem Einkommen hätten bei stark steigenden Lebenshaltungskosten einen Beitrag erhalten sollen.",
+    "date": "2024-02-28",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223767"
+   }
+  ]
+ },
+ "4070": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesrat setzt Motion gegen Schwarzarbeit mit Gesetzesvorlage um",
+    "detail": "Der Bundesrat schickte im Juni 2026 eine Änderung des Gesetzes gegen die Schwarzarbeit in die Vernehmlassung und kommt damit einer Motion von Martin Candinas nach. Kontrollorgane sollen enger mit Handelsregister-, Betreibungs- und Konkursämtern zusammenarbeiten.",
+    "date": "2026-06-19",
+    "source_name": "cash.ch",
+    "source_url": "https://www.cash.ch/news/bundesrat-will-schwarzarbeit-effizienter-bekampfen-946785"
+   },
+   {
+    "kind": "result",
+    "title": "Motion gegen gefälschte Schweizer Rufnummern einstimmig überwiesen",
+    "detail": "Der Ständerat nahm die Motion von Martin Candinas im März 2026 einstimmig an, sie geht an den Bundesrat. Dieser muss Anbieter verpflichten, Anrufe mit gefälschten Schweizer Nummern zu erkennen und zu unterbinden.",
+    "date": "2026-03-19",
+    "source_name": "Netzwoche",
+    "source_url": "https://www.netzwoche.ch/news/2026-03-20/parlament-will-betruegern-das-handwerk-legen"
+   },
+   {
+    "kind": "result",
+    "title": "Motion zur Kontrolle von Unterschriftensammlungen ohne Entscheid abgeschrieben",
+    "detail": "Die Motion von Martin Candinas wurde am 2. Oktober 2026 abgeschrieben, weil der Rat sie nicht innert zwei Jahren behandelt hatte. Stimmberechtigte sollten bei der Gemeinde einsehen können, welche Begehren sie unterschrieben haben.",
+    "date": "2026-10-02",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244220"
+   }
+  ]
+ },
+ "4152": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu schnelleren Bauverfahren liegt vor",
+    "detail": "Der Bundesrat erfüllte am 2. April 2026 mit einem Bericht das Postulat von Hans Wicki und vier weitere Postulate. Er sieht Handlungsbedarf und beauftragte das UVEK, bis Ende 2026 eine Vernehmlassungsvorlage zu unterbreiten.",
+    "date": "2026-04-02",
+    "source_name": "Bericht des Bundesrates, parlament.ch",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20244411/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Motion zu Schwellenwerten im Beschaffungswesen überwiesen",
+    "detail": "Der Ständerat nahm die Motion von Hans Wicki am 9. März 2026 an, der Nationalrat am 16. September 2026. Der Bundesrat muss die Schwellenwerte ausserhalb der Staatsverträge bis zum 3. Quartal 2027 neu festlegen, gültig ab 2028.",
+    "date": "2026-09-16",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254638"
+   }
+  ]
+ },
+ "4286": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Kommission verabschiedet Gesetz zum CO2-Grenzausgleich bei Zement",
+    "detail": "Die Umweltkommission des Nationalrats nahm am 31. August 2026 mit 14 zu 10 Stimmen einen Gesetzesentwurf an, der die parlamentarische Initiative 21.432 von Franziska Ryser umsetzt. Vorgesehen ist eine Abgabe auf Zementimporte aus Ländern ohne vergleichbaren CO2-Preis.",
+    "date": "2026-08-31",
+    "source_name": "UREK-N, Medienmitteilung, parlament.ch",
+    "source_url": "https://www.parlament.ch/press-releases/Pages/mm-urek-n-2026-08-31.aspx?lang=1031"
+   },
+   {
+    "kind": "promise",
+    "title": "Mobilitätsbon von über 100 Franken pro Person und Jahr",
+    "detail": "Franziska Ryser stellte die Mobilitätsbon-Initiative vor: Eine Abgabe auf Flugtickets und Privatjets soll jeder in der Schweiz wohnhaften Person jährlich einen ÖV-Gutschein von über 100 Franken bringen. Die Unterschriftensammlung startete am 28. April 2026.",
+    "date": "2026-04-28",
+    "source_name": "Referat Franziska Ryser, Medienkonferenz (VCS)",
+    "source_url": "https://www.verkehrsclub.ch/assets/files/Medien/Medienkonferenzen/2026/20260428_Mobilitaetsbon-Inititive/20260428_Mobilitaetsbon_Referat_Franziska_Ryser.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für eine Flugticketabgabe abgelehnt",
+    "detail": "Der Nationalrat lehnte die Motion von Franziska Ryser am 12. Juni 2024 mit 122 zu 70 Stimmen bei 2 Enthaltungen ab. Sie verlangte eine nach Emissionen abgestufte Abgabe auf Flugtickets.",
+    "date": "2024-06-12",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223784"
+   }
+  ]
+ },
+ "4208": {
+  "updated": "2026-12-23",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Motion für eine Tunnelmaut an den Alpenübergängen knapp abgelehnt",
+    "detail": "Der Nationalrat lehnte am 6. Mai 2025 drei Motionen für eine variable Maut auf der Nord-Süd-Achse mit 91 zu 90 Stimmen bei 7 Enthaltungen und Stichentscheid ab. Eine davon stammte von Matthias Samuel Jauslin.",
+    "date": "2025-05-06",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/de/news/schweiz/nationalrat-will-keine-mautgebuehren-auf-der-nord-sued-achse-li.2683459"
+   },
+   {
+    "kind": "result",
+    "title": "Motion zum Leistungsauftrag der Post im Nationalrat angenommen",
+    "detail": "Der Nationalrat nahm die Motion von Matthias Samuel Jauslin am 13. März 2024 mit 112 zu 80 Stimmen bei 1 Enthaltung an. Sie will die Post auf ihren verfassungsmässigen Auftrag beschränken und liegt bei der Kommission des Ständerats.",
+    "date": "2024-03-13",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223226"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Baubewilligungen: Bundesrat will keine Koordination durch den Bund",
+    "detail": "Der Bundesrat erfüllte am 2. April 2026 das Postulat von Matthias Samuel Jauslin zusammen mit vier weiteren in einem Bericht. Die vom Postulat vorgesehene Koordination und Förderung durch den Bund braucht es laut Bundesrat nicht.",
+    "date": "2026-04-02",
+    "source_name": "Bericht des Bundesrates, parlament.ch",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20244411/Bericht%20BR%20D.pdf"
    }
   ]
  }
