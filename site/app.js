@@ -123,7 +123,8 @@ function long(items, build, n, label) {
 function detail(p) {
   const paid = p.ties.filter((t) => t.paid), unpaid = p.ties.filter((t) => !t.paid);
   const tie = (t) => el("li", {}, el("b", {}, t.name), el("small", {}, [t.role, t.type].filter((x) => x && x !== "Keine Angaben").join(", ")));
-  const count = (...r) => p.motions.filter((m) => r.includes(m.result)).length;
+  const start = data.legislature.start, filed = p.motions.filter((m) => m.filedOn >= start), earlier = p.motions.length - filed.length;
+  const count = (...r) => filed.filter((m) => r.includes(m.result)).length;
   const found = research[p.id];
   const sessions = data.sessions.map((s) => ({ s, t: totals(p, (m) => m >= s.start.slice(0, 7) && m <= s.end.slice(0, 7)) }))
     .filter(({ t }) => t.voted + t.missed + t.excused + t.speeches + t.filed + t.passed).reverse();
@@ -138,7 +139,7 @@ function detail(p) {
         paid.length ? [suit(p, paid), ...long(paid, tie, 5, "bezahlte Mandate")] : el("p", {}, "Keine bezahlten Mandate deklariert."),
         unpaid.length > 0 && el("details", {}, el("summary", {}, `${unpaid.length} unbezahlte Mandate`), el("ul", { class: "list" }, unpaid.map(tie)))),
       el("section", {}, el("h3", {}, "Vorstösse in dieser Legislatur"),
-        p.motions.length ? [el("p", {}, `${p.motions.length} eingereicht: ${count("passed", "fulfilled")} angenommen, ${count("failed")} nicht durchgekommen, ${count("open")} hängig${count("closed") ? `, ${count("closed")} parlamentarische Initiativen erledigt` : ""}.`),
+        p.motions.length ? [el("p", {}, `${filed.length} eingereicht: ${count("passed", "fulfilled")} angenommen, ${count("failed")} nicht durchgekommen, ${count("open")} hängig${count("closed") ? `, ${count("closed")} parlamentarische Initiativen erledigt` : ""}.${earlier ? ` Dazu ${earlier} früher eingereicht und in dieser Legislatur angenommen.` : ""}`),
           el("p", { class: "note" }, "Nicht durchgekommen heisst abgelehnt, zurückgezogen oder nach zwei Jahren unbehandelt abgeschrieben."),
           ...long([...p.motions].sort((a, b) => !!b.passedOn - !!a.passedOn), (m) => el("li", {},
             el("a", { href: `https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=${m.id}`, target: "_blank", rel: "noopener" }, m.title),

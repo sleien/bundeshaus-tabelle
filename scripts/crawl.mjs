@@ -131,12 +131,23 @@ async function main() {
   const started = sessions.filter((s) => ms(s.StartDate) <= now);
   log(`${members.length} members, ${interests.length} interests, ${started.length} sessions`);
 
-  const [roles, businesses, statuses] = await Promise.all([
+  // Motions often take years, so items filed before this term but passed during
+  // it have to be fetched too. 2011 covers everything still open in 2023.
+  const older = "(BusinessType eq 5 or BusinessType eq 6)";
+  const before = (field) => `${older} and ${field} ge datetime'2011-01-01T00:00:00' and ${field} lt ${since}`;
+  const [roles, businesses, statuses, olderRoles, olderBusinesses, olderPassed] = await Promise.all([
     all("BusinessRole", `Role eq 7 and MemberCouncilNumber ne null and BusinessSubmissionDate ge ${since}`,
       "BusinessNumber,MemberCouncilNumber"),
     all("Business", `SubmissionDate ge ${since}`,
       "ID,BusinessShortNumber,BusinessTypeName,Title,SubmissionDate,BusinessStatusText"),
     all("BusinessStatus", `BusinessNumber ge ${start.slice(0, 4)}0000`,
+      "BusinessNumber,BusinessStatusId,BusinessStatusDate"),
+    all("BusinessRole", `Role eq 7 and MemberCouncilNumber ne null and ${before("BusinessSubmissionDate")}`,
+      "BusinessNumber,MemberCouncilNumber"),
+    all("Business", before("SubmissionDate"),
+      "ID,BusinessShortNumber,BusinessTypeName,Title,SubmissionDate,BusinessStatusText"),
+    // Every hand-over and everything after it, to find the first one per item.
+    all("BusinessStatus", `BusinessNumber ge 20110000 and BusinessNumber lt ${start.slice(0, 4)}0000 and (BusinessStatusId eq 209 or BusinessStatusId eq 215 or BusinessStatusId eq 216 or BusinessStatusId eq 218 or BusinessStatusId eq 229)`,
       "BusinessNumber,BusinessStatusId,BusinessStatusDate"),
   ]);
   log(`${businesses.length} items of business, ${statuses.length} status changes`);
@@ -156,11 +167,18 @@ async function main() {
   // ---------- assemble ----------
   const business = new Map(businesses.map((b) => [b.ID, b]));
   const history = groupBy(statuses, "BusinessNumber");
+  for (const [number, rows] of groupBy(olderPassed, "BusinessNumber")) history.set(number, rows);
+  const filedEarlier = new Set();
+  for (const b of olderBusinesses) {
+    const { passedOn } = outcomeOf(history.get(b.ID) ?? []);
+    if (passedOn && passedOn >= start) { business.set(b.ID, b); filedEarlier.add(b.ID); }
+  }
+  log(`${filedEarlier.size} older items passed this term`);
   const byPerson = {
     tenures: groupBy(tenures, "PersonNumber"),
     interests: groupBy(interests, "PersonNumber"),
     committees: groupBy(committees, "PersonNumber"),
-    roles: groupBy(roles, "MemberCouncilNumber"),
+    roles: groupBy([...roles, ...olderRoles.filter((r) => filedEarlier.has(r.BusinessNumber))], "MemberCouncilNumber"),
     speeches: groupBy(speeches, "PersonNumber"),
   };
   const unknownDecisions = new Set();
@@ -199,7 +217,7 @@ async function main() {
         bucket(filedOn).questions++;
         continue;
       }
-      bucket(filedOn).filed++;
+      if (filedOn >= start) bucket(filedOn).filed++;
       const o = outcomeOf(history.get(number) ?? []);
       // Parliamentary initiatives never reach status 209, so "passed" is not
       // defined for them: show the official status text instead.
