@@ -71,6 +71,10 @@ const groupBy = (rows, key) => {
   return m;
 };
 
+// Offices and activities are one text field per member, separated by semicolons.
+const entries = (text) => [...new Set((text ?? "").split(/[;\n]/).map((s) => s.trim())
+  .filter((s) => /\p{L}/u.test(s) && !/^(autres?|andere|altro|keine|aucune?|nessuno)$/i.test(s)))];
+
 // BusinessStatusId values. 209 means parliament passed the motion or postulate
 // and handed it to the Federal Council; 215/216/218 only occur after that.
 const HANDED_OVER = 209, DONE = 229;
@@ -128,7 +132,7 @@ async function main() {
 
   const [membersRaw, tenures, interests, committees, sessions] = await Promise.all([
     all("MemberCouncil", "Active eq true",
-      "PersonNumber,FirstName,LastName,CouncilAbbreviation,CantonAbbreviation,CantonName,PartyAbbreviation,PartyName,ParlGroupName,DateJoining,DateLeaving"),
+      "PersonNumber,FirstName,LastName,CouncilAbbreviation,CantonAbbreviation,CantonName,PartyAbbreviation,PartyName,ParlGroupName,DateJoining,DateLeaving,Mandates,AdditionalActivity"),
     all("MemberCouncilHistory", "", "PersonNumber,CouncilAbbreviation,DateJoining,DateLeaving"),
     all("PersonInterest", "",
       "PersonNumber,InterestName,InterestTypeText,FunctionInAgencyText,Paid"),
@@ -272,6 +276,7 @@ async function main() {
       ties: (byPerson.interests.get(id) ?? [])
         .map((i) => ({ name: i.InterestName, type: i.InterestTypeText, role: i.FunctionInAgencyText, paid: i.Paid === true }))
         .sort((a, b) => b.paid - a.paid || a.name.localeCompare(b.name, "de")),
+      offices: entries(m.Mandates), activities: entries(m.AdditionalActivity),
       months, motions,
     };
   }).sort((a, b) => a.last.localeCompare(b.last, "de") || a.first.localeCompare(b.first, "de"));

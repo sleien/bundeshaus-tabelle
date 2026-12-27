@@ -14,11 +14,13 @@ if (ids.size !== data.people.length) errors.push("duplicate members");
 for (const p of data.people) {
   if (!p.last || !p.party || !p.canton) errors.push(`${p.id}: name, party or canton missing`);
   for (const m of p.motions) if (m.vote && !(m.vote.yes + m.vote.no + m.vote.abstained <= 200 && m.vote.yes + m.vote.no > 0)) errors.push(`${p.id}: bad vote count for ${m.nr}`);
+  for (const s of [...p.offices ?? [null], ...p.activities ?? [null]]) if (typeof s !== "string" || !s.trim()) errors.push(`${p.id}: bad office or activity`);
   for (const [month, m] of Object.entries(p.months)) {
     if (!/^\d{4}-\d{2}$/.test(month)) errors.push(`${p.id}: bad month ${month}`);
     if (Object.values(m).some((n) => !Number.isInteger(n) || n < 0)) errors.push(`${p.id}: bad number in ${month}`);
   }
 }
+if (data.people.filter((p) => p.offices?.length).length < 150) errors.push("too few members with offices");
 for (const [id, r] of Object.entries(research)) {
   // Former members keep their entry; the page simply does not show it.
   if (!/^\d{4}-\d{2}-\d{2}$/.test(r.updated ?? "")) errors.push(`research ${id}: updated missing`);

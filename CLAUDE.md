@@ -31,6 +31,7 @@ Follow the rules in the `SYSTEM` prompt of `scripts/research.mjs`. They matter b
 - Vote decision 6 is an official excuse, 5 an unexplained absence, 7 the presiding member.
 - The source opens a new membership record every term, so `DateJoining` is not the start of someone's time in office.
 - Motions filed before the term can pass during it. The crawler adds them, so "passed" can exceed what was filed this term.
+- `Mandates` and `AdditionalActivity` are free text in the member's language, mix current and past offices, and rarely say if they are paid. Show them as they are, never count them as ties.
 - Campaign register: names are spelled differently from parliament's (middle names, "Appenzell Ausserrhoden"), and party labels contain typos. Match on surname, first given name and canton.
 - Campaign totals do not always equal the sum of their parts. That is how they were declared, so show the declared total.
 - Private donors are public in the register, but the site shows them only as "Privatperson".

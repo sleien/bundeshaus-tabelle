@@ -162,6 +162,10 @@ function detail(p) {
       el("section", {}, el("h3", {}, paid.length === 1 ? "1 bezahltes Mandat" : `${paid.length} bezahlte Mandate`),
         paid.length ? [suit(p, paid), ...long(paid, tie, 5, "bezahlte Mandate")] : el("p", {}, "Keine bezahlten Mandate deklariert."),
         unpaid.length > 0 && el("details", {}, el("summary", {}, `${unpaid.length} unbezahlte Mandate`), el("ul", { class: "list" }, unpaid.map(tie)))),
+      p.offices.length + p.activities.length > 0 && el("section", {}, el("h3", {}, "Weitere Ämter laut Parlamentsprofil"),
+        el("p", { class: "note" }, "Freitext aus dem Profil, in der Originalsprache und nicht Teil des Interessenregisters. Er nennt auch frühere Ämter, nicht immer mit Datum."),
+        ...(p.offices.length ? long(p.offices, (s) => el("li", {}, s), 5, "Ämter") : long(p.activities, (s) => el("li", {}, s), 5, "Tätigkeiten")),
+        p.offices.length > 0 && p.activities.length > 0 && el("details", {}, el("summary", {}, `${p.activities.length === 1 ? "1 weitere Tätigkeit" : `${p.activities.length} weitere Tätigkeiten`}, oft parlamentarische Gruppen`), el("ul", { class: "list" }, p.activities.map((s) => el("li", {}, s))))),
       money(p),
       el("section", {}, el("h3", {}, "Vorstösse in dieser Legislatur"),
         p.motions.length ? [el("p", {}, `${filed.length} eingereicht: ${count("passed", "fulfilled")} angenommen, ${count("failed")} nicht durchgekommen, ${count("open")} hängig${count("closed") ? `, ${count("closed")} parlamentarische Initiativen erledigt` : ""}.${earlier ? ` Dazu ${earlier} früher eingereicht und in dieser Legislatur angenommen.` : ""}`),
@@ -220,7 +224,7 @@ function csv() {
 async function start() {
   const load = async (f) => { const r = await fetch(`data/${f}`, { cache: "no-cache" }); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); };
   [data, research, campaigns] = await Promise.all([load("politicians.json"), load("research.json").catch(() => ({})), load("campaigns.json")]);
-  for (const p of data.people) p.search = plain([p.first, p.last, p.first, p.party, p.cantonName, ...p.ties.map((t) => t.name), ...(campaigns[p.id] ?? []).flatMap((c) => [c.actor, ...c.gifts.map((g) => g.from)])].join(" "));
+  for (const p of data.people) p.search = plain([p.first, p.last, p.first, p.party, p.cantonName, ...p.ties.map((t) => t.name), ...p.offices, ...p.activities, ...(campaigns[p.id] ?? []).flatMap((c) => [c.actor, ...c.gifts.map((g) => g.from)])].join(" "));
   const active = [...new Set(data.people.flatMap((p) => Object.entries(p.months).filter(([, m]) => m.voted || m.speeches).map(([k]) => k)))].sort().reverse();
   $("period").append(el("option", { value: "all" }, `Legislatur seit ${monthName(data.legislature.start.slice(0, 7))}`), el("option", { value: "year" }, "Letzte 12 Monate"),
     el("optgroup", { label: "Monate mit Ratsbetrieb" }, active.map((m) => el("option", { value: m }, monthName(m)))));
