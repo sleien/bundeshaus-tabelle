@@ -194,6 +194,14 @@
     "date": "2025-03-19",
     "source_name": "Parlament, Curia Vista",
     "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224544"
+   },
+   {
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/fr/prozesse/69201-remunerations-des-presidences-des-partis-nationales-en-2025.pdf",
+    "date": "2025",
+    "kind": "mandate",
+    "title": "Bezahltes Präsidium der Mitte Anfang 2025",
+    "detail": "Gerhard Pfister erhielt laut einer Umfrage von Keystone-SDA Anfang 2025 als damaliger Präsident der Mitte 100 000 Franken pro Jahr."
    }
   ]
  },
@@ -604,6 +612,14 @@
     "date": "2026-03-12",
     "source_name": "Parlament, Curia Vista",
     "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243780"
+   },
+   {
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/fr/prozesse/69201-remunerations-des-presidences-des-partis-nationales-en-2025.pdf",
+    "date": "2025",
+    "kind": "mandate",
+    "title": "Spesenentschädigung für das GLP-Präsidium",
+    "detail": "Jürg Grossen erhielt laut einer Umfrage von Keystone-SDA Anfang 2025 als Präsident der GLP nur eine Spesenentschädigung von 2500 Franken pro Jahr."
    }
   ]
  },
@@ -776,6 +792,3233 @@
     "date": "2026-04-02",
     "source_name": "Bericht des Bundesrates, parlament.ch",
     "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20244411/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "11508": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Wahl ins Präsidium der Mitte-Fraktion verloren",
+    "detail": "Die Mitte-Fraktion der Bundesversammlung wählte Yvonne Bürgin zur neuen Fraktionspräsidentin. Maya Bally war die einzige Gegenkandidatin.",
+    "date": "2025-09-16",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/en/news/switzerland/yvonne-buergin-becomes-the-new-president-of-the-center-group-li.2874706"
+   }
+  ]
+ },
+ "4249": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Kinderkopftüchern: Bundesrat lehnt generelles Verbot ab",
+    "detail": "Auf ein Postulat von Marianne Binder-Keller prüfte der Bundesrat ein Verbot von Kinderkopftüchern an öffentlichen Schulen. Der Bundesrat lehnt ein generelles Verbot ab und verweist auf das geltende Recht und die Zuständigkeit der Kantone.",
+    "date": "2025-10-22",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/religionsfreiheit-bundesrat-stellt-sich-gegen-ein-kopftuchverbot-an-schulen"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zum waffenlosen Militärdienst: Gesuche sollen digital werden",
+    "detail": "Der Bericht des Bundesrates zum Postulat von Marianne Binder-Keller sieht ein digitales Gesuchsverfahren und bessere Information vor. Weitergehende Erleichterungen beim Zugang lehnt der Bundesrat ab.",
+    "date": "2026-12-04",
+    "source_name": "Bundesrat (Bericht zum Postulat 25.4108)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2025/20254108/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Zur Präsidentin der Schweizer Europarats-Delegation gewählt",
+    "detail": "Die Schweizer Delegation bei der Parlamentarischen Versammlung des Europarates wählte Marianne Binder-Keller im Januar 2026 zur Präsidentin.",
+    "date": "2026-01",
+    "source_name": "Schweizer Parlament",
+    "source_url": "https://www.parlament.ch/press-releases/Pages/info-erd-2026-02-04.aspx?lang=1031"
+   }
+  ]
+ },
+ "10813": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Co-Präsidentin der Gesellschaft für angewandte Berufsbildungsforschung",
+    "detail": "Simona Brizzi bildet mit Nationalrat Hans Jörg Rüegsegger das Co-Präsidium der Schweizerischen Gesellschaft für angewandte Berufsbildungsforschung (SGAB). Angaben zu einer Entschädigung macht die Quelle nicht.",
+    "date": null,
+    "source_name": "SGAB",
+    "source_url": "https://www.sgab-srfp.ch/vorstand/"
+   },
+   {
+    "kind": "mandate",
+    "title": "Vorstandsmitglied der Konferenz Höhere Fachschulen (K-HF)",
+    "detail": "Die Konferenz Höhere Fachschulen führt Simona Brizzi als Mitglied ihres Vorstands auf. Angaben zu einer Entschädigung macht die Quelle nicht.",
+    "date": null,
+    "source_name": "K-HF",
+    "source_url": "https://www.k-hf.ch/vorstand"
+   },
+   {
+    "kind": "mandate",
+    "title": "Vorstandsmitglied von educationsuisse",
+    "detail": "Simona Brizzi nennt auf der eigenen Website ein Vorstandsmandat bei educationsuisse seit 2024. Angaben zu einer Entschädigung macht die Quelle nicht.",
+    "date": "2024",
+    "source_name": "Website von Simona Brizzi",
+    "source_url": "https://simonabrizzi.ch/positionenmandate"
+   }
+  ]
+ },
+ "4189": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Rücktritt als Präsident des Nutzfahrzeugverbands ASTAG im Frühling 2027",
+    "detail": "Thierry Burkart gibt das ASTAG-Präsidium nach sieben Jahren ab und bleibt bis zur Delegiertenversammlung vom 29. April 2027 im Amt.",
+    "date": "2026-11-30",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/en/news/fdp-council-of-states-member-thierry-burkart-to-step-down-as-head-of-astag-in-2027-li.3692951"
+   },
+   {
+    "kind": "mandate",
+    "title": "Stiftungsrat der FSD und Beirat der Stiebel Eltron AG",
+    "detail": "Die Stiftung für Minenräumung FSD führt Thierry Burkart als Mitglied ihres Stiftungsrats. Ihre Liste der Interessenbindungen nennt zudem einen Beiratssitz bei der Stiebel Eltron AG in Lupfig.",
+    "date": "2026-03-24",
+    "source_name": "FSD (Interessenbindungen des Stiftungsrats)",
+    "source_url": "https://fsd.ch/wp-content/uploads/2026/03/Interessenbindungen-Thierry-Burkart.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zum Langzeitbetrieb der Kernkraftwerke liegt vor",
+    "detail": "Der Bericht des Bundesrates zum Postulat von Thierry Burkart hält einen Betrieb von Gösgen und Leibstadt bis maximal 80 Jahre für technisch möglich und meist wirtschaftlich. Eine finanzielle Förderung erachtet der Bundesrat derzeit als nicht notwendig.",
+    "date": "2026-05-13",
+    "source_name": "Bundesrat (Bericht zum Postulat 23.4152)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20234152/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "mandate",
+    "title": "FDP machte Anfang 2025 keine Angaben zur Entschädigung des Präsidiums",
+    "detail": "In einer Umfrage von Keystone-SDA wollte die FDP nicht angeben, wie Thierry Burkart als damaliger Parteipräsident entschädigt wird.",
+    "date": "2025",
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/fr/prozesse/69201-remunerations-des-presidences-des-partis-nationales-en-2025.pdf"
+   }
+  ]
+ },
+ "4266": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "CEO des Transportunternehmens Giezendanner",
+    "detail": "Benjamin Giezendanner leitet als CEO das gleichnamige Transport- und Logistikunternehmen mit über 250 Angestellten.",
+    "date": "2026-08-25",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://bluewin.ch/en/news/switzerland/albert-rosti-lacks-the-courage-when-it-comes-to-road-expansion-li.3574395"
+   },
+   {
+    "kind": "result",
+    "title": "Ständeratswahl 2023 im zweiten Wahlgang verloren",
+    "detail": "Benjamin Giezendanner erhielt 79'429 Stimmen, Marianne Binder-Keller (Mitte) 84'431. Die SVP verlor damit ihren Aargauer Ständeratssitz.",
+    "date": "2023-11-19",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/wahlen-2023/wahlen-2023-aargau/staenderat-kanton-aargau-ueberraschung-marianne-binder-mitte-ist-staenderaetin"
+   }
+  ]
+ },
+ "4161": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Rücktritt aus dem Nationalrat und als Präsident der SVP Aargau auf Ende 2026",
+    "detail": "Andreas Glarner kündigte am kantonalen Parteitag an, beide Ämter Ende Jahr abzugeben.",
+    "date": "2026-08-26",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/en/news/switzerland/svp-national-council-member-andreas-glarner-resigns-li.3576708"
+   }
+  ]
+ },
+ "14803": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4314": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4317": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Will bis zum Ende der Legislatur 2027 im Nationalrat bleiben",
+    "detail": "Alois Huber bestätigte, das Mandat bis zum Ende der Legislatur 2027 auszuüben.",
+    "date": "2026-12-17",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/en/news/aargau-svp-national-council-member-alois-huber-will-remain-in-office-li.3715063"
+   }
+  ]
+ },
+ "4218": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4333": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "17101": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Mitglied der Stadtregierung von Lenzburg",
+    "detail": "Barbara Portmann gehört seit 2022 der Lenzburger Stadtregierung an und leitet dort das Ressort Bildung, Jugend und Familie.",
+    "date": "2026-06-01",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/en/news/switzerland/two-new-national-councillors-for-the-greens-and-the-glp-li.3258178"
+   }
+  ]
+ },
+ "10801": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "18120": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Geschäftsleitung der Schoop + Co. AG",
+    "detail": "Adrian Schoop führt die Schoop + Co. AG (Dach, Gartenbau, Photovoltaik) seit 2021 gemeinsam mit Franziska Schoop.",
+    "date": "2021",
+    "source_name": "Schoop + Co. AG",
+    "source_url": "https://schoop.com/ueber-uns"
+   }
+  ]
+ },
+ "4295": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur europäischen Solarindustrie nach Postulat Suter",
+    "detail": "Der Bundesrat legte den Bericht «Beiträge der Schweiz an den Aufbau einer europäischen Solarindustrie» vor. Das Postulat 21.3870 von Gabriela Suter erachtet der Bundesrat damit als erfüllt.",
+    "date": "2024-06-07",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Nationale Wasserstoffstrategie nach Motion Suter",
+    "detail": "Der Bundesrat verabschiedete am 13. Dezember 2024 die nationale Wasserstoffstrategie. Damit wurden die Motion 20.4406 von Gabriela Suter und eine Motion der ständerätlichen Umweltkommission umgesetzt.",
+    "date": "2024-12-13",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   }
+  ]
+ },
+ "4057": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Als Co-Präsident der SP Schweiz bestätigt",
+    "detail": "Rund 400 Delegierte bestätigten Cédric Wermuth und Mattea Meyer am Parteitag in Davos einstimmig im Co-Präsidium der SP Schweiz.",
+    "date": "2024-10-26",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/en/news/international/wermuth-and-meyer-can-continue-as-co-presidents-of-the-sp-switzerland-li.2421728"
+   },
+   {
+    "kind": "mandate",
+    "title": "Bezahltes Co-Präsidium der SP Schweiz",
+    "detail": "Cédric Wermuth erhielt Anfang 2025 laut einer Umfrage von Keystone-SDA 40 000 Franken pro Jahr als Co-Präsident der SP Schweiz.",
+    "date": "2025",
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/fr/prozesse/69201-remunerations-des-presidences-des-partis-nationales-en-2025.pdf"
+   }
+  ]
+ },
+ "16706": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Präsident des Hauseigentümerverbands Appenzell Ausserrhoden",
+    "detail": "Edgar Bischof präsidiert den Hauseigentümerverband Appenzell Ausserrhoden.",
+    "date": "2026-03-20",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/en/news/switzerland/edgar-bischof-svp-from-ausserrhoden-takes-oath-of-office-in-the-national-council-li.3152867"
+   }
+  ]
+ },
+ "4075": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht des Bundesrats zur Zuwanderungsabgabe nach Postulat Caroni",
+    "detail": "Der Bundesrat legte den Bericht in Erfüllung des Postulats 23.4365 von Andrea Caroni vor. Demnach ist eine Abgabe für Staatsangehörige aus EU und EFTA nicht mit dem Freizügigkeitsabkommen vereinbar.",
+    "date": "2026-05-06",
+    "source_name": "Bundesrat (Bericht auf parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20234365/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht des Bundesrats zu Asylverfahren im Ausland nach Postulat Caroni",
+    "detail": "Der Bericht erfüllt das Postulat 23.4490 von Andrea Caroni. Laut der zugehörigen Studie wäre eine Verlagerung ins Ausland rechtlich möglich, aber mit erheblichen Hürden und Risiken verbunden.",
+    "date": "2026-04",
+    "source_name": "Bundesrat (Bericht auf parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20234490/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Zum Präsidenten des Ständerats gewählt",
+    "detail": "Der Ständerat wählte Andrea Caroni am ersten Tag der Dezembersession 2024 mit 43 Stimmen turnusgemäss vom Vizepräsidenten zum Präsidenten.",
+    "date": "2024-12-02",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/neuer-staenderatspraesident-andrea-caroni-fuer-den-rechtsstaat-und-gemeinsinn"
+   }
+  ]
+ },
+ "4056": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "35 Millionen Franken zusätzlich für den Wald nach Motion Fässler",
+    "detail": "Nach Annahme der Motion 23.4155 von Daniel Fässler stehen für 2025 und 2026 je 17.5 Millionen Franken zusätzlich für die Programmvereinbarung Wald zur Verfügung. Laut Bundesamt für Umwelt konnten die gesamten 35 Millionen Franken verpflichtet werden.",
+    "date": "2025-12-16",
+    "source_name": "Bundesamt für Umwelt (BAFU)",
+    "source_url": "https://www.bafu.admin.ch/de/4-newsletter-wald-und-holz-2025-161225"
+   }
+  ]
+ },
+ "4282": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur zweiten Säule für Mehrfachbeschäftigte nach Postulat Rechsteiner",
+    "detail": "Der Bundesrat veröffentlichte den Bericht zum Postulat 23.4168 von Thomas Rechsteiner. Den besten Effekt auf die Vorsorge haben laut Bericht Modelle, die eine Änderung der Eintrittsschwelle mit Massnahmen beim Koordinationsabzug kombinieren.",
+    "date": "2025-10-22",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20234168/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Motion «AHV endlich digitalisieren» soll mit neuem Gesetz erledigt werden",
+    "detail": "Der Bundesrat beantragte, die Motion 23.4435 von Thomas Rechsteiner mit der Botschaft zum Bundesgesetz über die Informationssysteme in den Sozialversicherungen vom 12. September 2025 abzuschreiben.",
+    "date": "2025-09-12",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4315": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu absichtlich verkürzter Produktlebensdauer nach Postulat Brenzikofer",
+    "detail": "Der Bundesrat erfüllte mit dem Bericht das Postulat 21.4224 von Florence Brenzikofer. Laut Bericht ist der Rechtsrahmen zum Vorgehen gegen geplante Obsoleszenz grundsätzlich vorhanden.",
+    "date": "2024-06-26",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/88378.pdf"
+   }
+  ]
+ },
+ "806": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Metropolitanregionen und Grenzräumen nach Postulat Graf",
+    "detail": "Der Bundesrat setzte mit dem Bericht das Postulat 23.3227 von Maya Graf um. Es fragte insbesondere nach der Schweizer Teilnahme an europäischen Programmen, die Metropolitanregionen und Wirtschaftszentren zuträglich sind.",
+    "date": "2025-09-03",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233227/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Covid-19 in Heimen, unter anderem nach Postulat Graf",
+    "detail": "Der Bundesrat beantwortete mit dem Bericht drei Postulate, darunter 20.4253 von Maya Graf. Dieses verlangte den stärkeren Einbezug von Leistungserbringern und Behindertenorganisationen bei der Vorbereitung auf Pandemien.",
+    "date": "2024-09-04",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/89416.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Anliegen der Motion Graf im Aktionsplan gegen Antibiotikaresistenzen",
+    "detail": "Laut Bundesrat sind die Anliegen der Motion 19.3861 von Maya Graf im One-Health-Aktionsplan 2024–2027 zur Strategie Antibiotikaresistenzen aufgenommen. Der Bundesrat verabschiedete den Plan am 26. Juni 2024.",
+    "date": "2024-06-26",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   }
+  ]
+ },
+ "17201": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4228": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zum Kindeswohl im Asylrecht nach Postulat Marti",
+    "detail": "Der Bericht zum Postulat 20.4421 von Samira Marti hält die rechtlichen Grundlagen für ausreichend, sieht aber Verbesserungspotenzial. Der Bundesrat beauftragte das Justiz- und Polizeidepartement, eine Arbeitsgruppe einzuberufen.",
+    "date": "2026-04-01",
+    "source_name": "Bundesrat (Medienmitteilung, BAFU-Portal)",
+    "source_url": "https://www.bafu.admin.ch/de/newnsb/VmRt6ByiYYfxCH7GjmH12"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat will 24-Stunden-Betreuung im Privathaushalt nicht dem Arbeitsgesetz unterstellen",
+    "detail": "Im Bericht zum Postulat 22.3273 von Samira Marti prüfte der Bundesrat, ob direkt von Privathaushalten angestellte Betreuerinnen dem Arbeitsgesetz unterstellt werden sollen. Der Bericht kommt zum Schluss, dass es keine Unterstellung braucht.",
+    "date": "2025-12-05",
+    "source_name": "Staatssekretariat für Wirtschaft (SECO)",
+    "source_url": "https://www.seco.admin.ch/de/newnsb/EhfmIRKfTURYTdxhpevfz"
+   }
+  ]
+ },
+ "4060": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Mehr Spielraum für Wohlfahrtsfonds nach Initiative Schneeberger",
+    "detail": "Das Parlament nahm am 14. Juni 2024 eine Änderung des Zivilgesetzbuchs an, die auf die parlamentarische Initiative 19.456 von Daniela Schneeberger zurückgeht. Wohlfahrtsfonds von Unternehmen können neu auch in Notlagen wie Krankheit oder Arbeitslosigkeit Leistungen ausrichten.",
+    "date": "2024-06-14",
+    "source_name": "Parlament, Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190456"
+   }
+  ]
+ },
+ "4040": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur Rohstoffversorgung der Industrie nach Postulat Schneider-Schneiter",
+    "detail": "Der Bundesrat veröffentlichte den Bericht zum Postulat 20.3950 von Elisabeth Schneider-Schneiter. Der Bericht nennt Handlungsfelder, darunter eine bessere Informationsgrundlage und eine stärkere nationale Koordination.",
+    "date": "2024-12-13",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/91165.pdf"
+   }
+  ]
+ },
+ "4173": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Unternehmensentlastungsgesetz in Kraft, Umsetzung der Motion Sollberger",
+    "detail": "Das Gesetz setzt die Motion 16.3388 von Sandra Sollberger um. Die Bestimmungen zur Plattform EasyGov gelten grösstenteils seit dem 1. April 2024, die Pflichten für die Ausarbeitung von Erlassen seit dem 1. Oktober 2024.",
+    "date": "2024-10-01",
+    "source_name": "Staatssekretariat für Wirtschaft (SECO)",
+    "source_url": "https://www.seco.admin.ch/de/unternehmensentlastung"
+   }
+  ]
+ },
+ "4252": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zur Präsidentin des Nationalrats gewählt",
+    "detail": "Der Nationalrat wählte Katja Christ mit 155 von 180 gültigen Stimmen zur Präsidentin. Damit stellen die Grünliberalen erstmals das Ratspräsidium.",
+    "date": "2026-11-30",
+    "source_name": "cash.ch",
+    "source_url": "https://www.cash.ch/news/katja-christ-und-werner-salzmann-prasidieren-eidgenossische-rate-989268"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat legt Bericht zur Regulierung ziviler Drohnen vor",
+    "detail": "Der Bericht geht auf das Postulat 22.4580 von Katja Christ zurück. Der Bundesrat erachtet das Anliegen als erfüllt.",
+    "date": "2024-12-20",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat legt Bericht zur künftigen Medienförderung vor",
+    "detail": "Der Bericht geht auf das Postulat 21.3781 von Katja Christ zurück. Der Bundesrat erachtet das Anliegen als erfüllt.",
+    "date": "2024-02-21",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   }
+  ]
+ },
+ "4239": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zur Präsidentin des Ständerats gewählt",
+    "detail": "Der Ständerat wählte Eva Herzog mit 44 von 44 gültigen Stimmen zur Präsidentin.",
+    "date": "2023-12-04",
+    "source_name": "Nau.ch",
+    "source_url": "https://www.nau.ch/politik/bundeshaus/eva-herzog-als-erste-baslerin-zur-standeratsprasidentin-gewahlt-66663542"
+   },
+   {
+    "kind": "result",
+    "title": "Opferhilfe-Nummer 142 geht auch auf eine Motion von Eva Herzog zurück",
+    "detail": "Die Kantone legten im Januar 2026 die Regeln für die nationale Nummer 142 fest, Start am 1. Mai 2026. Als eine Grundlage nennen sie drei gleichlautende Motionen, darunter 20.4463 von Eva Herzog.",
+    "date": "2026-01-23",
+    "source_name": "Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren (SODK)",
+    "source_url": "https://ch-sodk.s3.amazonaws.com/media/files/f9da1317/a49e/41b6/b86e/9e55ccab77f6/2026.01.23_Leitplanken_fuer_den_Betrieb_der_z_u3qAX6S.pdf"
+   }
+  ]
+ },
+ "4318": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesrat legt Bericht zur Spitalplanung vor",
+    "detail": "Der Bericht beantwortet fünf Postulate, darunter 24.3029 von Sarah Wyss zur interkantonalen Spitalplanung. Der Bundesrat richtet darin Empfehlungen an die Kantone.",
+    "date": "2026-01-28",
+    "source_name": "Bundesrat / Bundesamt für Gesundheit",
+    "source_url": "https://www.bag.admin.ch/dam/de/sd-web/qsUvJJv1r6Nh/Investitionen%20der%20Schweizer%20Spit%C3%A4ler%20und%20kantonale%20Spitalpl%C3%A4ne.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat legt Bericht zur Bekämpfung der Tigermücke vor",
+    "detail": "Der Bericht erfüllt das Postulat 22.4018 von Sarah Wyss. Laut Bundesrat sind die geforderten neuen Bekämpfungsmethoden in Entwicklung, aber komplexer und teurer als die etablierten Massnahmen.",
+    "date": "2026-09-25",
+    "source_name": "Bundesrat (parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2022/20224018/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4324": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4247": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4102": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4157": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zweisprachige Ortsnamen auf Autobahn-Wegweisern werden möglich",
+    "detail": "Die Teilrevision der Signalisationsverordnung setzt die Motion 17.3952 von Manfred Bühler um. Kantone und Gemeinden können beim Bundesamt für Strassen zweisprachige Ortsbezeichnungen beantragen.",
+    "date": "2025-12-19",
+    "source_name": "Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK)",
+    "source_url": "https://www.astra.admin.ch/dam/fr/sd-web/u5PC8IR1lDfi/commentaires_osr.pdf"
+   }
+  ]
+ },
+ "4262": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Kündigt Volksinitiative gegen Gewalt an Frauen an",
+    "detail": "In einem von Tamara Funiciello unterzeichneten Mail kündigte die SP eine Volksinitiative gegen Gewalt an Frauen an und bat dafür um Spenden.",
+    "date": "2026-05-27",
+    "source_name": "Nau.ch",
+    "source_url": "https://www.nau.ch/politik/bundeshaus/ungewohnlich-sp-ruft-zur-spende-fur-initiative-auf-67110241"
+   },
+   {
+    "kind": "result",
+    "title": "SP-Delegierte lancieren Gewaltschutz-Initiative",
+    "detail": "Die Delegierten lancierten die Initiative einstimmig, die jährlich mindestens 500 Millionen Franken zusätzlich gegen geschlechtsbezogene Gewalt verlangt. Tamara Funiciello sprach dazu als Co-Präsidentin der SP Frauen.",
+    "date": "2026-10-17",
+    "source_name": "cash.ch",
+    "source_url": "https://www.cash.ch/news/sp-lanciert-initiative-zum-schutz-vor-gewalt-an-frauen-977444"
+   },
+   {
+    "kind": "result",
+    "title": "Erste nationale Präventionskampagne gegen Gewalt gestartet",
+    "detail": "Der Bund startete die Kampagne gegen häusliche, sexualisierte und geschlechtsbezogene Gewalt. Der Bundesrat erachtet damit die Motion 21.4471 von Tamara Funiciello und eine gleichlautende Kommissionsmotion als erfüllt.",
+    "date": "2025-11-11",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Nationale Opferhilfe-Nummer 142 nach drei gleichlautenden Motionen",
+    "detail": "Ab dem 1. Mai 2026 erhalten Gewaltbetroffene in der ganzen Schweiz unter der Nummer 142 rund um die Uhr Hilfe. Die Verpflichtung dazu ergibt sich unter anderem aus drei gleichlautenden Motionen, eine davon von Tamara Funiciello (20.4451).",
+    "date": "2026-05-01",
+    "source_name": "Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren (SODK)",
+    "source_url": "https://ch-sodk.s3.amazonaws.com/media/files/f9da1317/a49e/41b6/b86e/9e55ccab77f6/2026.01.23_Leitplanken_fuer_den_Betrieb_der_z_u3qAX6S.pdf"
+   }
+  ]
+ },
+ "4263": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4310": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zum Genossenschaftsrecht: Bundesrat will keine Totalrevision",
+    "detail": "Der Bundesrat veröffentlichte im Dezember 2023 den Bericht, den ein Postulat von Lars Guggisberg verlangt hatte. Darin schlägt der Bundesrat vor, auf eine Totalrevision des Genossenschaftsrechts zu verzichten und es bei Bedarf punktuell anzupassen.",
+    "date": "2023-12-08",
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/prozesse/64366-zeitgemasses-und-zukunftsfahiges-genossenschaftsrecht-po-21-3783.pdf"
+   }
+  ]
+ },
+ "4094": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4331": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Höhere Familienzulagen: Nationalrat verlängert Frist für Vorlage bis 2028",
+    "detail": "Der Nationalrat lehnte es ab, die von Marc Jost mit einer parlamentarischen Initiative angestossene Vorlage abzuschreiben. Vorgesehen sind Kinderzulagen von mindestens 250 Franken und Ausbildungszulagen von 300 Franken.",
+    "date": "2026-06-19",
+    "source_name": "Parlament / Keystone-SDA",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2026/20260619085113147194158159026_bsd037.aspx"
+   }
+  ]
+ },
+ "10832": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Präsident der Vereinigung zum Schutz vor Grossraubtieren im Kanton Bern",
+    "detail": "Thomas Knutti präsidiert die «Vereinigung zum Schutz von Wild- und Nutztieren vor Grossraubtieren im Kanton Bern». Ob das Amt bezahlt ist, sagt die Quelle nicht.",
+    "date": "2026-11-16",
+    "source_name": "Plattform J",
+    "source_url": "https://www.plattformj.ch/artikel/248554/"
+   }
+  ]
+ },
+ "4130": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Transparenz-Initiative zugunsten des Gegenvorschlags bedingt zurückgezogen",
+    "detail": "Das Initiativkomitee, dem Nadine Masshardt angehörte, zog die Volksinitiative nach der Schlussabstimmung über den indirekten Gegenvorschlag bedingt zurück. Die Referendumsfrist zum Gegenvorschlag verstrich am 7. Oktober 2021.",
+    "date": "2021",
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/fr/prozesse/59987-eidgenossische-volksinitiative-fur-mehr-transparenz-in-der-politikfinanzierung-transparenz-initiative.pdf"
+   }
+  ]
+ },
+ "10811": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10852": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4172": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zum Präsidenten des Ständerats gewählt",
+    "detail": "Der Ständerat wählte Werner Salzmann mit allen 45 gültigen Stimmen zu seinem Präsidenten.",
+    "date": "2026-11-30",
+    "source_name": "cash / AWP",
+    "source_url": "https://www.cash.ch/news/sicherheitspolitiker-salzmann-ubernimmt-kommando-im-standerat-989256"
+   }
+  ]
+ },
+ "14809": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Selbstständig als Auftrittscoach und Medientrainer",
+    "detail": "Ueli Schmezer arbeitet laut Nau.ch als selbstständiger Auftrittscoach und Medientrainer. Angaben zu Kundschaft oder Einkünften macht die Quelle nicht.",
+    "date": "2026-03-11",
+    "source_name": "Nau.ch",
+    "source_url": "https://www.nau.ch/news/stimmen-der-schweiz/ueli-schmezer-rosti-spielt-sich-als-srg-retter-auf-gehts-noch-67104423"
+   }
+  ]
+ },
+ "10830": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "14810": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4065": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "3912": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Zum Zentralpräsidenten des Schweizerischen Baumeisterverbands gewählt",
+    "detail": "Die Generalversammlung des Schweizerischen Baumeisterverbands wählte Christian Wasserfallen am 26. Juni 2026 zum künftigen Zentralpräsidenten. Amtsantritt ist am 1. Januar 2027 als Nachfolger von Gian-Luca Lardi.",
+    "date": "2026-06-26",
+    "source_name": "Schweizerischer Baumeisterverband (Presseportal)",
+    "source_url": "https://www.presseportal.ch/de/pm/100051907/100940972"
+   }
+  ]
+ },
+ "10851": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "17404": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10802": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10841": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4055": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesrat legt Bericht zur Jugendkriminalität vor, den Englers Postulat verlangte",
+    "detail": "Der Bericht vom 26. September 2025 beantwortet das Postulat 23.3205 von Stefan Engler. Der Bundesrat hält darin fest, die Schweiz verfüge mit dem Jugendstrafgesetz über ein taugliches und wirksames Instrument.",
+    "date": "2025-09-26",
+    "source_name": "Bundesamt für Justiz",
+    "source_url": "https://www.bj.admin.ch/de/newnsb/oSutyNv7xB_BOYfCbZ9ZO"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat will Mietverordnung nach Englers Motion zur Nettorendite anpassen",
+    "detail": "Mit der geplanten Änderung der Verordnung über die Miete und Pacht (VMWG) wird die Motion 22.4448 von Stefan Engler umgesetzt. Das Wirtschaftsdepartement muss die Anpassung bis im April 2027 vorlegen.",
+    "date": "2026-09-25",
+    "source_name": "Staatssekretariat für Wirtschaft SECO",
+    "source_url": "https://www.seco.admin.ch/de/newnsb/EbAjw2abDf3e"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat legt Gesetzesänderung zur Mehrwertsteuer auf Packages vor",
+    "detail": "Die Botschaft vom 11. Dezember 2026 setzt unter anderem Stefan Englers Motion 18.3235 um: Die Schwelle für die einheitliche Besteuerung nach der überwiegenden Leistung soll von 70 auf 55 Prozent sinken. Der Bundesrat hatte die Ablehnung der Motion beantragt.",
+    "date": "2026-12-11",
+    "source_name": "Eidgenössische Steuerverwaltung ESTV",
+    "source_url": "https://www.estv.admin.ch/de/newnsb/7cFS4ATsyqvP"
+   }
+  ]
+ },
+ "10844": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Vorstand des Hauseigentümerverbands (HEV) Graubünden",
+    "detail": "Der HEV Kanton Graubünden führt Roman Hug auf seiner Website als Mitglied des Vorstands auf.",
+    "date": null,
+    "source_name": "HEV Kanton Graubünden",
+    "source_url": "https://www.hev-gr.ch/verband/hev-kanton-graubuenden/vorstand"
+   }
+  ]
+ },
+ "4167": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4281": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Kommission für NS-Raubkunst und koloniales Kulturerbe eingesetzt",
+    "detail": "Der Bundesrat hat die Mitglieder der Kommission für historisch belastetes Kulturerbe ernannt. Die Einsetzung erfüllt die vom Parlament angenommene Motion Pult 21.4403.",
+    "date": "2026-01-28",
+    "source_name": "Kommission für historisch belastetes Kulturerbe (Bund)",
+    "source_url": "https://www.khbk.admin.ch/de/newnsb/KXYO_MTy2InclKbDCTubR"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu geopolitischen Risiken digitaler Infrastruktur nach Postulat Pult",
+    "detail": "In Erfüllung des Postulats 20.3984 von Jon Pult legte der Bundesrat einen Bericht vor. Darin hält der Bundesrat eine neue Bestimmung im Fernmeldegesetz für notwendig, um bei geopolitischen Risiken Massnahmen ergreifen zu können.",
+    "date": "2023-12-15",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/85382.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bei der Bundesratswahl 2023 nicht gewählt",
+    "detail": "Jon Pult war einer der zwei offiziellen Kandidaten der SP für den Bundesrat. Im dritten Wahlgang erhielt Pult 43 Stimmen, gewählt wurde Beat Jans mit 134 von 245 gültigen Stimmen.",
+    "date": "2023-12-13",
+    "source_name": "cash.ch",
+    "source_url": "https://www.cash.ch/news/rennen-um-nachfolge-bersets-endet-mit-favoritensieg-fur-beat-jans-666015"
+   },
+   {
+    "kind": "result",
+    "title": "Als Vizepräsident der SP Schweiz wiedergewählt",
+    "detail": "Der Parteitag der SP Schweiz bestätigte Jon Pult einstimmig im Vizepräsidium.",
+    "date": "2024-10-26",
+    "source_name": "Keystone-SDA / blue News",
+    "source_url": "https://www.bluewin.ch/en/news/international/wermuth-and-meyer-can-continue-as-co-presidents-of-the-sp-switzerland-li.2421728"
+   }
+  ]
+ },
+ "18118": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10828": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4181": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Kosten bei Einsprachen gegen Bauprojekte nach Postulat Gmür-Schönenberger",
+    "detail": "Der Bundesrat beantwortete das Postulat 23.3640 von Andrea Gmür-Schönenberger zusammen mit vier weiteren in einem Bericht. Zu höheren Gebühren in Rechtsmittelverfahren hält der Bericht fest, der Bund könne den Kantonen keine verbindlichen Vorgaben machen.",
+    "date": "2026-04",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20244411/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Motion zu Meldescheinen in der Beherbergung: Umsetzung dauert voraussichtlich mindestens bis 2028",
+    "detail": "Die Motion 21.4426 von Andrea Gmür-Schönenberger zum Meldewesen in der Beherbergung ist noch nicht umgesetzt. Der Bundesrat rechnet wegen hoher Komplexität und Koordinationsaufwand damit, dass die Umsetzung voraussichtlich mindestens bis 2028 dauert.",
+    "date": "2026",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4162": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Berater des Rechenzentrumsanbieters Green",
+    "detail": "Franz Grüter trat Ende 2025 als Verwaltungsratspräsident von Green zurück. Laut Mitteilung des Unternehmens bleibt Grüter als Berater erhalten.",
+    "date": "2025-12-05",
+    "source_name": "Netzwoche",
+    "source_url": "https://www.netzwoche.ch/news/2025-12-05/franz-grueter-tritt-als-green-verwaltungsratspraesident-zurueck"
+   },
+   {
+    "kind": "result",
+    "title": "Motion für eine staatliche E-ID mit dem E-ID-Gesetz erledigt",
+    "detail": "Franz Grüter reichte 2021 eine von sechs gleichlautenden Motionen für eine staatliche E-ID ein. National- und Ständerat schrieben sie 2024 bei der Behandlung des E-ID-Gesetzes ab.",
+    "date": "2024-09-10",
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/prozesse/64451-vertrauenswurdige-staatliche-e-id-mo-21-3124-21-3125-21-3126-21-3127-21-3128-und-21-3129.pdf"
+   }
+  ]
+ },
+ "10814": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4207": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "IV bezahlt Assistenzhunde neu auch für kranke Kinder und Jugendliche",
+    "detail": "Der Bundesrat ergänzte die Verordnung über Hilfsmittel der IV und erachtete damit eine Motion von Damian Müller als erfüllt. Das Parlament schrieb sie 2024 ab.",
+    "date": "2024-06-11",
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/prozesse/61561-assistenzhunde-auch-fur-kranke-kinder-und-jugendliche-mo-19-4404.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat lehnt Administrativhaft durch Bundesasylzentren weitgehend ab",
+    "detail": "Der Bericht in Erfüllung des Postulats 23.3837 von Damian Müller sieht keinen Bedarf für einen Systemwechsel, die Kantone bleiben grundsätzlich zuständig. Für Risikopersonen soll das Staatssekretariat für Migration Haft anordnen können.",
+    "date": "2025-10-08",
+    "source_name": "Staatssekretariat für Migration",
+    "source_url": "https://www.sem.admin.ch/de/newnsb/8LCE6OBq1uKL"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Mietpreisen und Wohnungsmangel nach zwei Postulaten Müller",
+    "detail": "Der Bundesrat legte in Erfüllung der Postulate 22.4289 und 22.4290 von Damian Müller einen Bericht über die Gründe der Mietpreisentwicklung und die Leerstandsquote vor.",
+    "date": "2025-02-26",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/92031.pdf"
+   }
+  ]
+ },
+ "4097": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zum Arbeitskräftemangel liegt vor",
+    "detail": "Der Bundesrat erfüllte mit dem Bericht «Ursachen und Auswirkungen von Arbeitskräftemangel» das Postulat 23.3380 von Leo Müller und ein weiteres Postulat. Der Bundesrat sieht darin derzeit keinen zusätzlichen Handlungsbedarf.",
+    "date": "2026-04-22",
+    "source_name": "Bericht des Bundesrates",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233380/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu schnelleren Bauverfahren erfüllt Postulat zu Einsprachen",
+    "detail": "Der Bericht des Bundesrates erfüllt fünf Postulate, darunter 23.3918 von Leo Müller zum Kostenrisiko bei Einsprachen. Das UVEK soll dem Bundesrat bis Ende 2026 eine Vernehmlassungsvorlage unterbreiten.",
+    "date": "2026-04",
+    "source_name": "Bericht des Bundesrates",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233918/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "10821": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Als Vizepräsident der SP Schweiz wiedergewählt",
+    "detail": "Der Parteitag der SP Schweiz bestätigte David Roth einstimmig im Vizepräsidium.",
+    "date": "2024-10-26",
+    "source_name": "Keystone-SDA / blue News",
+    "source_url": "https://www.bluewin.ch/en/news/international/wermuth-and-meyer-can-continue-as-co-presidents-of-the-sp-switzerland-li.2421728"
+   }
+  ]
+ },
+ "10849": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4305": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Förderung für Biomethananlagen in der CO2-Verordnung",
+    "detail": "Mit der Änderung der CO2-Verordnung wurde die Motion 22.3193 von Priska Wismer-Felder umgesetzt. Gefördert werden Biogasanlagen, die ihr Gas zu Biomethan aufbereiten und ins Netz einspeisen oder lokal als Treibstoff verwenden.",
+    "date": "2025-04-02",
+    "source_name": "Erläuterungen BAFU/UVEK zur CO2-Verordnung",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/92721.pdf"
+   }
+  ]
+ },
+ "10815": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4206": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Nachträgliche Einkäufe in die Säule 3a seit 2025 möglich",
+    "detail": "Der Bundesrat setzte die Motion 19.3702 von Erich Ettlin mit einer Änderung der Verordnung BVV 3 um. Die Änderung ist seit dem 1. Januar 2025 in Kraft.",
+    "date": "2025-01-01",
+    "source_name": "Bericht des Bundesrates über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Parlament beschliesst Vorrang von GAV-Mindestlöhnen vor kantonalen",
+    "detail": "Der Bundesrat arbeitete die Gesetzesänderung aufgrund einer Motion von Erich Ettlin aus und lehnte sie selbst ab. Das Parlament nahm sie am 19. Juni 2026 in der Schlussabstimmung an. Über die Inkraftsetzung war damit noch nicht entschieden.",
+    "date": "2026-06-19",
+    "source_name": "Curia Vista 24.096",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240096"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu den gebundenen Ausgaben des Bundes liegt vor",
+    "detail": "Der Bundesrat veröffentlichte einen Bericht zur Flexibilisierung stark gebundener Ausgaben. Der Bericht geht unter anderem auf das Postulat 23.3605 von Erich Ettlin zurück.",
+    "date": "2024-05-01",
+    "source_name": "Bericht des Bundesrates über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   }
+  ]
+ },
+ "4285": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "15601": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Ersatzwahl in den Ständerat gewonnen",
+    "detail": "Severin Brüngger gewann die Neuwahl um den zweiten Schaffhauser Ständeratssitz gegen Simon Stocker (SP). Stocker hatte den Sitz wegen eines Bundesgerichtsurteils abgeben müssen.",
+    "date": "2025-06-29",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/wahlen-kanton-schaffhausen-stocker-verpasst-neuwahl-fdp-mann-bruengger-holt-staenderatssitz"
+   }
+  ]
+ },
+ "14105": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "825": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zwölf Vorhaben des Bundesrats zum Wirtschaftsstandort nach Motion Germann",
+    "detail": "In Erfüllung der Motion 19.3043 von Hannes Germann und weiterer Motionen präsentierte der Bundesrat 2022 zwölf Vorhaben; zu zehn davon lag Ende 2024 eine Botschaft vor. Die Räte lehnten es 2023 und im Herbst 2025 ab, die Motionen abzuschreiben.",
+    "date": "2026-04-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "3890": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10816": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10845": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4160": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Ankündigung: Referenden gegen einzelne EU-Verträge",
+    "detail": "Marcel Dettling kündigte an der SVP-Delegiertenversammlung in Baar an, Referenden gegen die einzelnen EU-Verträge zu ergreifen, falls es kein obligatorisches Referendum gibt.",
+    "date": "2026-08-22",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/en/news/svp-leadership-rallies-behind-the-fight-against-the-eu-agreement-li.3571851"
+   },
+   {
+    "kind": "result",
+    "title": "Gesetzesartikel zum Veredelungsverkehr nach Motion Dettling",
+    "detail": "Der Bundesrat nahm das Anliegen der Motion 21.3237 von Marcel Dettling in das BAZG-Vollzugsaufgabengesetz auf: Das Bundesamt kann interessierte Kreise über Bewilligungen und abgelehnte Gesuche informieren. Die Referendumsfrist lief am 9. Oktober 2025 unbenutzt ab.",
+    "date": "2025-10-09",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Zum Präsidenten der SVP Schweiz gewählt",
+    "detail": "Die Delegierten wählten Marcel Dettling zum neuen Parteipräsidenten. Dettling war der einzige Kandidat.",
+    "date": "2024-03-23",
+    "source_name": "Plattform J",
+    "source_url": "https://www.plattformj.ch/artikel/219326/"
+   },
+   {
+    "kind": "mandate",
+    "title": "Spesenentschädigung für das SVP-Präsidium",
+    "detail": "Marcel Dettling erhielt laut einer Umfrage von Keystone-SDA Anfang 2025 als Präsident der SVP nur eine Spesenentschädigung. Die Höhe nannte die Partei nicht.",
+    "date": "2025",
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/fr/prozesse/69201-remunerations-des-presidences-des-partis-nationales-en-2025.pdf"
+   }
+  ]
+ },
+ "4116": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht des Bundesrats zur Zuwanderung nach Postulat Gössi",
+    "detail": "Der Bundesrat veröffentlichte den aktualisierten Bericht zur Personenfreizügigkeit und Zuwanderung in Erfüllung des Postulats 23.4171, das Petra Gössi im September 2023 eingereicht hatte. Der Bericht untersucht die Auswirkungen der Zuwanderung zwischen 2012 und 2024.",
+    "date": "2025-11-26",
+    "source_name": "Bundesrat, Postulatsbericht 23.4171",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20234171/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "1159": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht des Bundesrats zum Notrecht nach Postulat Schwander",
+    "detail": "Der Bundesrat legte den Postulatsbericht «Anwendung von Notrecht» vor. Damit erachtet der Bundesrat das Postulat 20.3440 von Pirmin Schwander und ein Postulat der Rechtskommission des Nationalrats als erfüllt.",
+    "date": "2024-06-19",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   }
+  ]
+ },
+ "10808": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "3871": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "16804": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4164": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10810": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "CEO der Ypsomed-Gruppe",
+    "detail": "Simon Michel ist CEO von Ypsomed. Das Register nennt nur den Sitz im Verwaltungsrat der Ypsomed Holding AG, in den Michel an der Generalversammlung vom 1. Juli 2026 wiedergewählt wurde.",
+    "date": "2026-07-01",
+    "source_name": "Ypsomed",
+    "source_url": "https://www.ypsomed.com/en/news-insights/news/press-releases/news-reader-detail-page/annual-general-meeting-of-ypsomed-approved-all-proposals-2"
+   }
+  ]
+ },
+ "4063": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "AKW-Bauverbot bis 2035: Antrag erst angenommen, nach Wiederholung der Abstimmung gescheitert",
+    "detail": "Der Nationalrat nahm den Antrag Müller-Altermatt für ein AKW-Bauverbot bis 2035 zuerst mit 99 zu 98 Stimmen an. Wenige Minuten später lehnte der Rat den Antrag in einer zweiten Abstimmung ab.",
+    "date": "2026-06-18",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/de/news/schweiz/akw-streit-im-nationalrat-ein-politiker-aendert-nach-svp-gespraech-seine-stimme-li.3286594"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Familienverfahren nach Postulat: Bundesrat will Gesetzesrevision ausarbeiten",
+    "detail": "Der Bericht des Bundesrates erfüllt fünf Postulate, darunter 19.3503 von Stefan Müller-Altermatt. Der Bundesrat hält eine Gesetzesrevision für angezeigt und will eine Vernehmlassungsvorlage ausarbeiten.",
+    "date": "2025-06-06",
+    "source_name": "Bundesrat (parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2019/20193503/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4283": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht nach Postulat: Bundesrat lehnt Statistik zu herausfordernden Verhaltensweisen ab",
+    "detail": "Der Bundesrat prüfte aufgrund des Postulats 24.3212 von Franziska Roth eine nationale Statistik über Menschen mit Behinderung und herausfordernden Verhaltensweisen. Laut Bericht sind die Voraussetzungen dafür nicht erfüllt.",
+    "date": "2026-10-28",
+    "source_name": "Bundesrat (parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20243212/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Gewalt an Menschen mit Behinderungen nach Postulat aus dem Nationalrat",
+    "detail": "Der Bundesrat veröffentlichte den Bericht in Erfüllung des Postulats 20.3886 von Franziska Roth. Der Bericht formuliert Massnahmen für den Bund und Empfehlungen, die sich in erster Linie an die Kantone richten.",
+    "date": "2023-06-16",
+    "source_name": "Bundesrat (parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2020/20203886/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "11506": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zur ersten Vizepräsidentin des Nationalrates gewählt",
+    "detail": "Der Nationalrat wählte Farah Rumy mit 153 von 178 gültigen Stimmen ins erste Vizepräsidium.",
+    "date": "2026-11-30",
+    "source_name": "Cash",
+    "source_url": "https://www.cash.ch/news/katja-christ-und-werner-salzmann-prasidieren-eidgenossische-rate-989268"
+   }
+  ]
+ },
+ "10846": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesratskandidatur: nicht auf das Ticket der SVP-Fraktion gewählt",
+    "detail": "Rémy Wyssmann bewarb sich um die Nachfolge von Bundesrat Guy Parmelin. Die SVP-Bundeshausfraktion nominierte Thomas Aeschi und Michael Graber.",
+    "date": "2026-11-20",
+    "source_name": "Cash",
+    "source_url": "https://www.cash.ch/news/svp-tritt-mit-aeschi-und-graber-fur-nachfolge-von-guy-parmelin-vor-987038"
+   },
+   {
+    "kind": "mandate",
+    "title": "Selbstständiger Rechtsanwalt und Notar, Präsident der SVP Kanton Solothurn",
+    "detail": "Rémy Wyssmann arbeitet als selbstständiger Rechtsanwalt und Notar mit Spezialisierung auf Haftpflicht- und Versicherungsrecht und präsidiert seit 2024 die Solothurner SVP.",
+    "date": "2026-10-21",
+    "source_name": "Nau.ch",
+    "source_url": "https://www.nau.ch/news/schweiz/remy-wyssmann-kandidiert-fur-den-bundesrat-67190793"
+   }
+  ]
+ },
+ "16902": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Co-Präsident des Vereins Aktion Vierviertel",
+    "detail": "Arbër Bullakaj ist Co-Präsident von Aktion Vierviertel. Der Verein setzt sich für die Demokratie-Initiative zum Bürgerrecht ein.",
+    "date": null,
+    "source_name": "Aktion Vierviertel",
+    "source_url": "https://www.aktionvierviertel.ch/"
+   }
+  ]
+ },
+ "4025": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zum zweiten Vizepräsidenten des Nationalrates gewählt",
+    "detail": "Roland Rino Büchel erhielt bei der Wahl ins zweite Vizepräsidium 133 von 167 gültigen Stimmen.",
+    "date": "2026-11-30",
+    "source_name": "Cash",
+    "source_url": "https://www.cash.ch/news/katja-christ-und-werner-salzmann-prasidieren-eidgenossische-rate-989268"
+   }
+  ]
+ },
+ "4190": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Flexiblere Arbeitszeiten in Start-ups nach Initiative Dobler",
+    "detail": "Seit dem 1. Dezember 2026 gelten für bestimmte Mitarbeitende von Start-ups flexiblere Arbeitszeitregeln. Ausgangspunkt war die parlamentarische Initiative 16.442 von Marcel Dobler, die ursprünglich einen vollständigen Verzicht auf die Arbeitszeiterfassung verlangte.",
+    "date": "2026-12-01",
+    "source_name": "Swissmem",
+    "source_url": "https://www.swissmem.ch/de/wissen/start-ups-neue-spielraeume-bei-der-arbeitszeit.html"
+   },
+   {
+    "kind": "result",
+    "title": "Digitales System ersetzt das Dienstbüchlein nach Motion Dobler",
+    "detail": "Mit der Änderung des Militärgesetzes per 1. Juni 2026 löst das Informationssystem Dienstmanager das physische Dienstbüchlein ab. Der Bundesrat erachtet damit die Motion 18.3179 von Marcel Dobler als erfüllt.",
+    "date": "2026-06-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4229": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Nachhaltigkeitsinitiative an der Urne abgelehnt",
+    "detail": "Die Stimmberechtigten lehnten die SVP-Initiative «Keine 10-Millionen-Schweiz» mit rund 55 Prozent Nein-Stimmen ab. Mike Egger wird im Bericht als einer der Initiativväter bezeichnet.",
+    "date": "2026-06-14",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/de/news/schweiz/svp-kassiert-abfuhr-aber-die-naechste-schlacht-hat-schon-begonnen-li.3278821"
+   }
+  ]
+ },
+ "4261": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Pflicht zu 3,5 Prozent Biodiversitätsfläche im Ackerbau aufgehoben",
+    "detail": "Der Bundesrat hob die Einführung der Anforderung per 1. Januar 2025 auf. Esther Friedli hatte mit der Motion 23.3846 eine Verschiebung um ein Jahr verlangt. Der Bundesrat erachtet diese und eine weitergehende Motion zur Aufhebung als erfüllt.",
+    "date": "2024-11-06",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   }
+  ]
+ },
+ "10848": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4222": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Vernehmlassung zum Haager Unterhaltsübereinkommen nach Motion Paganini",
+    "detail": "Der Bundesrat eröffnete die Vernehmlassung zur Umsetzung des Haager Unterhaltsübereinkommens. National- und Ständerat hatten 2022 die Motion 22.3250 von Nicolò Paganini angenommen, welche die Ratifizierung durch die Schweiz zum Ziel hat.",
+    "date": "2025-10-29",
+    "source_name": "Bundesamt für Justiz",
+    "source_url": "https://www.bj.admin.ch/de/haager-unterhaltsuebereinkommen-und-protokoll"
+   }
+  ]
+ },
+ "3901": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Kontrollmarke für typengenehmigte Fahrzeuge fällt nach Motion Reimann weg",
+    "detail": "Der Bundesrat verabschiedete neue Zulassungsregeln für Fahrzeuge, mit denen das Aufkleben der Kontrollmarke entfällt. Die Motion 16.3846 von Lukas Reimann gilt damit für den Bundesrat als erfüllt, die Gebühren werden aber weiterhin erhoben.",
+    "date": "2025-10-15",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4052": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bei der Bundesratswahl 2025 nicht gewählt",
+    "detail": "Markus Ritter erhielt im zweiten Wahlgang 110 Stimmen. Gewählt wurde Martin Pfister mit 134 von 245 gültigen Stimmen.",
+    "date": "2025-03-12",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/bundesratswahl-2025-martin-pfister-zum-bundesrat-gewaehlt-die-ergebnisse-im-ueberblick"
+   }
+  ]
+ },
+ "4296": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Ja zur Individualbesteuerung an der Urne",
+    "detail": "Die Stimmberechtigten nahmen die Individualbesteuerung an. Susanne Vincenz-Stauffacher hatte die Volksinitiative der FDP Frauen zu diesem Thema mitlanciert.",
+    "date": "2026-03-08",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/abstimmungen-8-3-2026/abschaffung-heiratsstrafe-ja-zur-individualbesteuerung-aber-noch-gibt-die-mitte-nicht-auf"
+   },
+   {
+    "kind": "result",
+    "title": "Nationale Opferhilfe-Nummer 142 nach drei gleichlautenden Motionen",
+    "detail": "Ab dem 1. Mai 2026 erhalten Gewaltbetroffene in der ganzen Schweiz unter der Nummer 142 rund um die Uhr Hilfe. Die Verpflichtung dazu ergibt sich unter anderem aus drei gleichlautenden Motionen, eine davon von Susanne Vincenz-Stauffacher (20.4452).",
+    "date": "2026-05-01",
+    "source_name": "Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren (SODK)",
+    "source_url": "https://ch-sodk.s3.amazonaws.com/media/files/f9da1317/a49e/41b6/b86e/9e55ccab77f6/2026.01.23_Leitplanken_fuer_den_Betrieb_der_z_u3qAX6S.pdf"
+   }
+  ]
+ },
+ "4237": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Empfehlungen zu sicheren Lieferketten bei Beschaffungen nach Motion Würth",
+    "detail": "Die Beschaffungskonferenz des Bundes und die Koordinationskonferenz der öffentlichen Bauherren veröffentlichten Empfehlungen zum Zuschlagskriterium «Sicherheit und Verlässlichkeit von Lieferketten». Der Bundesrat erachtet damit die Motion 20.3409 von Benedikt Würth als erfüllt.",
+    "date": "2024-12",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4216": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zum Wechsel vom Gymnasium in die Berufslehre",
+    "detail": "Der Bundesrat veröffentlichte den Bericht in Erfüllung des Postulats 23.3663 von Diana Gutjahr. Der Bericht zeigt Möglichkeiten und Massnahmen für den Übertritt vom Gymnasium in die Berufsbildung auf.",
+    "date": "2025-09-19",
+    "source_name": "Bundesrat (parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233663/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "1106": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Agroscope: Rechtsform geprüft, Agroscope-Rat in Verordnung verankert",
+    "detail": "Auf die Motion 18.3404 von Brigitte Häberli-Koller hin legte der Bundesrat am 2. April 2025 einen Bericht zur Umwandlung von Agroscope in eine autonome Anstalt vor. Der erweiterte Agroscope-Rat mit Vertretung der landwirtschaftlichen Praxis steht nun in der Verordnung.",
+    "date": "2025-04-02",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4118": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Ausweis für Hilflosenentschädigung wird automatisch ausgestellt",
+    "detail": "Seit dem 1. Januar 2022 wird der Bezug einer Hilflosenentschädigung von Amtes wegen automatisch bestätigt. Das Bundesamt für Sozialversicherungen nennt als Grund die vom Parlament angenommene Motion 20.3691 von Christian Lohr.",
+    "date": "2022-01-01",
+    "source_name": "Bundesamt für Sozialversicherungen, IV-Rundschreiben Nr. 413",
+    "source_url": "https://sozialversicherungen.admin.ch/de/d/18727/download"
+   }
+  ]
+ },
+ "10843": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4241": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "13. AHV-Rente wird einmal pro Jahr ausbezahlt",
+    "detail": "Die Motion 24.3221 von Jakob Stark verlangte, die 13. AHV-Rente einmal pro Jahr auszuzahlen. Der Bundesrat setzte die Vorlage mit jährlicher Auszahlung per 1. Januar 2026 in Kraft.",
+    "date": "2026-01-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Abfallverordnung zur Deponierung von Holzaschen geändert",
+    "detail": "Die Motion 24.4064 von Jakob Stark verlangte, dass Holzaschen weiterhin deponiert werden können. Die dafür geänderte Abfallverordnung ist seit dem 1. Januar 2026 in Kraft.",
+    "date": "2026-01-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat heisst Wald- und Holzstrategie 2050 gut",
+    "detail": "Der Bundesrat hiess am 12. Dezember 2025 die Integrale Wald- und Holzstrategie 2050 gut. Damit erachtet der Bundesrat das Postulat 23.4451 von Jakob Stark zu den Zielen für die Ressource Holz als erfüllt.",
+    "date": "2025-12-12",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4293": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Tierische Eiweisse dürfen teilweise wieder verfüttert werden",
+    "detail": "Die Motion 21.4073 von Manuel Strupler verlangte, Eiweisse aus Schlachtnebenprodukten wieder als Futtermittel zuzulassen. Die geänderte Verordnung, die das Verbot lockert, ist seit dem 1. Januar 2026 in Kraft und setzt auch eine Motion von Martina Munz um.",
+    "date": "2026-01-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "10806": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Mitinhaberin der Baumer Group",
+    "detail": "Kris Vietze ist Mitinhaberin der Baumer Group mit Hauptsitz in Frauenfeld. Das Industrieunternehmen für Sensorsysteme und Automatisierung beschäftigt weltweit über 2700 Personen.",
+    "date": "2026-12-15",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/schweiz-eu-fdp-nationalraetin-der-status-quo-ist-keine-option"
+   }
+  ]
+ },
+ "4151": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Arbeits- und Ruhezeiten gelten neu auch für Lieferwagen im Grenzverkehr",
+    "detail": "Der Bundesrat dehnte die Chauffeurverordnung auf Lieferwagen über 2,5 bis 3,5 Tonnen im grenzüberschreitenden Verkehr aus, gültig ab 1. Juli 2026. Damit wird laut Bundesamt für Strassen die Motion 20.4478 von Josef Dittli umgesetzt.",
+    "date": "2024-08-28",
+    "source_name": "Bundesamt für Strassen (ASTRA)",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/89272.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zur Kooperation mit der Nato ohne Beitritt",
+    "detail": "Der Bundesrat veröffentlichte den Bericht «Verteidigungsfähigkeit und Kooperation» in Erfüllung des Postulats 23.3131 von Josef Dittli und eines Postulats der Sicherheitspolitischen Kommission des Ständerats.",
+    "date": "2024-01-31",
+    "source_name": "Bundesrat (parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233000/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zum Kernwaffenverbotsvertrag: Bundesrat bleibt gegen Beitritt",
+    "detail": "In Erfüllung des Postulats 22.3800 von Josef Dittli prüfte der Bundesrat die Folgen eines Beitritts zum Kernwaffenverbotsvertrag. Im Bericht spricht sich der Bundesrat weiterhin gegen einen Beitritt aus.",
+    "date": "2024",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/86770.pdf"
+   }
+  ]
+ },
+ "4292": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zum Ausweichverkehr am Gotthard und San Bernardino",
+    "detail": "Der Bundesrat veröffentlichte den Bericht in Erfüllung des Postulats 22.4044 von Simon Stadler. Der Bericht behandelt Massnahmen gegen Ausweichverkehr auf den Nord-Süd-Achsen im Alpenraum.",
+    "date": "2024-05-08",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/87488.pdf"
+   }
+  ]
+ },
+ "4243": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesrat setzt Arbeitsgruppe zur digitalen Souveränität ein",
+    "detail": "Der Bericht des Bundesrates vom 26. November 2025 erfüllt das Postulat 22.4411 von Heidi Z'graggen. Vorgesehen ist eine interdepartementale Arbeitsgruppe, die Risiken einschätzen und Massnahmen ausarbeiten soll.",
+    "date": "2025-11-26",
+    "source_name": "Bundesrat (Bericht zum Postulat 22.4411)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2022/20224411/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4053": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bei der Bundesratswahl 2026 nicht gewählt",
+    "detail": "Thomas Aeschi erhielt im dritten Wahlgang 78 Stimmen. Gewählt wurde Marco Chiesa mit 132 Stimmen, das absolute Mehr lag bei 123.",
+    "date": "2026-12-09",
+    "source_name": "Parlament (SDA-Meldung)",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261209100538575194158159026_bsd068.aspx"
+   }
+  ]
+ },
+ "4309": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Velo und Verkehrsdrehscheiben auf dem Land: Finanzierung bleibt wie bisher",
+    "detail": "Der Bericht des Bundesrates erfüllt das Postulat 22.3638 von Matthias Michel. Der Bundesrat empfiehlt, den bestehenden rechtlichen Rahmen auszuschöpfen. Weitergehende Finanzierungsmöglichkeiten empfiehlt der Bericht nicht.",
+    "date": "2024-09-04",
+    "source_name": "Bundesrat (Bericht zum Postulat 22.3638)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2022/20223638/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4298": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10812": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Inklusions-Initiative eingereicht",
+    "detail": "Die Inklusions-Initiative wurde vor Ablauf der Sammelfrist eingereicht. Die Quelle nennt Islam Alijaj als Initiant.",
+    "date": "2024-09-05",
+    "source_name": "Stiftung für direkte Demokratie",
+    "source_url": "https://www.demokratie.ch/inklusions-initiative"
+   },
+   {
+    "kind": "result",
+    "title": "Nationalrat empfiehlt die Inklusions-Initiative zur Ablehnung",
+    "detail": "Der Nationalrat folgte mit 97 zu 78 Stimmen bei 21 Enthaltungen der Mehrheit. Die Minderheit Alijaj, die die Initiative zur Annahme empfehlen wollte, unterlag.",
+    "date": "2026-09-21",
+    "source_name": "Nationalrat (Abstimmungsprotokoll)",
+    "source_url": "https://www.parlament.ch/poly/Abstimmung/52/out/vote_52_32996.pdf"
+   }
+  ]
+ },
+ "4058": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Volksinitiative angekündigt, falls Verschärfung der Lex Koller scheitert",
+    "detail": "Jacqueline Badran hat angekündigt, die Verschärfung der Lex Koller notfalls mit einer Volksinitiative zu erzwingen, falls diese im Parlament scheitert.",
+    "date": "2026-09-22",
+    "source_name": "Schweiz heute",
+    "source_url": "https://www.schweizheute.ch/schweiz/jacqueline-badran-unterstuetzt-aeschis-motion-zur-lex-koller-ld.4238228"
+   },
+   {
+    "kind": "result",
+    "title": "Initiativkomitees müssen künftig keine Wohnadressen mehr angeben",
+    "detail": "Die Räte nahmen am 19. Juni 2026 eine Gesetzesänderung an, die die Motion 24.3425 von Jacqueline Badran umsetzt. Statt der Adresse genügen Wohnort und Geburtsjahr.",
+    "date": "2026-06-19",
+    "source_name": "Parlament (Curia Vista, 25.047)",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250047"
+   },
+   {
+    "kind": "result",
+    "title": "Als Vizepräsidentin der SP Schweiz wiedergewählt",
+    "detail": "Der Parteitag der SP Schweiz bestätigte Jacqueline Badran einstimmig im Vizepräsidium.",
+    "date": "2024-10-26",
+    "source_name": "Keystone-SDA / blue News",
+    "source_url": "https://www.bluewin.ch/en/news/international/wermuth-and-meyer-can-continue-as-co-presidents-of-the-sp-switzerland-li.2421728"
+   }
+  ]
+ },
+ "10804": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zur Präsidentin der FDP-Frauen Schweiz gewählt",
+    "detail": "Die Generalversammlung der FDP-Frauen Schweiz wählte Bettina Balmer einstimmig zur Präsidentin. Balmer folgt auf Susanne Vincenz-Stauffacher.",
+    "date": "2025-03-08",
+    "source_name": "FDP.Die Liberalen Frauen Schweiz",
+    "source_url": "https://www.fdp-frauen.ch/aktuell/blog/blog-detail/news/bettina-balmer-einstimmig-zur-neuen-praesidentin-der-fdpdie-liberalen-frauen-schweiz-gewaehlt"
+   }
+  ]
+ },
+ "10818": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10819": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zur Präsidentin der Mitte-Fraktion gewählt",
+    "detail": "Die Mitte-Fraktion der Bundesversammlung wählte Yvonne Bürgin zur Präsidentin. Bürgin setzte sich gegen Maya Bally durch und folgt auf Philipp Matthias Bregy.",
+    "date": "2025-09-16",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/en/news/switzerland/yvonne-buergin-becomes-the-new-president-of-the-center-group-li.2874706"
+   },
+   {
+    "kind": "mandate",
+    "title": "Gemeindepräsidentin von Rüti (ZH)",
+    "detail": "Yvonne Bürgin steht dem Gemeinderat Rüti als Gemeindepräsidentin vor, auch in der Amtsperiode 2026 bis 2030. Angaben zu einer Entschädigung macht die Quelle nicht.",
+    "date": "2026-07-03",
+    "source_name": "Gemeinde Rüti",
+    "source_url": "https://www.rueti.ch/politik-verwaltung/mitteilungen.html/25/news/4803/print/pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Vizepräsidentin der Mitte Schweiz",
+    "detail": "Le Temps nannte Yvonne Bürgin nach dem Parteikongress vom 24. Februar 2024 neben Vincent Maitre und Charles Juillard im dreiköpfigen Vizepräsidium der Mitte.",
+    "date": "2024-02-24",
+    "source_name": "Le Temps",
+    "source_url": "https://www.letemps.ch/suisse/le-genevois-vincent-maitre-devient-l-un-des-trois-vice-presidents-du-centre"
+   },
+   {
+    "kind": "mandate",
+    "title": "Ab Januar 2027 Präsidentin des Spitalverbands H+",
+    "detail": "Die Generalversammlung von H+ wählte Yvonne Bürgin am 25. November 2026 zur neuen Präsidentin. Yvonne Bürgin tritt das Amt im Januar 2027 an.",
+    "date": "2026-11-25",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/en/news/yvonne-burgin-to-become-new-president-of-the-h-hospital-association-li.3686923"
+   }
+  ]
+ },
+ "17301": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4326": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10833": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Arbeitshilfe zur Interessenabwägung beim Bauen: Postulat Fehr Düsel laut Bundesrat erfüllt",
+    "detail": "Das Bundesamt für Wohnungswesen publizierte am 4. September 2025 eine Arbeitshilfe zur Interessenabwägung bei der Innenentwicklung, die Teil des Aktionsplans Wohnungsknappheit ist. Der Bundesrat erachtet das Postulat 25.3114 von Nina Fehr Düsel damit als erfüllt und beantragte die Abschreibung.",
+    "date": "2025-09-04",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4267": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zum Personalsystem des Aussendepartements nach Postulat Gredig",
+    "detail": "Der Bundesrat beantwortete das Postulat 22.3751 von Corina Gredig mit einem Bericht. Darin sieht der Bundesrat derzeit keinen grundsätzlichen Anpassungsbedarf am Personalsystem des EDA und verzichtet auf zusätzliche Empfehlungen.",
+    "date": "2025-12",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2022/20223751/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4214": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "CO2-Verordnung nach Motion Gugger zu erneuerbaren Gasen angepasst",
+    "detail": "Der Bundesrat verabschiedete am 2. April 2025 die revidierte CO2-Verordnung und setzte sie teilweise rückwirkend per 1. Januar 2025 in Kraft. Die Motion 21.4318 von Niklaus-Samuel Gugger zur Befreiung erneuerbarer Gase von der CO2-Abgabe erachtet der Bundesrat damit als erfüllt.",
+    "date": "2025-04-02",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Gesetzesentwurf zum Schutz Jugendlicher vor Online-Pornografie nach Motion Gugger",
+    "detail": "Der Vorentwurf zur Teilrevision des Fernmeldegesetzes vom 27. Mai 2026 setzt die Motion 20.3374 von Niklaus-Samuel Gugger in der vom Ständerat geänderten Form um. Internetanbieter sollen Kundinnen und Kunden zum Jugendschutz beraten und ihnen Instrumente dafür anbieten.",
+    "date": "2026-05-27",
+    "source_name": "UVEK, Erläuternder Bericht zur Teilrevision des Fernmeldegesetzes",
+    "source_url": "https://www.bakom.admin.ch/dam/de/sd-web/xEvSxqGaHzDR/Beilage%2002%20Erl%C3%A4uternder%20Bericht%20DE%20zu%20BRA%20UVEK.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zum Behindertenausweis nach Postulat Gugger zeigt drei Optionen",
+    "detail": "Der Bundesrat veröffentlichte den Bericht zum Postulat 24.3324 von Niklaus-Samuel Gugger. Der Bericht skizziert drei Optionen, wer einen Europäischen Behindertenausweis erhalten könnte, und hält fest, dass die Schweiz bisher keinen nationalen Ausweis kennt.",
+    "date": "2026-10-21",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20243324/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4236": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Deklarationspflicht für Stopfleber nach Motion Haab in Kraft",
+    "detail": "Der Bundesrat setzte die Motion 20.3021 von Martin Haab mit einer Änderung der Lebensmittel- und Gebrauchsgegenständeverordnung um. Seit dem 1. Juli 2025 besteht eine Deklarationspflicht insbesondere für Stopfleber.",
+    "date": "2025-07-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Richtpreisen in der Landwirtschaft nach Postulat Haab",
+    "detail": "Der Bundesrat beantwortete das Postulat 24.3673 von Martin Haab zusammen mit zwei weiteren Postulaten. Laut Bericht erfüllen Richtpreise die erwünschte Signalwirkung, weshalb der Bundesrat keinen Anpassungsbedarf am entsprechenden Gesetzesartikel sieht.",
+    "date": "2026-02-18",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20243673/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "11507": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur Definition pflegender Angehöriger nach Postulat Hässig",
+    "detail": "Im Bericht zu Pflegeleistungen von Angehörigen behandelt der Bundesrat das Postulat 24.4352 von Patrick Hässig. Eine allgemeingültige Definition scheint laut Bericht grundsätzlich nicht zielführend, für statistische Erhebungen sei eine Definition jedoch unerlässlich.",
+    "date": "2025-10-15",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.bag.admin.ch/dam/de/sd-web/TODPM1JGU4lH/Bericht%20BR%2020251015%20Pflegende%20Angeh%C3%B6rige.pdf"
+   }
+  ]
+ },
+ "10831": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Fruchtfolgeflächen nach Postulat Hübscher: Mindestumfang reicht nicht mehr",
+    "detail": "Der Bundesrat veröffentlichte den Bericht zum Postulat 24.4250 von Martin Hübscher. Der Mindestumfang von 438'460 Hektaren reicht demnach bei schweren Mangellagen für 9 Millionen Menschen nicht mehr aus; zusätzliche Potenzialflächen sollen ermittelt werden.",
+    "date": "2026-12-11",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20244250/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "3891": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Keine eigene Partei, spätestens Ende 2027 Gespräche mit anderen Fraktionen",
+    "detail": "Nach dem Austritt aus der SP kündigte Daniel Jositsch an, keine eigene Partei zu gründen und spätestens Ende 2027 auf andere Fraktionen zuzugehen. Infrage kämen ausschliesslich die Mitte oder die FDP.",
+    "date": "2026-06-04",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/nach-sp-absage-fuer-staenderat-daniel-jositsch-tritt-aus-sp-aus-und-kandidiert-2027"
+   },
+   {
+    "kind": "result",
+    "title": "Bund finanziert Erinnerungsort für NS-Opfer nach Motionen Jositsch und Heer",
+    "detail": "Der Bundesrat bewilligte am 26. April 2023 2,5 Millionen Franken für einen Erinnerungsort für die Opfer des Nationalsozialismus in Bern. Grundlage sind die gleichnamigen Motionen von Daniel Jositsch und Alfred Heer.",
+    "date": "2023-04-26",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Vernehmlassung zur Reform der Bundesanwaltschaft greift Postulat Jositsch auf",
+    "detail": "Der Vorentwurf vom 24. Juni 2026 sieht eine punktuelle Neuverteilung der Strafverfolgungskompetenzen zwischen Bund und Kantonen vor. Dieser Teil stützt sich auf den Bericht des Bundesrates zum Postulat 19.3570 von Daniel Jositsch.",
+    "date": "2026-06-24",
+    "source_name": "Bundesamt für Justiz, Erläuternder Bericht",
+    "source_url": "https://www.bj.admin.ch/dam/de/sd-web/vw45Css3sYup/vn-ber-d.pdf"
+   }
+  ]
+ },
+ "4225": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur Wirkung der Steuerreform STAF nach Postulat Kutter",
+    "detail": "Der Bundesrat verabschiedete am 11. Dezember 2026 den Evaluationsbericht zur STAF, den das Postulat 21.4079 von Philipp Kutter verlangt hatte. Der Bericht schätzt die Mehreinnahmen auf 1 bis 3,4 Milliarden Franken gegenüber einer Abschaffung der kantonalen Steuerstatus ohne Entlastungen und die Mindereinnahmen auf 1,9 bis 2,8 Milliarden gegenüber dem früheren Zustand.",
+    "date": "2026-12-11",
+    "source_name": "Bundesrat (Bericht zum Postulat 21.4079)",
+    "source_url": "https://www.efd.admin.ch/dam/de/sd-web/uXRWfBiQ8pIB/bericht-staf-de.pdf"
+   }
+  ]
+ },
+ "4197": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur Terrorismus- und Extremismusbekämpfung nach Postulat Marti",
+    "detail": "Der Bundesrat legte am 31. Mai 2024 den Bericht vor, den Min Li Marti mit dem Postulat 21.4598 verlangt hatte. Der Bericht hält die Zuständigkeiten der Behörden für hinreichend klar, sieht aber in einzelnen Punkten Verbesserungsbedarf.",
+    "date": "2024-05-31",
+    "source_name": "Bundesrat (Bericht zum Postulat 21.4598)",
+    "source_url": "https://www.fedpol.admin.ch/dam/it/sd-web/IOCxlhzzj-6A/bericht-postulat-marti.pdf"
+   }
+  ]
+ },
+ "4144": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Initiative «Keine 10-Millionen-Schweiz» an der Urne abgelehnt",
+    "detail": "Die Stimmbevölkerung lehnte die Nachhaltigkeitsinitiative der SVP mit rund 55 Prozent Nein-Stimmen ab. blue News bezeichnet Thomas Matter als einen der geistigen Väter der Initiative.",
+    "date": "2026-06",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/de/news/schweiz/svp-kassiert-abfuhr-aber-die-naechste-schlacht-hat-schon-begonnen-li.3278821"
+   },
+   {
+    "kind": "result",
+    "title": "SRG-Initiative an der Urne abgelehnt",
+    "detail": "Die SRG-Initiative scheiterte mit 62 Prozent Nein-Stimmen. Thomas Matter war Mitinitiant.",
+    "date": "2026-03",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/en/news/switzerland/the-srg-has-been-completely-unmasked-says-thomas-matter-after-the-resounding-no-vote-li.3132835"
+   }
+  ]
+ },
+ "4198": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "2024 als Co-Präsidentin der SP Schweiz bestätigt",
+    "detail": "Die Delegierten bestätigten Mattea Meyer und Cédric Wermuth am Parteitag in Davos im Oktober 2024 einstimmig im Co-Präsidium der SP Schweiz.",
+    "date": "2024-10-26",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/sp-parteitag-in-davos-wermuth-kritisiert-mitte-und-fdp-an-sp-parteitag-scharf"
+   },
+   {
+    "kind": "mandate",
+    "title": "Bezahltes Co-Präsidium der SP Schweiz",
+    "detail": "Mattea Meyer erhielt Anfang 2025 laut einer Umfrage von Keystone-SDA 40 000 Franken pro Jahr als Co-Präsidentin der SP Schweiz.",
+    "date": "2025",
+    "source_name": "Année Politique Suisse",
+    "source_url": "https://anneepolitique.swiss/fr/prozesse/69201-remunerations-des-presidences-des-partis-nationales-en-2025.pdf"
+   }
+  ]
+ },
+ "4223": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zum Drug Checking nach Postulat Molina",
+    "detail": "Der Bundesrat legte am 24. Juni 2026 den Bericht vor, den Fabian Molina mit dem Postulat 22.4047 verlangt hatte. Bei der nächsten Revision des Betäubungsmittelgesetzes soll das Bundesamt für Gesundheit einen Entwurf für ein einfacheres Bewilligungsverfahren vorlegen.",
+    "date": "2026-06-24",
+    "source_name": "Bundesrat (Bericht zum Postulat 22.4047)",
+    "source_url": "https://www.bag.admin.ch/dam/de/sd-web/OY9O2ruZ8DLg/20260624_Rapport_Po_Molina_22.4047_DE.pdf"
+   }
+  ]
+ },
+ "4141": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "3999": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Ab Frühling 2027 Präsidentin des Seniorenverbands Vasos",
+    "detail": "Katharina Prelicz-Huber wird Präsidentin der Vereinigung aktiver Seniorinnen- und Selbsthilfeorganisationen der Schweiz. Nach eigenen Angaben ist es ein Vollamt, das ab Frühling zum Teil und danach voll beansprucht.",
+    "date": "2026-11-22",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/de/news/gruene-nationalraetin-prelicz-huber-tritt-2027-nicht-mehr-an-li.3682468"
+   }
+  ]
+ },
+ "10824": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4125": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Handys von Asylsuchenden dürfen seit April 2025 ausgewertet werden",
+    "detail": "Seit April 2025 darf der Bund elektronische Geräte von Asylsuchenden durchsuchen, um Identität und Herkunft zu klären. Die Regelung geht auf einen Vorstoss von Gregor Rutz zurück und startete als Pilotprojekt.",
+    "date": "2025-04",
+    "source_name": "blue News",
+    "source_url": "https://www.bluewin.ch/en/news/switzerland/switzerland-now-searches-the-cell-phones-of-asylum-seekers-li.2628018"
+   }
+  ]
+ },
+ "4202": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Präsidium des Spitalverbands H+ geht im Januar 2027 an Yvonne Bürgin über",
+    "detail": "Die Generalversammlung von H+ wählte am 25. November 2026 Yvonne Bürgin zur neuen Präsidentin. Bürgin folgt im Januar 2027 auf Regine Sauter.",
+    "date": "2026-11-25",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/en/news/yvonne-burgin-to-become-new-president-of-the-h-hospital-association-li.3686923"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat nimmt E-Rezept-Pflicht nach Motion Sauter ins Heilmittelgesetz auf",
+    "detail": "Die Revisionsvorlage zum Heilmittelgesetz schreibt die Nutzung elektronischer Rezepte erstmals verbindlich vor. Laut Bundesamt für Gesundheit erfüllt die Vorlage damit die Motion 20.3770 von Regine Sauter und eine Motion von Damian Müller.",
+    "date": null,
+    "source_name": "Bundesamt für Gesundheit",
+    "source_url": "https://www.bag.admin.ch/de/teilrevision-des-heilmittelgesetzes-2023"
+   }
+  ]
+ },
+ "4288": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Schweizer Bürgerrecht für Zivilstandsbeamte nach Postulat Schlatter nicht mehr nötig",
+    "detail": "Der Bundesrat strich mit der Revision der Zivilstandsverordnung vom 26. Juni 2024 das Bürgerrechtserfordernis für Zivilstandsbeamtinnen und -beamte. Das Postulat 20.3046 von Marionna Schlatter erachtet der Bundesrat damit als erfüllt.",
+    "date": "2024-06-26",
+    "source_name": "Bericht des Bundesrates über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Als Vizepräsidentin der Grünen Schweiz wiedergewählt",
+    "detail": "Die Delegiertenversammlung der Grünen Schweiz wählte Marionna Schlatter am 21. März 2026 in Liestal erneut ins Vizepräsidium.",
+    "date": "2026-03-21",
+    "source_name": "Greenfo 2/2026, Grüne Schweiz",
+    "source_url": "https://gruene.ch/wp-content/uploads/2026/05/Greenfo_2_2026_DE.pdf"
+   }
+  ]
+ },
+ "4234": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "17401": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4289": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht des Bundesrats zu Preisen im Lebensmittelmarkt nach Postulat Schneider",
+    "detail": "Der Bundesrat legte den Bericht «Wettbewerbssituation und Preistransparenz im Lebensmittelmarkt» vor. Damit erfüllt der Bundesrat das Postulat 21.3831 von Meret Schneider und zwei weitere Postulate.",
+    "date": "2026-02-18",
+    "source_name": "Bericht des Bundesrates",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2021/20213831/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4199": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Referendum gegen höhere Hürden beim Zivildienst an der Urne gescheitert",
+    "detail": "Das Stimmvolk nahm die Änderung des Zivildienstgesetzes mit 52.5 Prozent an. Der Zivildienstverband Civiva, den Priska Seiler Graf co-präsidiert, hatte die Vorlage mit den Jungen Grünen per Referendum bekämpft.",
+    "date": "2026-06-14",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/aenderung-zivildienstgesetz-wechsel-zum-zivildienst-wird-erschwert-das-sind-die-reaktionen"
+   }
+  ]
+ },
+ "4290": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Gesetz zur Arbeitslosenentschädigung für Unternehmer nach Initiative Silberschmidt",
+    "detail": "National- und Ständerat nahmen am 19. Juni 2026 in der Schlussabstimmung eine Gesetzesänderung für Personen in arbeitgeberähnlicher Stellung an. Den Anstoss gab die parlamentarische Initiative 20.406 von Andri Silberschmidt.",
+    "date": "2026-06-19",
+    "source_name": "Curia Vista",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20200406"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht des Bundesrats zu administrierten Preisen nach Postulat Silberschmidt",
+    "detail": "Der Bundesrat legte den Bericht «Schädigen administrierte Preise die Kaufkraft?» in Erfüllung des Postulats 24.3157 von Andri Silberschmidt vor.",
+    "date": "2026-09-09",
+    "source_name": "Bericht des Bundesrates",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20243157/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht des Bundesrats zu KI in der Verwaltung nach Postulat Silberschmidt",
+    "detail": "Der Bundesrat legte den Bericht zur Effizienzsteigerung von Verwaltungsprozessen durch Prozessautomatisierung und künstliche Intelligenz vor. Damit erfüllt der Bundesrat das Postulat 24.3582 von Andri Silberschmidt.",
+    "date": "2026-10-02",
+    "source_name": "Bericht des Bundesrates",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20243582/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4174": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4175": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10838": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4177": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Gesellschafter und Geschäftsführer der Walliser Immo Service GmbH",
+    "detail": "Bruno Walliser ist im Handelsregister als Gesellschafter und Geschäftsführer der neu eingetragenen Walliser Immo Service GmbH in Volketswil aufgeführt. Zweck sind unter anderem Finanzierung, Kauf, Verkauf und Verwaltung von Immobilien.",
+    "date": "2026-08-19",
+    "source_name": "Moneyhouse / Schweizerisches Handelsamtsblatt",
+    "source_url": "https://www.moneyhouse.ch/de/person/walliser-bruno-158758339401"
+   }
+  ]
+ },
+ "4142": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zur Steuer- und Standortstrategie nach Postulat Walti",
+    "detail": "In Erfüllung des Postulats 23.3752 von Beat Walti legte der Bundesrat einen Bericht zur langfristigen Steuer- und Standortstrategie vor. Bei der vom Postulanten gewünschten Prüfung einer Flat-Rate-Tax sieht der Bundesrat über laufende Reformprojekte hinaus keinen unmittelbaren Handlungsbedarf.",
+    "date": "2026-06-19",
+    "source_name": "Bundesrat, Bericht zum Postulat 23.3752",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233752/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4245": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zu KI in der Cybersicherheit nach Postulat Andrey",
+    "detail": "Auf das Postulat 23.3861 von Gerhard Andrey hin legte der Bundesrat einen Bericht vor. Laut Bericht verändert künstliche Intelligenz die Cybersicherheit nicht grundlegend, wirkt aber als Katalysator; KI-Projekte in der Nationalen Cyberstrategie sollen transparenter werden.",
+    "date": "2025-12",
+    "source_name": "Netzwoche",
+    "source_url": "https://www.netzwoche.ch/news/2025-12-15/ki-wirkt-als-katalysator-in-der-cybersicherheit"
+   },
+   {
+    "kind": "result",
+    "title": "Bei der Bundesratswahl 2023 nicht gewählt",
+    "detail": "Gerhard Andrey trat für die Grünen gegen Bundesrat Ignazio Cassis an und erhielt im ersten Wahlgang 59 Stimmen. Cassis wurde mit 167 von 239 gültigen Stimmen wiedergewählt.",
+    "date": "2023-12-13",
+    "source_name": "Parlament / Keystone-SDA",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2023/20231213095839588194158159038_bsd073.aspx"
+   }
+  ]
+ },
+ "4101": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Gewaltfreie Erziehung im Zivilgesetzbuch nach Motion Bulliard-Marbach",
+    "detail": "Die Motion 19.4632 von Christine Bulliard-Marbach beauftragte den Bundesrat, die gewaltfreie Erziehung im Zivilgesetzbuch zu verankern. Der Bundesrat setzte die Änderungen auf den 1. Juli 2026 in Kraft.",
+    "date": "2026-07-01",
+    "source_name": "Bundesamt für Justiz",
+    "source_url": "https://www.bj.admin.ch/de/gewaltfreie-erziehung"
+   },
+   {
+    "kind": "result",
+    "title": "Zusatzerhebung zu Kindern bei Tötungsdelikten nach Motion Bulliard-Marbach",
+    "detail": "Die Motion 20.3772 von Christine Bulliard-Marbach verlangte eine Statistik über Kinder als Zeugen häuslicher Gewalt. Eine regelmässige Statistik ist laut Bundesrat nicht möglich; das Bundesamt für Statistik erhob die Anwesenheit von Kindern in einer Studie zu Tötungsdelikten und veröffentlichte die Ergebnisse.",
+    "date": "2025-11-11",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4325": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Leitung der Untersuchungskommission zur Credit Suisse",
+    "detail": "Unter der Leitung von Isabelle Chassot führte die Parlamentarische Untersuchungskommission in 45 Sitzungen 79 Anhörungen durch und legte den eidgenössischen Räten ihren Bericht vor.",
+    "date": "2024-12-20",
+    "source_name": "Parlament, Medienmitteilung der PUK",
+    "source_url": "https://www.parlament.ch/press-releases/Pages/mm-puk-2024-20-12.aspx"
+   },
+   {
+    "kind": "result",
+    "title": "Gesetzesänderung zur Medienförderung nach Initiative Chassot beschlossen",
+    "detail": "National- und Ständerat nahmen die Änderung des Radio- und Fernsehgesetzes in der Schlussabstimmung an. Die Vorlage geht auf die parlamentarische Initiative 22.417 von Isabelle Chassot zurück und sieht Fördermittel für Aus- und Weiterbildung, Nachrichtenagenturen und Selbstregulierungsorganisationen vor.",
+    "date": "2025-12-19",
+    "source_name": "Curia Vista, Geschäft 22.417",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220417"
+   }
+  ]
+ },
+ "10809": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Direktorin der Fédération Patronale et Économique",
+    "detail": "Nadine Gobet wird in einer Medienmitteilung zum Label «Valeurs de Fribourg» als Direktorin der Fédération Patronale et Économique aufgeführt.",
+    "date": "2026-03-13",
+    "source_name": "Fribourgissima, Medienmitteilung",
+    "source_url": "https://fribourg.ch/wp-content/uploads/2026/03/20260313_CP_Label_Valeurs_Fribourg.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zum Beschaffungswesen nach Postulat Gobet",
+    "detail": "In Erfüllung des Postulats 24.3953 von Nadine Gobet verabschiedete der Bundesrat einen Bericht zum öffentlichen Beschaffungswesen. Der Bundesrat will Nachweise vereinfachen und die Beschaffungspraxis weiter harmonisieren; der Aufwand lasse sich durch bessere Anwendung des bestehenden Rechts verringern.",
+    "date": "2026-11-18",
+    "source_name": "Bundesrat, Medienmitteilung",
+    "source_url": "https://www.efd.admin.ch/de/newnsb/0JgOfQjfWasx"
+   }
+  ]
+ },
+ "10836": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4169": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zum Präsidenten des Nationalrats gewählt",
+    "detail": "Pierre-André Page wurde mit 173 von 181 gültigen Stimmen für ein Jahr zum Präsidenten des Nationalrats gewählt.",
+    "date": "2025-12-01",
+    "source_name": "Parlament / Keystone-SDA",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2025/20251201151801405194158159026_bsd095.aspx"
+   },
+   {
+    "kind": "result",
+    "title": "Weniger Grundkontrollen auf Bauernhöfen: Bundesrat sieht Motion Page als erfüllt",
+    "detail": "Der Bundesrat verweist zur Motion 24.3020 von Pierre-André Page auf einen Aktionsplan und eine Verordnungsänderung, die seit dem 1. Januar 2026 gilt. Damit soll die Zahl der Grundkontrollen auf Landwirtschaftsbetrieben um 10 Prozent sinken.",
+    "date": "2026-04-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4109": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Als Vizepräsidentin der SP Schweiz wiedergewählt",
+    "detail": "Der Parteitag der SP Schweiz bestätigte Valérie Piller Carrard einstimmig im Vizepräsidium.",
+    "date": "2024-10-26",
+    "source_name": "Keystone-SDA / blue News",
+    "source_url": "https://www.bluewin.ch/en/news/international/wermuth-and-meyer-can-continue-as-co-presidents-of-the-sp-switzerland-li.2421728"
+   }
+  ]
+ },
+ "4284": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10803": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Vizepräsident der FDP Schweiz",
+    "detail": "Le Temps bezeichnet Cyril Aellen in einem Interview zur AHV-Reform als Vizepräsidenten der FDP.",
+    "date": "2026-11-30",
+    "source_name": "Le Temps",
+    "source_url": "https://www.letemps.ch/en/switzerland/cyril-aellen-we-must-restore-younger-generations-confidence-in-their-oasi"
+   }
+  ]
+ },
+ "4090": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bei der Bundesratswahl 2026 nicht gewählt",
+    "detail": "Céline Amaudruz war von der SVP nicht nominiert und erhielt im dritten Wahlgang 34 Stimmen. Gewählt wurde Marco Chiesa mit 132 Stimmen.",
+    "date": "2026-12-09",
+    "source_name": "Parlament (SDA-Meldung)",
+    "source_url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261209100538575194158159026_bsd068.aspx"
+   },
+   {
+    "kind": "result",
+    "title": "Tarif für die Tätowierung des Brustwarzenhofs mit Tardoc angepasst",
+    "detail": "Die Motion 24.3977 von Céline Amaudruz verlangte eine Überprüfung dieses Tarifs nach einer Mastektomie. Laut Bundesrat wurden die Tarifpositionen in Tardoc angepasst, das seit 1. Januar 2026 das System Tarmed ersetzt.",
+    "date": "2026-01-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "16109": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4334": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4255": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zur freien Meinungsbildung vor Abstimmungen",
+    "detail": "Das Postulat 21.4168 von Christian Dandrès verlangte einen Bericht darüber, wie Fehlinformationen des Bundesrats in Abstimmungskampagnen angefochten oder korrigiert werden können. Der Bericht datiert vom 26. Februar 2025.",
+    "date": "2025-02-26",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4195": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zur Ausbildung von Polizei und Justiz bei sexueller Gewalt",
+    "detail": "Das Postulat 21.4215 von Laurence Fehlmann Rielle verlangte die Prüfung einer obligatorischen Schulung für Polizeikräfte. Der Bericht des Bundesrats dazu datiert vom 5. Dezember 2025.",
+    "date": "2025-12-05",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zur Gesundheit der Frauen",
+    "detail": "Das Postulat 19.3910 von Laurence Fehlmann Rielle verlangte eine Übersicht über getroffene und nötige Massnahmen, damit Forschung, Prävention und Pflege die Bedürfnisse der Frauen besser berücksichtigen. Der Bericht des Bundesrats dazu datiert vom 15. Mai 2024.",
+    "date": "2024-05-15",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   }
+  ]
+ },
+ "4137": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zu Personensicherheitsprüfungen",
+    "detail": "Der Bundesrat veröffentlichte den Bericht in Erfüllung des Postulats 24.4203 von Roger Golay. Das dafür eingeholte externe Gutachten kommt zum Schluss, dass die Prüfungen in der Stichprobe den gesetzlichen Anforderungen entsprechen.",
+    "date": "2026-12-11",
+    "source_name": "Bundesrat (parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20244203/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesratsbericht zur Zusammenarbeit mit der EU bei der Arzneimittelversorgung",
+    "detail": "Der Bundesrat veröffentlichte den Bericht über Kooperationsmöglichkeiten mit der EU in Erfüllung des Postulats 24.3216 von Roger Golay.",
+    "date": "2026-11-18",
+    "source_name": "Bundesrat (parlament.ch)",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20243216/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4272": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bei der Bundesratswahl 2026 nicht gewählt",
+    "detail": "Delphine Klopfenstein Broggini kandidierte für die Grünen als Bundesrätin für die Nachfolge von Guy Parmelin. Im ersten Wahlgang gab es 35 Stimmen bei einem absoluten Mehr von 123, danach zogen die Grünen die Kandidatur zurück.",
+    "date": "2026-12-09",
+    "source_name": "cash.ch",
+    "source_url": "https://www.cash.ch/news/nachfolge-von-guy-parmelin-ist-nach-erstem-wahlgang-offen-991522"
+   }
+  ]
+ },
+ "4275": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Ins Vizepräsidium der Mitte Schweiz gewählt",
+    "detail": "Vincent Maitre wurde am Parteikongress in Schwyz neben Yvonne Bürgin und Charles Juillard einer der drei Vizepräsidenten der Partei Die Mitte.",
+    "date": "2024-02-24",
+    "source_name": "Le Temps",
+    "source_url": "https://www.letemps.ch/suisse/le-genevois-vincent-maitre-devient-l-un-des-trois-vice-presidents-du-centre"
+   }
+  ]
+ },
+ "10839": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Verwaltungsrat des Spitals Wallis",
+    "detail": "Das Spital Wallis (Hôpital du Valais) führt Mauro Poggia auf seiner Website als Mitglied des Verwaltungsrats auf.",
+    "date": null,
+    "source_name": "Hôpital du Valais",
+    "source_url": "https://www.hopitalvs.ch/lhopital-du-valais/organisation"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu kantonalen Ausgleichskassen in der Krankenversicherung nach Postulat Poggia",
+    "detail": "Der Bundesrat legte den Bericht zum Postulat 24.3224 von Mauro Poggia vor. Laut Bundesrat wäre das geprüfte System für die Versicherten komplexer und würde die Verwaltungskosten erhöhen.",
+    "date": "2026-05-27",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20243224/Bericht%20BR%20F.pdf"
+   }
+  ]
+ },
+ "10823": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Nationale Armutsstrategie nach Motion Revaz in Arbeit",
+    "detail": "Der Bund erarbeitet in Erfüllung der Motion 23.4450 von Estelle Revaz eine nationale Strategie zur Bekämpfung von Armut. Die Strategie soll dem Bundesrat bis 2027 unterbreitet werden.",
+    "date": "2025-11-26",
+    "source_name": "Bundesamt für Sozialversicherungen",
+    "source_url": "https://www.bsv.admin.ch/de/newnsb/AR7tcsgPyS4X1klQl2pnR"
+   }
+  ]
+ },
+ "1120": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Referendum gegen neue Regeln zur Untermiete gewonnen",
+    "detail": "Carlo Sommaruga kündigte als Präsident des Mieterverbands im Parlament das Referendum gegen die Vorlage an, der Verband ergriff es. In der Abstimmung vom November 2024 wurde die Vorlage mit 48,4 Prozent Ja abgelehnt.",
+    "date": "2024-11",
+    "source_name": "Année politique suisse",
+    "source_url": "https://anneepolitique.swiss/fr/prozesse/57019-missbrauchliche-untermiete-vermeiden-pa-iv-15-455.pdf"
+   }
+  ]
+ },
+ "11404": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4256": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Sozialversicherungsschutz für Ehepartner auf Bauernhöfen wird Bedingung für Direktzahlungen",
+    "detail": "Der Bundesrat nahm den Schutz mitarbeitender Ehegatten in die Direktzahlungsverordnung auf, in Kraft per 1. Januar 2027. Die Motion 21.3374 von Simone de Montmollin erachtet der Bundesrat damit als erfüllt.",
+    "date": "2024-11-06",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zur kantonalen Spitalplanung nach Postulat de Montmollin",
+    "detail": "Der Bundesrat legte einen Bericht zu Spitalinvestitionen und kantonaler Spitalplanung vor. Der Bericht erfüllt fünf Postulate, darunter 23.4275 von Simone de Montmollin zu einer überkantonalen Gesundheitsregion.",
+    "date": "2026-01-28",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.bag.admin.ch/dam/de/sd-web/qsUvJJv1r6Nh/Investitionen%20der%20Schweizer%20Spit%C3%A4ler%20und%20kantonale%20Spitalpl%C3%A4ne.pdf"
+   }
+  ]
+ },
+ "4332": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zur ersten Vizepräsidentin des Ständerats 2026/27 gewählt",
+    "detail": "Mathilde Crevoisier Crelier erhielt 45 Stimmen für das erste Vizepräsidium des Ständerats im Amtsjahr 2026/27. Im Jahr davor hatte Crevoisier Crelier das zweite Vizepräsidium inne.",
+    "date": "2026",
+    "source_name": "Parlamentsdienste",
+    "source_url": "https://www.parlament.ch/fr/%C3%BCber-das-parlament/archive/archive-presidents-chambres/presidences-ce-depuis-1848"
+   }
+  ]
+ },
+ "16905": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Verantwortlich für IV-Leistungen bei der Sozialversicherungsanstalt des Kantons Jura",
+    "detail": "Loïc Dobler ist beim Etablissement cantonal des assurances sociales (ECAS) des Kantons Jura für die Leistungen der Invalidenversicherung verantwortlich, wie bei der Vereidigung im Nationalrat berichtet wurde.",
+    "date": "2026-04-27",
+    "source_name": "La Télé / Keystone-ATS",
+    "source_url": "https://latele.ch/articles/six-nouveaux-conseillers-nationaux-dont-un-socialiste-jurassien"
+   }
+  ]
+ },
+ "4240": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bundesrat verweist beim Postulat zum Ärztemangel auf die «Agenda Grundversorgung»",
+    "detail": "Laut Bundesrat werden die Anliegen des Postulats 23.3678 von Charles Juillard im Rahmen der «Agenda Grundversorgung» erfüllt. Deren Bericht mit den vorgesehenen Massnahmen wurde im Dezember 2025 veröffentlicht.",
+    "date": "2026-04-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Vizepräsident der Mitte Schweiz",
+    "detail": "Le Temps nannte Charles Juillard nach dem Parteikongress vom 24. Februar 2024 neben Yvonne Bürgin und Vincent Maitre im dreiköpfigen Vizepräsidium der Mitte.",
+    "date": "2024-02-24",
+    "source_name": "Le Temps",
+    "source_url": "https://www.letemps.ch/suisse/le-genevois-vincent-maitre-devient-l-un-des-trois-vice-presidents-du-centre"
+   }
+  ]
+ },
+ "10847": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Vizepräsident der lateinischen SVP-Gruppe im Bundeshaus",
+    "detail": "Thomas Stettler übernimmt das Vizepräsidium der lateinischen Gruppe der SVP in der Bundesversammlung. Präsident wird Didier Calame.",
+    "date": "2026-12-17",
+    "source_name": "La Télé / Keystone-ATS",
+    "source_url": "https://latele.ch/articles/groupe-udc-latin-aux-chambres-jean-luc-addor-passe-la-main"
+   }
+  ]
+ },
+ "10850": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Präsident der lateinischen SVP-Gruppe im Bundeshaus",
+    "detail": "Didier Calame übernimmt von Jean-Luc Addor das Präsidium der lateinischen Gruppe der SVP in der Bundesversammlung.",
+    "date": "2026-12-17",
+    "source_name": "La Télé / Keystone-ATS",
+    "source_url": "https://latele.ch/articles/groupe-udc-latin-aux-chambres-jean-luc-addor-passe-la-main"
+   }
+  ]
+ },
+ "15304": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4254": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur Halbleiterstrategie nach Postulat Cottier",
+    "detail": "Der Bundesrat veröffentlichte den Bericht zum Postulat 23.3866 von Damien Cottier. Laut Bericht deutet die Analyse der Importe und Exporte insgesamt auf keine grossen Abhängigkeiten der Schweiz von einzelnen Ländern hin, die Daten erlauben aber kein abschliessendes Bild.",
+    "date": "2026-01-28",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233866/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "10829": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4260": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4270": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Leistungen zu Hause im Rentenalter, unter anderem nach Postulat Hurni",
+    "detail": "Der Bericht erfüllt das Postulat 23.3167 von Baptiste Hurni und zwei Postulate der nationalrätlichen Gesundheitskommission. Der Bundesrat lehnt einen Assistenzbeitrag in der AHV ab; bei den Hilfsmitteln bereitet das Innendepartement eine gezielte Erweiterung der Verordnung vor.",
+    "date": "2026-12-18",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233167/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Fussgängerstreifen in Tempo-30-Zonen nach Postulat Hurni",
+    "detail": "Der Bundesrat erfüllte mit dem Bericht das Postulat 21.4146 von Baptiste Hurni. Der Bundesrat sieht keinen grundsätzlichen Handlungsbedarf, will aber prüfen, ob Fussgängerstreifen in Tempo-30-Zonen rechtlich klarer geregelt werden können.",
+    "date": "2026-08-26",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2021/20214146/Bericht%20BR%20D.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Wahl ins Vizepräsidium der SP Schweiz",
+    "detail": "Der Parteitag in Davos wählte Baptiste Hurni zum Vizepräsidenten der SP Schweiz. Hurni ersetzte Samuel Bendahan.",
+    "date": "2024-10-26",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/en/news/international/wermuth-and-meyer-can-continue-as-co-presidents-of-the-sp-switzerland-li.2421728"
+   }
+  ]
+ },
+ "10805": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu den Folgen einer 10-Millionen-Schweiz, unter anderem nach Postulat Broulis",
+    "detail": "Der Bericht erfüllt die Postulate 24.4038 von Pascal Broulis und 25.4276 von Marianne Binder-Keller. Laut der dafür erstellten externen Studie würde eine Begrenzung der Bevölkerung vor allem die Finanzierung der Sozialversicherungen erschweren und vorübergehend die Nachfrage nach Wohnraum senken.",
+    "date": "2026-12-04",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2024/20244038/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4156": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10817": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4219": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4077": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Fellers Postulat: Kapitalerträge der Krankenversicherer bleiben freiwillig anrechenbar",
+    "detail": "Das Postulat 22.3930 von Olivier Feller verlangte zu prüfen, ob Krankenversicherer alle Kapitalerträge für die Prämiensenkung verwenden müssen. Im Bericht hält der Bundesrat fest, das System der freiwilligen Anrechnung habe sich bewährt.",
+    "date": "2026-10-14",
+    "source_name": "Bericht des Bundesrates",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2022/20223930/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "10835": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zum Präsidenten der SVP Waadt gewählt",
+    "detail": "Der Kantonalkongress in Bursins wählte Sylvain Freymond per Akklamation zum Präsidenten der SVP Waadt. Sylvain Freymond war der einzige Kandidat und zuvor Vizepräsident der Kantonalpartei.",
+    "date": "2025-06-25",
+    "source_name": "La Télé / Keystone-ATS",
+    "source_url": "https://latele.ch/articles/sylvain-freymond-nouveau-president-de-l-udc-vaud"
+   }
+  ]
+ },
+ "15004": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Ankündigung einer Volksinitiative des Mieterverbands für kostenbasierte Mieten",
+    "detail": "Benoît Gaillard kündigte am Forum immobilier an, dass die Asloca eine Volksinitiative vorbereitet. Diese soll in der Verfassung verankern, dass die Mieten die Kosten widerspiegeln müssen.",
+    "date": "2024-05-08",
+    "source_name": "Le Temps",
+    "source_url": "https://www.letemps.ch/immobilier/l-asloca-prepare-une-initiative-populaire-pour-mieux-encadrer-les-loyers"
+   },
+   {
+    "kind": "result",
+    "title": "Asloca lanciert die angekündigte Mietpreis-Initiative",
+    "detail": "Die Asloca lancierte die eidgenössische Volksinitiative «Ja zum Schutz vor missbräuchlichen Mieten», die automatische und regelmässige Mietzinskontrollen verlangt. Benoît Gaillard hatte die Vorbereitung zuvor angekündigt.",
+    "date": "2025-06",
+    "source_name": "Le Temps",
+    "source_url": "https://www.letemps.ch/podcasts/sous-la-coupole/podcast-sous-la-coupole-benoit-gaillard-sur-les-loyers-on-peut-aussi-montrer-les-crocs"
+   }
+  ]
+ },
+ "10820": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "promise",
+    "title": "Rücktritt aus dem Nationalrat bei Wahl in den Waadtländer Staatsrat angekündigt",
+    "detail": "Jessica Jaccoud kandidiert für den Waadtländer Staatsrat und kündigte an, bei einer Wahl das Nationalratsmandat abzugeben. Der erste Wahlgang findet am 28. Februar 2027 statt.",
+    "date": "2026-08-08",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/en/news/jessica-jaccoud-wants-to-join-the-vaud-government-li.3556371"
+   },
+   {
+    "kind": "promise",
+    "title": "Volksinitiative von SP und SP Frauen gegen Gewalt an Frauen angekündigt",
+    "detail": "Jessica Jaccoud stellte als Co-Präsidentin der SP Frauen mit dem Parteipräsidenten eine Volksinitiative vor. Der Text verlangt 500 Millionen Franken pro Jahr gegen Gewalt an Frauen und Mindestvorgaben für die Kantone.",
+    "date": "2026-09-16",
+    "source_name": "Le Temps",
+    "source_url": "https://www.letemps.ch/en/switzerland/jessica-jaccoud-and-cedric-wermuth-do-we-want-to-discuss-the-costs-of-the-f-35s-or-save-women-s-lives"
+   }
+  ]
+ },
+ "4327": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur Besteuerung in der Landwirtschaft: Bundesrat sieht keinen Handlungsbedarf",
+    "detail": "Der Bericht erfüllt das Postulat 23.4305 von Raphaël Mahaim und drei gleichlautende Postulate anderer Ratsmitglieder. Der Bundesrat zieht darin Bilanz über die geänderte Rechtsprechung und erkennt keinen Handlungsbedarf.",
+    "date": "2026-06-19",
+    "source_name": "Bericht des Bundesrates",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20234305/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "491": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Volksinitiative für eine 13. AHV-Rente angenommen",
+    "detail": "Das Volk nahm die Initiative der Gewerkschaften mit 58,24 Prozent Ja an. Pierre-Yves Maillard führte die Initianten als Präsident des Schweizerischen Gewerkschaftsbunds.",
+    "date": "2024-03-03",
+    "source_name": "RTS",
+    "source_url": "https://www.rts.ch/info/suisse/2024/article/la-gauche-et-les-syndicats-se-rejouissent-d-une-victoire-historique-apres-le-oui-a-la-13e-rente-avs-28424825.html"
+   },
+   {
+    "kind": "result",
+    "title": "Referendum gegen die BVG-Reform gewonnen",
+    "detail": "Die Reform der beruflichen Vorsorge wurde mit 67,1 Prozent Nein abgelehnt. Das Referendum ging vom Schweizerischen Gewerkschaftsbund aus, den Pierre-Yves Maillard präsidiert.",
+    "date": "2024-09-22",
+    "source_name": "blue News / Keystone-SDA",
+    "source_url": "https://www.bluewin.ch/fr/infos/suisse/la-r-forme-de-la-lpp-est-torpill-e-par-67-des-suisses-2376921.html"
+   },
+   {
+    "kind": "result",
+    "title": "Referendum zum Vorrang von Gesamtarbeitsverträgen vor kantonalen Mindestlöhnen eingereicht",
+    "detail": "Gewerkschaften und Linke reichten über 100 000 Unterschriften gegen die vom Parlament beschlossene Reform ein. Pierre-Yves Maillard äusserte sich bei der Einreichung als Präsident des Gewerkschaftsbunds.",
+    "date": "2026-10-07",
+    "source_name": "RTS",
+    "source_url": "https://www.rts.ch/info/suisse/2026/article/salaires-minimaux-100-000-signatures-pour-le-referendum-sur-la-cct-et-les-salaires-29378854.html"
+   }
+  ]
+ },
+ "4278": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Generalsekretärin der Westschweizer Konsumentenorganisation FRC",
+    "detail": "Sophie Michaud Gigon ist Generalsekretärin der Fédération romande des consommateurs (FRC). Eine Stellungnahme der FRC vom 9. Juli 2026 an das Bundesamt für Energie ist in dieser Funktion unterzeichnet.",
+    "date": "2026-07-09",
+    "source_name": "Fédération romande des consommateurs (FRC)",
+    "source_url": "https://www.frc.ch/sites/default/files/2026-08/260709-ordonnances%20%C3%A9nergie%202027_FRC.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu «Dark Patterns» nach Postulat Michaud Gigon: Bundesrat sieht keinen Handlungsbedarf",
+    "detail": "Der Bundesrat beantwortete das Postulat 22.3190 von Sophie Michaud Gigon mit einem Bericht über manipulative Designmuster im Internet. Darin erkennt der Bundesrat zum jetzigen Zeitpunkt keinen Handlungsbedarf und will die internationale Entwicklung weiter beobachten.",
+    "date": "2024-06-14",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2022/20223190/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4168": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur Besteuerung in der Landwirtschaft: Bundesrat sieht keinen Handlungsbedarf",
+    "detail": "Mit einem Bericht vom 19. Juni 2026 beantwortete der Bundesrat vier Postulate, darunter 23.4307 von Jacques Nicolet. Der Bundesrat räumt ein, dass der Verkauf von Baulandreserven zu einer bedeutenden Abgabenlast führen kann, erkennt aber keinen Handlungsbedarf.",
+    "date": "2026-06-19",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.efd.admin.ch/dam/de/sd-web/5lPUYtFwO3Hw/bericht-de.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Motion zur Herkunftsdeklaration ausländischer Lebensmittel wird vorerst nicht umgesetzt",
+    "detail": "Das Eidgenössische Departement des Innern verfolgt die Umsetzung der 2022 überwiesenen Motion 19.4083 von Jacques Nicolet aktuell nicht weiter. Der Bundesrat verweist auf Handelshemmnisse gegenüber der EU und will die Umsetzung später prüfen.",
+    "date": "2026-04-01",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "10840": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Präsident von Lignum Vaud",
+    "detail": "Yvan Pahud präsidiert Lignum Vaud, die Waadtländer Organisation der Holzwirtschaft. Deren Website führt Pahud als Unternehmer, Nationalrat und Gemeindepräsident von Sainte-Croix auf.",
+    "date": null,
+    "source_name": "Lignum Vaud",
+    "source_url": "https://www.lignum-vaud.ch/comite/"
+   },
+   {
+    "kind": "mandate",
+    "title": "Gemeindepräsident von Sainte-Croix (VD)",
+    "detail": "Yvan Pahud wurde im April 2026 als Gemeindepräsident (Syndic) von Sainte-Croix wiedergewählt. Pahud übt das Amt seit 2025 aus.",
+    "date": "2026-04-26",
+    "source_name": "La Télé / Keystone-ATS",
+    "source_url": "https://latele.ch/articles/sainte-croix-le-syndic-sortant-udc-yvan-pahud-reelu"
+   }
+  ]
+ },
+ "4280": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zur Vizepräsidentin der Grünen Schweiz gewählt",
+    "detail": "Die Delegiertenversammlung der Grünen Schweiz in Liestal wählte Léonore Porchet am 21. März 2026 neu ins Vizepräsidium der Partei.",
+    "date": "2026-03-21",
+    "source_name": "Greenfo 2/2026, Magazin der Grünen Schweiz",
+    "source_url": "https://gruene.ch/wp-content/uploads/2026/05/Greenfo_2_2026_FR.pdf"
+   }
+  ]
+ },
+ "4329": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "10827": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Direktor der Behindertenorganisation Cap-Contact",
+    "detail": "Jean Tschopp ist Direktor von Cap-Contact, einer Westschweizer Organisation für Menschen mit Behinderungen mit Sitz in Lausanne. Die Website führt Tschopp unter den angestellten Mitarbeitenden auf.",
+    "date": null,
+    "source_name": "Cap-Contact",
+    "source_url": "https://www.cap-contact.ch/association/structure-dassociation/"
+   }
+  ]
+ },
+ "10825": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Mitglied der Stadtregierung von Yverdon-les-Bains",
+    "detail": "Brenda Tuosto gehört der Stadtregierung (Municipalité) von Yverdon-les-Bains an und leitet in der Legislatur 2026–2031 das Ressort Mobilität, Umwelt und Nachhaltigkeit mit einem Pensum von 50 Prozent.",
+    "date": "2026-04-30",
+    "source_name": "Stadt Yverdon-les-Bains",
+    "source_url": "https://www.yverdon-les-bains.ch/fileadmin/user_upload/Comm_presse_org_dicasteres_2026_2031__2_.pdf"
+   },
+   {
+    "kind": "mandate",
+    "title": "Vizepräsidentin des Bahnverbands OUESTRAIL",
+    "detail": "Brenda Tuosto ist Vizepräsidentin von OUESTRAIL. Der Verein setzt sich für den Ausbau des Bahnangebots in der Westschweiz ein.",
+    "date": null,
+    "source_name": "OUESTRAIL",
+    "source_url": "https://www.ouestrail.ch/a-propos"
+   }
+  ]
+ },
+ "4323": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur digitalen Kluft nach Postulat Weber: keine nationale Strategie",
+    "detail": "Der Bundesrat beantwortete das Postulat 23.3621 von Céline Weber am 9. September 2026 mit einem Bericht. Der Bundesrat stuft die bestehenden Initiativen insgesamt als wirksam ein und hält eine neue nationale Strategie zur digitalen Inklusion derzeit nicht für erforderlich.",
+    "date": "2026-09-09",
+    "source_name": "Bundesrat",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233621/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4257": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Erste nationale Kampagne gegen häusliche und sexualisierte Gewalt lanciert",
+    "detail": "Der Bund startete am 11. November 2025 die erste nationale Präventionskampagne gegen häusliche, sexualisierte und geschlechtsbezogene Gewalt. Die Kampagne setzt eine Motion um, die Jacqueline de Quattro gemeinsam mit Marianne Maret und Tamara Funiciello eingereicht hatte.",
+    "date": "2025-11-11",
+    "source_name": "Eidgenössisches Büro für die Gleichstellung von Frau und Mann",
+    "source_url": "https://www.ebg.admin.ch/de/newnsb/314nB6nQ73y0Y4NXQj0pT"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat legt nach Motionen zu Krisenzentren eine Revision des Opferhilfegesetzes vor",
+    "detail": "Mit der Botschaft vom 22. Oktober 2025 zur Änderung des Opferhilfegesetzes beantragte der Bundesrat die Abschreibung mehrerer Motionen zu Krisenzentren gegen Gewalt, darunter 22.3334 von Jacqueline de Quattro.",
+    "date": "2025-10-22",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   }
+  ]
+ },
+ "4154": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4320": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Alltagsdienstleistungen in Berggemeinden nach Postulat Amoos",
+    "detail": "Der Bundesrat hat den Bericht vorgelegt, den das Postulat von Emmanuel Amoos verlangte. Laut Fazit braucht es vor allem eine bessere Koordination zwischen Bund, Kantonen und Regionen und die gezielte Nutzung bestehender Instrumente.",
+    "date": "2026-09-18",
+    "source_name": "Bundesrat, Bericht zum Postulat 23.3712",
+    "source_url": "https://www.parlament.ch/centers/eparl/curia/2023/20233712/Bericht%20BR%20D.pdf"
+   }
+  ]
+ },
+ "4230": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zum Präsidenten der Mitte Schweiz gewählt",
+    "detail": "Die Delegierten der Mitte Schweiz wählten Philipp Matthias Bregy zum Parteipräsidenten und Nachfolger von Gerhard Pfister.",
+    "date": "2025-06-28",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/mitte-delegiertenversammlung-philipp-matthias-bregy-ist-neuer-mitte-praesident"
+   },
+   {
+    "kind": "result",
+    "title": "Fairness-Initiative der Mitte an der Urne abgelehnt",
+    "detail": "Die Initiative der Mitte gegen die Heiratsstrafe scheiterte mit 58,9 Prozent Nein, drei der 26 Kantone sagten Ja. Philipp Matthias Bregy war zu diesem Zeitpunkt Präsident der Partei.",
+    "date": "2026-11-29",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/abstimmungssonntag-initiative-gegen-heiratsstrafe-scheitert-am-staendemehr"
+   },
+   {
+    "kind": "result",
+    "title": "Schnellere Zulassung von Pflanzenschutzmitteln nach Initiative Bregy beschlossen",
+    "detail": "National- und Ständerat nahmen die Gesetzesänderung aus der parlamentarischen Initiative von Philipp Matthias Bregy in der Schlussabstimmung an. In EU-Nachbarländern, den Niederlanden oder Belgien zugelassene Mittel sollen in der Schweiz schneller verfügbar sein.",
+    "date": "2026-06-19",
+    "source_name": "Curia Vista 22.441",
+    "source_url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220441"
+   }
+  ]
+ },
+ "4253": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Professor an der Universität Lausanne",
+    "detail": "Die Universität Lausanne führt Christophe Clivaz als assoziierten Professor am Institut für Geografie und Nachhaltigkeit in Sitten.",
+    "date": null,
+    "source_name": "Universität Lausanne",
+    "source_url": "https://igd.unil.ch/christopheclivaz/en"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Chlorothalonil im Trinkwasser nach Postulat Clivaz",
+    "detail": "Der Bundesrat legte den Bericht vor, den das Postulat von Christophe Clivaz verlangte. Neue gesetzliche Grundlagen zur Subventionierung der öffentlichen Wasserversorgung lehnt der Bundesrat darin ab.",
+    "date": "2025-01-29",
+    "source_name": "Bundesrat, Bericht zum Postulat 20.4087",
+    "source_url": "https://www.newsd.admin.ch/newsd/message/attachments/91538.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Altfahrzeugen nach Postulat Clivaz: System funktioniert laut Bundesrat",
+    "detail": "Der Bundesrat hiess den Bericht gut, den das Postulat von Christophe Clivaz zum Recycling von Altfahrzeugen verlangte. Der Bericht kommt zum Schluss, dass das bestehende System effizient funktioniert.",
+    "date": "2025-11-12",
+    "source_name": "Bundesamt für Umwelt",
+    "source_url": "https://www.bafu.admin.ch/de/newnsb/mGMaVNdx6buY2I5gOq13L"
+   }
+  ]
+ },
+ "4319": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Anwalt und Notar in Brig, Mitglied des Stadtrats",
+    "detail": "Michael Graber führt als Anwalt und Notar ein Büro in Brig und sitzt seit 2019 im Stadtrat von Brig.",
+    "date": "2026-12-01",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/bundesratswahl-michael-graber-vom-polit-rabauken-zum-bundesratsanwaerter"
+   },
+   {
+    "kind": "result",
+    "title": "Nein-Kampagne zum Klimaschutz-Gesetz an der Urne gescheitert",
+    "detail": "Michael Graber leitete die Nein-Kampagne gegen das Klimaschutz-Gesetz. Das Stimmvolk nahm das Gesetz mit 59,1 Prozent Ja an.",
+    "date": "2023-06-18",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/abstimmungen-18-juni-2023/klimaschutz-gesetz/klimaschutz-gesetz-angenommen-meilenstein-und-angst-vor-verboten-die-ersten-reaktionen"
+   }
+  ]
+ },
+ "4271": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Anwalt und Notar mit eigener Kanzlei in Siders",
+    "detail": "Sidney Kamerzin führt seit 2007 die Étude Sidney Kamerzin in Siders und arbeitet dort als Anwalt und Notar.",
+    "date": null,
+    "source_name": "Website von Sidney Kamerzin",
+    "source_url": "https://sidneykamerzin.ch/mon-portrait/"
+   }
+  ]
+ },
+ "4303": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Erste nationale Präventionskampagne gegen Gewalt gestartet",
+    "detail": "Der Bund lancierte die Kampagne gegen häusliche, sexualisierte und geschlechtsbezogene Gewalt. Damit wird eine Motion umgesetzt, die Marianne Maret gemeinsam mit Jacqueline de Quattro und Tamara Funiciello eingereicht hat.",
+    "date": "2025-11-11",
+    "source_name": "Eidgenössisches Büro für die Gleichstellung von Frau und Mann",
+    "source_url": "https://www.ebg.admin.ch/de/newnsb/314nB6nQ73y0Y4NXQj0pT"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Velo- und Fusswegprojekten: Bundesrat sieht keinen Handlungsbedarf",
+    "detail": "Der Bundesrat beantwortete das Postulat von Marianne Maret zu Verzögerungen bei Projekten des Fuss- und Veloverkehrs in Agglomerationen. Weitere Schritte zur Beschleunigung hält der Bundesrat nicht für nötig.",
+    "date": "2025-06-20",
+    "source_name": "Bundesamt für Raumentwicklung",
+    "source_url": "https://www.are.admin.ch/de/newnsb/VLkERts4ZzCl4orr7EIS4"
+   }
+  ]
+ },
+ "4193": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "mandate",
+    "title": "Gesellschafter und Geschäftsführer der Etude Philippe Nantermod Sàrl",
+    "detail": "Philippe Nantermod ist im Handelsregister als Gesellschafter und Vorsitzender der Geschäftsführung dieser Anwaltskanzlei in Monthey eingetragen.",
+    "date": "2025-09-26",
+    "source_name": "Handelsregister (Zefix)",
+    "source_url": "https://www.zefix.admin.ch/de/search/entity/list/firm/1252232"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zu Gefälligkeitszeugnissen nach Postulat Nantermod: geltendes Recht genügt",
+    "detail": "Der Bundesrat beantwortete das Postulat von Philippe Nantermod zu ärztlichen Gefälligkeitszeugnissen. Der Bericht kommt zum Schluss, dass die geltenden Vorschriften genügen.",
+    "date": "2025-10-15",
+    "source_name": "Bundesamt für Gesundheit",
+    "source_url": "https://www.bag.admin.ch/de/newnsb/m98Yblg7vmnjv75xp3j6k"
+   },
+   {
+    "kind": "result",
+    "title": "Bundesrat will Weinhandelskontrolle für kleine Kellereien lockern",
+    "detail": "Der Bundesrat verabschiedete den Bericht zum Postulat von Philippe Nantermod und schlägt darin Vereinfachungen vor. Die nötigen Anpassungen sollen in das nächste landwirtschaftliche Verordnungspaket.",
+    "date": "2025-11-05",
+    "source_name": "Bundesamt für Landwirtschaft",
+    "source_url": "https://www.blw.admin.ch/de/newnsb/XjUjZeatty4p2X7H8mnh7"
+   }
+  ]
+ },
+ "4204": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Investitionsprüfgesetz nach Motion Rieder verabschiedet",
+    "detail": "Das Parlament verabschiedete das Gesetz zur Prüfung ausländischer Investitionen, das auf eine Motion von Beat Rieder zurückgeht. Das Inkrafttreten ist für 2027 vorgesehen.",
+    "date": "2025-12-19",
+    "source_name": "Staatssekretariat für Wirtschaft SECO",
+    "source_url": "https://www.seco.admin.ch/de/investitionspruefung"
+   }
+  ]
+ },
+ "4220": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zur Energiespeicherung nach Postulat Roduit",
+    "detail": "Der Bundesrat verabschiedete eine Bestandesaufnahme der heute eingesetzten Speichertechnologien samt Potenzial und Rahmenbedingungen. Auslöser war das Postulat 24.4563 von Benjamin Roduit.",
+    "date": "2026-12-04",
+    "source_name": "Bundesamt für Energie",
+    "source_url": "https://www.bfe.admin.ch/de/newnsb/94LKfb8u-q3I"
+   },
+   {
+    "kind": "result",
+    "title": "Gesundheitsstudie sistiert, Postulat Roduit laut Bundesrat mit Monitoringbericht beantwortet",
+    "detail": "Benjamin Roduit verlangte 2021 eine umfassende Studie zur Gesundheit von Kindern und Jugendlichen. Die geplante Schweizer Gesundheitsstudie wurde im Frühjahr 2025 mit Blick auf die Bundesfinanzen sistiert; der Bundesrat sieht das Kernanliegen mit dem Monitoringbericht KidsHealthCH beantwortet.",
+    "date": "2025",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2025",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/jWL8UlJKhjsO/Bericht%20des%20Bundesrates%20%C3%BCber%20Motionen%20und%20Postulate%20der%20eidgen%C3%B6ssischen%20R%C3%A4te%20im%20Jahre%202025.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Bericht zur sozialen Absicherung der Selbständigerwerbenden nach Postulat Roduit",
+    "detail": "Der Bundesrat legte den Bericht «Soziale Absicherung der Selbständigerwerbenden» vor. Benjamin Roduit hatte eine umfassende Untersuchung verlangt, die insbesondere Lücken ermitteln soll.",
+    "date": "2024-12-06",
+    "source_name": "Bundesrat, Bericht über Motionen und Postulate 2024",
+    "source_url": "https://www.bk.admin.ch/dam/de/sd-web/cNX9cSS0OkHV/mopo24.pdf"
+   }
+  ]
+ },
+ "4259": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Ständeratswahl 2023 im zweiten Wahlgang verloren",
+    "detail": "Alex Farinelli landete auf dem dritten Platz, mit 2406 Stimmen weniger als der gewählte Fabio Regazzi (Mitte).",
+    "date": "2023-11-19",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/wahlen-2023/wahlen-2023-tessin/staenderat-kanton-tessin-chiesa-svp-und-regazzi-mitte-gewaehlt-linke-verliert-sitz"
+   }
+  ]
+ },
+ "10807": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zum Präsidenten der Tessiner Deputation in Bern für 2027 bestimmt",
+    "detail": "Simone Gianini übernimmt am 1. Januar das Präsidium der Tessiner Deputation bei der Bundesversammlung von Bruno Storni.",
+    "date": "2026-12-16",
+    "source_name": "tio.ch",
+    "source_url": "https://www.tio.ch/ticino/politica/1968932/deputazione-gianini-ticinese-presidente-nuovo-simone"
+   }
+  ]
+ },
+ "4268": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zur Präsidentin der Grünen-Fraktion gewählt",
+    "detail": "Greta Gysin wurde als einzige Kandidatin an die Spitze der Fraktion gewählt und folgt auf Aline Trede.",
+    "date": "2026-05-22",
+    "source_name": "RSI",
+    "source_url": "https://www.rsi.ch/info/svizzera/Verdi-Greta-Gysin-%C3%A8-capogruppo--3762214.html"
+   },
+   {
+    "kind": "result",
+    "title": "Urlaub des andern Elternteils bei Tod des Kindes: Gesetzesvorlage setzt Motion Gysin um",
+    "detail": "Der Bundesrat unterbreitete dem Parlament eine Änderung des Erwerbsersatzgesetzes. Der Urlaub soll nicht mehr enden, wenn das Kind tot geboren wird oder in den 14 Tagen nach der Geburt stirbt.",
+    "date": "2025-04-16",
+    "source_name": "Bundesrat, Botschaft 25.039 (BBl 2025 1528)",
+    "source_url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2025/1528/de/pdf-a/fedlex-data-admin-ch-eli-fga-2025-1528-de-pdf-a.pdf"
+   },
+   {
+    "kind": "result",
+    "title": "Ständeratswahl 2023 im zweiten Wahlgang verloren",
+    "detail": "Gewählt wurden Marco Chiesa (SVP) und Fabio Regazzi (Mitte). Bruno Storni (SP) hatte sich nach dem ersten Wahlgang zugunsten von Greta Gysin zurückgezogen.",
+    "date": "2023-11-19",
+    "source_name": "SRF",
+    "source_url": "https://www.srf.ch/news/schweiz/wahlen-2023/wahlen-2023-tessin/staenderat-kanton-tessin-chiesa-svp-und-regazzi-mitte-gewaehlt-linke-verliert-sitz"
+   }
+  ]
+ },
+ "10842": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4046": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Zum Vizepräsidenten der Tessiner Deputation in Bern bestimmt",
+    "detail": "Die Tessiner Deputation bei der Bundesversammlung bestimmte Lorenzo Quadri zum Vizepräsidenten. Präsident wird Simone Gianini (FDP).",
+    "date": "2026-12-16",
+    "source_name": "tio.ch",
+    "source_url": "https://www.tio.ch/ticino/politica/1968932/deputazione-gianini-ticinese-presidente-nuovo-simone"
+   }
+  ]
+ },
+ "18110": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": []
+ },
+ "4312": {
+  "updated": "2026-12-24",
+  "model": "claude-opus-5-6",
+  "findings": [
+   {
+    "kind": "result",
+    "title": "Bericht zu Gebäudesanierungen nach Postulat Storni: keine weiteren finanziellen Anreize",
+    "detail": "Der Bundesrat prüfte auf Verlangen von Bruno Storni zusätzliche finanzielle Anreize für energetische Gebäudesanierungen. Weitere Anreize sind laut Bericht zurzeit nicht notwendig.",
+    "date": "2025-06-06",
+    "source_name": "Bundesrat, Bericht zum Postulat 21.4130",
+    "source_url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2025/06/05/19fc5a4f-059a-4206-9645-eadae5388bb6.pdf"
    }
   ]
  }
